@@ -53,6 +53,7 @@ class DigestCache(Base):
     topic_embedding: Mapped[Vector] = mapped_column(Vector(384), nullable=False)
     content: Mapped[str] = mapped_column(Text, nullable=False)
     extra_data: Mapped[list[dict] | None] = mapped_column(JSONB, nullable=True)
+    cache_slug: Mapped[str | None] = mapped_column(String, nullable=True)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now()
     )

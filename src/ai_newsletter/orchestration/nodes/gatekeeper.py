@@ -41,12 +41,15 @@ async def gatekeeper_check(state: GraphState) -> dict:
         )
         await update_status(state, "failed", error_msg)
     has_queries = assessment.is_valid and assessment.optimized_search_queries
-    primary_query = assessment.optimized_search_queries[0] if has_queries else ""
-
     return {
         "assessment": assessment,
         "topic": assessment.canonical_title if assessment.is_valid else user_raw_input,
-        "generated_query": primary_query,
+        "generated_query": assessment.optimized_search_queries[0]
+        if has_queries
+        else "",
+        "fallback_query": assessment.optimized_search_queries[1]
+        if has_queries and len(assessment.optimized_search_queries) > 1
+        else "",
         "pipeline_mode": assessment.pipeline_mode
         if assessment.is_valid
         else "news_roundup",

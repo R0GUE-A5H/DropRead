@@ -33,10 +33,12 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
 
     cached = None
     if not skip_cache:
-        cached = await get_cached_digest(canonical_topic)
+        cached = await get_cached_digest(
+            canonical_topic, cache_slug=gatekeeper_result["final_cache_slug"]
+        )
 
     if cached:
-        age_in_days = cached.get("age", 0) / 86400
+        age_in_days = cached.get("age_seconds", 0) / 86400
 
         if age_in_days > 3.0:
             logger.info(
@@ -108,7 +110,9 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
                 )
             )
             await db.commit()
-        await save_to_cache(canonical_topic, digest_id)
+        await save_to_cache(
+            canonical_topic, digest_id, cache_slug=gatekeeper_result["final_cache_slug"]
+        )
 
     except Exception as e:
         logger.error(f">>> BG TASK FAILED: {digest_id} - {e}", exc_info=True)

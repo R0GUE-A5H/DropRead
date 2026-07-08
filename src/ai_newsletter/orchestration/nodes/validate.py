@@ -2,7 +2,7 @@ import json
 import logging
 
 # import os
-from src.ai_newsletter.core.llm import llm
+from src.ai_newsletter.core.llm import classifier_llm
 from src.ai_newsletter.orchestration.prompts import synth_prompt
 from src.ai_newsletter.orchestration.states import GraphState, ValidatorAgent
 from src.ai_newsletter.utils.shared import update_status
@@ -25,7 +25,7 @@ async def validation_node(state: GraphState):
         for url, page in crawled_pages_data.items()
     }
 
-    structured_validator = llm.with_structured_output(ValidatorAgent)
+    structured_validator = classifier_llm.with_structured_output(ValidatorAgent)
 
     validation_result = await structured_validator.ainvoke(
         synth_prompt.format(

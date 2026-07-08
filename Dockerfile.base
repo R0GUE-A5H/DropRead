@@ -18,7 +18,8 @@ RUN uv pip install --system --no-cache \
         --extra-index-url https://download.pytorch.org/whl/cpu \
         .
 
-RUN python -c "from sentence_transformers import SentenceTransformer, CrossEncoder; \
+RUN crawl4ai-setup
+RUN python -c "from sentence_transformers import SentenceTransformer; \
 SentenceTransformer('BAAI/bge-small-en-v1.5')"
 RUN python -c "from flashrank import Ranker; Ranker(max_length=512)"
 
@@ -30,3 +31,4 @@ RUN python -m playwright install chromium \
 
 ENV OMP_NUM_THREADS=1
 ENV MKL_NUM_THREADS=1
+ENV PYTHONUNBUFFERED=1

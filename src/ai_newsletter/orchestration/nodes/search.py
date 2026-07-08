@@ -18,12 +18,12 @@ newsapi = NewsApiClient(api_key=settings.newsapi_key)
 async def node_tool_search(state: GraphState) -> dict:
     await update_status(state, "running", "Searching target industry news streams...")
     query = state.get("generated_query", "")
-
+    fallback_query = state.get("fallback_query", "")
     one_week_ago = (datetime.now(UTC) - timedelta(days=7)).strftime("%Y-%m-%d")
 
-    def _search():
+    def _search(q: str):
         return newsapi.get_everything(
-            q=query,
+            q=q,
             language="en",
             sort_by="relevancy",
             from_param=one_week_ago,
@@ -31,20 +31,32 @@ async def node_tool_search(state: GraphState) -> dict:
         )
 
     loop = asyncio.get_running_loop()
-    try:
-        data = await loop.run_in_executor(None, _search)
-    except Exception as e:
-        logger.error(f"NewsAPI request failed: {e}")
-        return {"search_links": [], "search_snippets": {}}
 
-    if data.get("status") != "ok":
-        logger.error(f"NewsAPI error: {data.get('message', 'unknown error')}")
-        return {"search_links": [], "search_snippets": {}}
+    async def _run(q: str):
+        try:
+            data = await loop.run_in_executor(None, _search, q)
+        except Exception as e:
+            logger.error(f"NewsAPI request failed for '{q}': {e}")
+            return []
+        if data.get("status") != "ok":
+            logger.error(
+                f"NewsAPI error for '{q}': {data.get('message', 'unknown error')}"
+            )
+            return []
+        return data.get("articles", [])
+
+    logger.info(f"NewsAPI query (primary): '{query}'")
+    articles = await _run(query)
+
+    if not articles and fallback_query:
+        logger.info(
+            f"Zero results for primary query, retrying with fallback: '{fallback_query}'"
+        )
+        articles = await _run(fallback_query)
 
     search_links = []
     search_snippets = {}
-
-    for item in data.get("articles", []):
+    for item in articles:
         url = item.get("url")
         if not url:
             continue
