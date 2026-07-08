@@ -6,7 +6,8 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from src.ai_newsletter.database.engine import async_session
 from src.ai_newsletter.models.models import Digest
-from src.ai_newsletter.orchestration.runner import run_pipeline
+from src.ai_newsletter.orchestration.nodes.gatekeeper import gatekeeper_check
+from src.ai_newsletter.orchestration.runner import run_pipeline, is_stale_topic
 from src.ai_newsletter.services.cache import get_cached_digest, save_to_cache
 
 logging.basicConfig(level=logging.INFO)
@@ -14,9 +15,40 @@ logging.basicConfig(level=logging.INFO)
 
 async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
     logger = logging.getLogger(__name__)
+
+    gatekeeper_result = await gatekeeper_check({"topic": topic, "digest_id": digest_id})
+    assessment = gatekeeper_result.get("assessment")
+
+    if (
+        not assessment
+        or not assessment.is_valid
+        or assessment.security_risk_level != "safe"
+    ):
+        logger.warning(
+            f"Topic rejected: {assessment.rejection_reason if assessment else 'Unknown'}"
+        )
+        return
+
+    canonical_topic = gatekeeper_result["topic"]
+
     cached = None
     if not skip_cache:
-        cached = await get_cached_digest(topic)
+        cached = await get_cached_digest(canonical_topic)
+
+    if cached:
+        age_in_days = cached.get("age", 0) / 86400
+
+        if age_in_days > 3.0:
+            logger.info(
+                f"Cache is {age_in_days:.1f} days old. Verifying if topic is still stale..."
+            )
+            still_stale = await is_stale_topic(gatekeeper_result["generated_query"])
+
+            if not still_stale:
+                logger.info(
+                    f"Topic '{canonical_topic}' is no longer stale. Proceeding to generate new digest."
+                )
+                cached = None
     if cached:
         async with async_session() as db:
             await db.execute(
@@ -32,7 +64,30 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
             await db.commit()
         return
     try:
-        final_state = await run_pipeline(topic, digest_id)
+        final_state = await run_pipeline(
+            topic=canonical_topic,
+            digest_id=digest_id,
+            generated_query=gatekeeper_result["generated_query"],
+            pipeline_mode=gatekeeper_result["pipeline_mode"],
+            assessment=assessment,
+        )
+
+        crawled_pages = final_state.get("state_result_page", {})
+        valid_links = final_state.get("final_search_links", [])
+
+        if not crawled_pages or not valid_links:
+            logger.warning(
+                f"No valid content retrieved for digest: {digest_id}. Failing early."
+            )
+            async with async_session() as db:
+                await db.execute(
+                    update(Digest)
+                    .where(Digest.id == uuid.UUID(digest_id))
+                    .values(status="failed", current_step="No valid sources found")
+                )
+                await db.commit()
+            return
+
         logger.info(f">>> BG TASK SUCCESS: {digest_id}")
         logger.info(
             f"Pipeline complete. Pages: {len(final_state.get('state_result_page', {}))}"
@@ -53,7 +108,7 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
                 )
             )
             await db.commit()
-        await save_to_cache(topic, digest_id)
+        await save_to_cache(canonical_topic, digest_id)
 
     except Exception as e:
         logger.error(f">>> BG TASK FAILED: {digest_id} - {e}", exc_info=True)

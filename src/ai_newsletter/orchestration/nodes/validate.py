@@ -5,6 +5,9 @@ from src.ai_newsletter.core.llm import llm
 from src.ai_newsletter.orchestration.prompts import synth_prompt
 from src.ai_newsletter.orchestration.states import GraphState, ValidatorAgent
 from src.ai_newsletter.utils.shared import update_status
+import logging
+
+logger = logging.getLogger(__name__)
 
 
 async def validation_node(state: GraphState):
@@ -26,11 +29,24 @@ async def validation_node(state: GraphState):
 
     validation_result = await structured_validator.ainvoke(
         synth_prompt.format(
-            original_topic=state["topic"],
+            canonical_title=state["topic"],
+            pipeline_mode=state.get("pipeline_mode", "news_roundup"),
             page_content=json.dumps(truncated_result, indent=2),
         )
     )
     # print(f"Validation Result: {validation_result.final_url}")
+    kept_urls = validation_result.final_url if validation_result else []
+    filtered_pages_data = {
+        url: data for url, data in crawled_pages_data.items() if url in kept_urls
+    }
+    if not filtered_pages_data:
+        logger.warning(
+            "All crawled pages were filtered out by the validator due to low signal."
+        )
+        return {
+            "final_search_links": [],
+            "state_result_page": {},
+        }
 
     return {
         "final_search_links": validation_result.final_url,

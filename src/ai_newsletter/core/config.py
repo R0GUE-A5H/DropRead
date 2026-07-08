@@ -19,13 +19,14 @@ class Settings(BaseSettings):
         return f"postgresql+asyncpg://{self.POSTGRES_USER}:{password}@{self.POSTGRES_HOST}:{self.POSTGRES_PORT}/{self.POSTGRES_DB}"
 
     groq_api_key: str
-    groq_model: str = "llama-3.3-70b-versatile"
+    groq_model: str = "openai/gpt-oss-120b"
+    groq_model_fast: str = "openai/gpt-oss-20b"
 
     app_url: str = "http://localhost:8000"
     allowed_origins: str = "*"
 
     serper_api_key: str
-    serper_page_num: int = 20
+    serper_page_num: int = 12
     resend_api_key: str
 
     google_client_id: str

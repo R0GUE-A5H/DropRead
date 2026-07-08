@@ -19,8 +19,8 @@ RUN uv pip install --system --no-cache \
         .
 
 RUN python -c "from sentence_transformers import SentenceTransformer, CrossEncoder; \
-SentenceTransformer('BAAI/bge-small-en-v1.5'); \
-CrossEncoder('BAAI/bge-reranker-base', device='cpu')"
+SentenceTransformer('BAAI/bge-small-en-v1.5')"
+RUN python -c "from flashrank import Ranker; Ranker(max_length=512)"
 
 ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
 RUN python -m playwright install chromium \

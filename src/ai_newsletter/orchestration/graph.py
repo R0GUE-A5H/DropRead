@@ -5,7 +5,6 @@ from psycopg.rows import dict_row
 
 from src.ai_newsletter.core.config import get_settings
 from src.ai_newsletter.orchestration.nodes.crawl import node_web_crawl
-from src.ai_newsletter.orchestration.nodes.query import generate_search_query
 from src.ai_newsletter.orchestration.nodes.rerank import rerank_node
 from src.ai_newsletter.orchestration.nodes.search import node_tool_search
 from src.ai_newsletter.orchestration.nodes.synthesis import synthesis_node
@@ -29,15 +28,13 @@ pipeline = None
 def build_graph(cp: AsyncPostgresSaver):
     graph = StateGraph(GraphState)
 
-    graph.add_node("search_query", generate_search_query)
     graph.add_node("search_execution", node_tool_search)
     graph.add_node("web_crawl", node_web_crawl)
     graph.add_node("validation", validation_node)
     graph.add_node("rerank", rerank_node)
     graph.add_node("synthesis", synthesis_node)
 
-    graph.add_edge(START, "search_query")
-    graph.add_edge("search_query", "search_execution")
+    graph.add_edge(START, "search_execution")
     graph.add_edge("search_execution", "web_crawl")
     graph.add_edge("web_crawl", "validation")
     graph.add_edge("validation", "rerank")

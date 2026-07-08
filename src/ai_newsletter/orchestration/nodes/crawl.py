@@ -23,7 +23,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 MAX_CONCURRENCY = 3
-PAGE_TIMEOUT_MS = 25000
+PAGE_TIMEOUT_MS = 20000
 
 USER_AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -121,7 +121,7 @@ def is_valid_extraction(result: dict) -> tuple[bool, str]:
         return False, "extracted_content_too_short"
     if len(content.split()) < 30:
         return False, "word_count_below_threshold"
-    if is_waf_challenge(html):
+    if is_waf_challenge(html[:50000]):
         return False, "waf_challenge_detected"
 
     return True, "ok"
@@ -149,13 +149,20 @@ async def fast_fetch(url: str, timeout: float = 25.0) -> dict:
     except Exception as e:
         return {"url": url, "error": str(e).split("\n")[0], "raw_html": ""}
 
-    extracted = trafilatura.bare_extraction(
-        html,
-        include_comments=False,
-        include_tables=True,
-        with_metadata=True,
-        as_dict=True,
-    )
+    try:
+        extracted = trafilatura.bare_extraction(
+            html,
+            include_comments=False,
+            include_tables=True,
+            with_metadata=True,
+            as_dict=True,
+        )
+    except Exception as e:
+        return {
+            "url": url,
+            "error": f"trafilatura_error: {str(e)[:100]}",
+            "raw_html": html,
+        }
     content = extracted.get("text", "") if extracted else ""
     return {
         "url": url,

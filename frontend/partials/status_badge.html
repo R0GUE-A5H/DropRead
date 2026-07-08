@@ -82,7 +82,7 @@
             class="flex items-center justify-end gap-4 opacity-100 xl:opacity-0 xl:group-hover:opacity-100 transition-opacity duration-300">
             <span class="text-[11px] font-black text-slate-200 uppercase tracking-widest">—</span>
 
-            <button hx-delete="/api/pipeline/topic/{{ item.id }}" hx-target="closest tr" hx-swap="outerHTML swap:400ms"
+            <button hx-delete="/api/digests/{{ item.id }}" hx-target="closest tr" hx-swap="outerHTML swap:400ms"
                 hx-confirm="Stop tracking '{{ item.title }}' and remove it from your dashboard?"
                 class="p-1.5 text-slate-300 hover:text-red-500 hover:bg-red-50 rounded-lg transition-all"
                 title="Delete Topic">
@@ -142,7 +142,7 @@
                 </button>
             </form>
 
-            <button hx-delete="/api/pipeline/topic/{{ item.id }}" hx-target="closest tr" hx-swap="outerHTML swap:400ms"
+            <button hx-delete="/api/digests/{{ item.id }}" hx-target="closest tr" hx-swap="outerHTML swap:400ms"
                 hx-confirm="Stop tracking '{{ item.title }}' and remove it from your dashboard?"
                 class="p-1.5 text-slate-300 hover:text-red-500 hover:bg-red-50 rounded-lg transition-all"
                 title="Delete Topic">

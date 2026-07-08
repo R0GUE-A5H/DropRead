@@ -43,7 +43,8 @@ async def synthesis_node(state: GraphState):
     synth_chain = summarization_prompt | llm
     synthesized_summary = await synth_chain.ainvoke(
         {
-            "original_topic": state["topic"],
+            "canonical_title": state["topic"],
+            "pipeline_mode": state.get("pipeline_mode", "news_roundup"),
             "validated_contents": "\n\n".join(validated_list),
         }
     )

@@ -4,8 +4,7 @@ import asyncio
 import logging
 from typing import TYPE_CHECKING
 
-import torch
-from sentence_transformers import CrossEncoder
+from flashrank import Ranker, RerankRequest
 
 from src.ai_newsletter.utils.shared import update_status
 
@@ -16,15 +15,14 @@ logger = logging.getLogger(__name__)
 MAX_CONTENT_CHARS = 1200
 TOP_N = 6
 
-_reranker: CrossEncoder | None = None
+_reranker: Ranker | None = None
 
 
-def _get_reranker() -> CrossEncoder:
+def _get_reranker() -> Ranker:
     global _reranker
     if _reranker is None:
         logger.info("Loading reranker model...")
-        _reranker = CrossEncoder("BAAI/bge-reranker-base", max_length=512, device="cpu")
-        torch.set_num_threads(2)
+        _reranker = Ranker(max_length=512)
         logger.info("Reranker model loaded.")
     return _reranker
 
@@ -32,7 +30,14 @@ def _get_reranker() -> CrossEncoder:
 async def rerank_node(state: GraphState):
     await update_status(state, "running", "Ranking sources by relevance...")
     topic = state.get("topic", "")
-    pages = state.get("state_result_page", {})
+    all_pages = state.get("state_result_page", {})
+    validated_urls = state.get("final_search_links", [])
+
+    pages = (
+        {url: all_pages[url] for url in validated_urls if url in all_pages}
+        if validated_urls
+        else all_pages
+    )
 
     if not pages:
         return {"final_search_links": [], "state_result_page": {}}
@@ -48,19 +53,21 @@ async def rerank_node(state: GraphState):
         urls.append(url)
 
     def _score():
-        return _get_reranker().predict(pairs)
+        passages = [
+            {"id": url, "text": doc_text}
+            for url, doc_text in zip(urls, [p[1] for p in pairs], strict=True)
+        ]
+        request = RerankRequest(query=topic, passages=passages)
+        return _get_reranker().rerank(request)
 
-    await update_status(state, "running", "Validating content...")
     loop = asyncio.get_running_loop()
-    scores = await loop.run_in_executor(None, _score)
-
-    scored_urls = sorted(
-        zip(urls, scores, strict=True), key=lambda x: x[1], reverse=True
-    )
-    top_urls = [url for url, score in scored_urls[:TOP_N]]
+    ranked_results = await loop.run_in_executor(None, _score)
+    top_urls = [r["id"] for r in ranked_results[:TOP_N]]
     ranked_pages = {url: pages[url] for url in top_urls if url in pages}
 
-    logger.info(f"Reranked {len(pages)} sources - kept top {len(ranked_pages)}")
+    logger.info(
+        f"Validated {len(all_pages)} -> {len(pages)}, reranked -> kept top {len(ranked_pages)}"
+    )
     return {
         "final_search_links": top_urls,
         "state_result_page": ranked_pages,
