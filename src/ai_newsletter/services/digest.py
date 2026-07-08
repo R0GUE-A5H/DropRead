@@ -7,7 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from src.ai_newsletter.database.engine import async_session
 from src.ai_newsletter.models.models import Digest
 from src.ai_newsletter.orchestration.nodes.gatekeeper import gatekeeper_check
-from src.ai_newsletter.orchestration.runner import run_pipeline, is_stale_topic
+from src.ai_newsletter.orchestration.runner import is_stale_topic, run_pipeline
 from src.ai_newsletter.services.cache import get_cached_digest, save_to_cache
 
 logging.basicConfig(level=logging.INFO)
@@ -58,7 +58,7 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
                     content=cached["content"],
                     status="ready",
                     extra_data=cached["extra_data"],
-                    current_step=f"⚡ Cached from: {cached['cached_topic']}",
+                    current_step=f"Cached from: {cached['cached_topic']}",
                 )
             )
             await db.commit()

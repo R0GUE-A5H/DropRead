@@ -23,7 +23,7 @@ async def get_cached_digest(topic: str, threshold: float = 0.82):
 
     async with async_session() as db:
         stmt = text("""
-        SELECT content, extra_data, topic, 
+        SELECT content, extra_data, topic,
                1 - (topic_embedding <=> :vec) AS similarity,
                EXTRACT(EPOCH FROM (NOW() - created_at)) AS age_seconds
         FROM digest_cache

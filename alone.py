@@ -1,7 +1,7 @@
 import asyncio
-import json
-from datetime import datetime, timedelta
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta
+
 from newsapi.newsapi_client import NewsApiClient
 
 # Replace with your actual NewsAPI key
@@ -39,7 +39,7 @@ async def fetch_news_standalone(query: str):
 
 
 async def main():
-    test_query = "Intel Lunar Lake benchmarks"
+    test_query = "latest smartphone technology trends"
 
     try:
         raw_data = await fetch_news_standalone(test_query)

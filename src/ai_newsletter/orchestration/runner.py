@@ -1,7 +1,9 @@
+import logging
+
+import httpx
+
 from src.ai_newsletter.core.config import get_settings
 from src.ai_newsletter.orchestration.states import TopicAssessment
-import logging
-import httpx
 
 settings = get_settings()
 

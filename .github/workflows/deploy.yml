@@ -69,6 +69,7 @@ jobs:
           POSTGRES_DB: test
           SECRET_KEY: test-secret-key-for-ci-only
           GROQ_API_KEY: test
+          NEWSAPI_KEY: test
           SERPER_API_KEY: test
           RESEND_API_KEY: test
           GOOGLE_CLIENT_ID: test
@@ -95,6 +96,7 @@ jobs:
       SERPER_API_KEY: test
       RESEND_API_KEY: test
       GOOGLE_CLIENT_ID: test
+      NEWSAPI_KEY: test
       GOOGLE_CLIENT_SECRET: test
       APP_URL: http://localhost:8000
       ALLOWED_ORIGINS: http://localhost:8000

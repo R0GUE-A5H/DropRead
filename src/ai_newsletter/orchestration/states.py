@@ -66,3 +66,6 @@ class GraphState(TypedDict):
     search_snippets: dict[str, str]
     assessment: TopicAssessment
     pipeline_mode: Literal["news_roundup", "deep_dive"]
+    rejection_reason: str
+    final_cache_slug: str
+    canonical_title: str

@@ -1,10 +1,10 @@
+import logging
 from datetime import datetime
 
 from src.ai_newsletter.core.llm import classifier_llm
 from src.ai_newsletter.orchestration.prompts import GATEKEEPER_SYSTEM_PROMPT
 from src.ai_newsletter.orchestration.states import GraphState, TopicAssessment
 from src.ai_newsletter.utils.shared import update_status
-import logging
 
 logger = logging.getLogger(__name__)
 
