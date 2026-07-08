@@ -17,6 +17,7 @@ async def run_pipeline(
     generated_query: str,
     pipeline_mode: str,
     assessment: TopicAssessment,
+    fallback_query: str = "",
 ) -> dict:
     from src.ai_newsletter.orchestration import graph
 
@@ -26,6 +27,7 @@ async def run_pipeline(
             "topic": topic,
             "digest_id": digest_id,
             "generated_query": generated_query,
+            "fallback_query": fallback_query,
             "pipeline_mode": pipeline_mode,
             "assessment": assessment,
             "search_links": [],

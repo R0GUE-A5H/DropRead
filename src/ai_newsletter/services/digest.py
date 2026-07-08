@@ -70,6 +70,7 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
             topic=canonical_topic,
             digest_id=digest_id,
             generated_query=gatekeeper_result["generated_query"],
+            fallback_query=gatekeeper_result["fallback_query"],
             pipeline_mode=gatekeeper_result["pipeline_mode"],
             assessment=assessment,
         )

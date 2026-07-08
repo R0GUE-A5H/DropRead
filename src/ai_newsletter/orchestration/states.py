@@ -58,6 +58,7 @@ class TopicAssessment(BaseModel):
 class GraphState(TypedDict):
     topic: str
     generated_query: str
+    fallback_query: str
     search_links: list[str]
     state_result_page: dict
     final_search_links: list[str]
