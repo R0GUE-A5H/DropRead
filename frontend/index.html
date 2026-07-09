@@ -57,6 +57,54 @@
 <body class="h-full antialiased bg-grid" x-data="{ modalOpen: false, userMenuOpen: false, pendingTopic: '' }"
     x-on:open-auth-modal.window="modalOpen = true; pendingTopic = $event.detail.value">
 
+    <div x-data="toastStack()" @add-toast.window="add($event.detail.message, $event.detail.type || 'error')"
+        class="fixed top-20 right-6 z-[100] flex flex-col gap-3 w-full max-w-sm pointer-events-none">
+
+        <template x-for="(toast, index) in toasts" :key="toast.id">
+            <div x-show="toast.visible" x-init="$nextTick(() => toast.visible = true)"
+                x-transition:enter="transform transition ease-out duration-300"
+                x-transition:enter-start="translate-x-full opacity-0" x-transition:enter-end="translate-x-0 opacity-100"
+                x-transition:leave="transition ease-in duration-200" x-transition:leave-start="opacity-100 scale-100"
+                x-transition:leave-end="opacity-0 scale-90"
+                class="pointer-events-auto flex items-start gap-3 p-4 bg-amber-100 border border-amber-200 text-slate-800 rounded-xl shadow-xl transition-all duration-300 w-full">
+                <svg class="h-5 w-5 text-amber-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd"
+                        d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z"
+                        clip-rule="evenodd" />
+                </svg>
+                <div class="flex-1 text-xs font-bold leading-relaxed" x-text="toast.message"></div>
+                <button @click="remove(toast.id)"
+                    class="text-slate-400 hover:text-slate-800 transition flex-shrink-0 cursor-pointer">
+                    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </template>
+    </div>
+
+    <script>
+        function toastStack() {
+            return {
+                toasts: [],
+                add(message, type = 'error') {
+                    const id = Date.now() + Math.random();
+                    this.toasts.push({ id, message, type, visible: false });
+                    setTimeout(() => { this.remove(id); }, 8000);
+                },
+                remove(id) {
+                    const index = this.toasts.findIndex(t => t.id === id);
+                    if (index !== -1) {
+                        this.toasts[index].visible = false;
+                        setTimeout(() => {
+                            this.toasts = this.toasts.filter(t => t.id !== id);
+                        }, 200);
+                    }
+                }
+            }
+        }
+    </script>
+
     <header class="fixed top-0 inset-x-0 z-40 bg-white/80 backdrop-blur-md border-b border-slate-200/50">
         <nav class="max-w-7xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between">
             <div class="flex items-center gap-3 cursor-pointer" onclick="window.location.reload()">
@@ -69,16 +117,27 @@
                 <span class="font-bold text-lg tracking-tighter text-slate-900 uppercase">DropRead</span>
             </div>
 
-            <div class="flex items-center gap-4">
+            <div class="flex items-center gap-3 sm:gap-4">
+                <a href="https://github.com/R0GUE-A5H/DropRead" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center p-2 text-slate-700 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-all shadow-sm border border-slate-200 bg-white flex-shrink-0"
+                    title="View Source on GitHub">
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd"
+                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </a>
+
                 {% if user %}
-                <div class="relative flex items-center gap-3">
-                    <div class="text-right hidden sm:block">
-                        <p class="text-[10px] font-bold text-slate-900 leading-none">{{ user.name }}</p>
+                <div class="relative flex items-center gap-3 flex-shrink-0">
+                    <div class="text-right hidden sm:block max-w-[120px]">
+                        <p class="text-[10px] font-bold text-slate-900 leading-none truncate" title="{{ user.name }}">{{
+                            user.name }}</p>
                         <p class="text-[8px] text-green-500 font-bold uppercase tracking-widest mt-1">Online</p>
                     </div>
 
                     <button @click="userMenuOpen = !userMenuOpen" @click.away="userMenuOpen = false"
-                        class="focus:outline-none">
+                        class="focus:outline-none flex-shrink-0">
                         <img src="{{ user.picture }}" referrerpolicy="no-referrer"
                             class="w-8 h-8 rounded-full border border-slate-200 shadow-sm hover:ring-2 hover:ring-slate-900 transition-all">
                     </button>
@@ -100,16 +159,10 @@
                     </div>
                 </div>
                 {% else %}
-                <!-- <div class="hidden md:flex gap-6 text-[10px] font-bold text-slate-400 uppercase tracking-widest mr-4">
-                    <a href="#how-it-works" class="hover:text-slate-900 transition">How it works</a>
-                    <a href="#architecture" class="hover:text-slate-900 transition">Under the hood</a>
-                </div> -->
-                <div class="h-4 w-px bg-slate-200"></div>
-                <button @click="modalOpen = true" class="text-xs font-bold text-slate-900 ml-2">Sign in</button>
-                <button @click="modalOpen = true"
-                    class="bg-slate-900 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-slate-800 transition shadow-sm">
-                    Get Started
-                </button>
+                <div class="flex items-center gap-2">
+                    <div class="h-4 w-px bg-slate-200"></div>
+                    <button @click="modalOpen = true" class="text-xs font-bold text-slate-900 ml-2">Sign in</button>
+                </div>
                 {% endif %}
             </div>
         </nav>
@@ -165,8 +218,7 @@
                                 write something worth reading.</h3>
                             <p class="text-slate-500 text-base leading-relaxed mb-8">
                                 We search Google, crawl the actual articles, throw out anything shallow or off-topic,
-                                then write a proper digest from
-                                what's left.
+                                then write a proper digest from what's left.
                             </p>
                             <div class="space-y-4">
                                 <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
@@ -209,11 +261,11 @@
                                 <p class="text-slate-500">[08:00:09] <span class="text-green-400">12 pages passed
                                         relevance check.</span></p>
                                 <p class="text-slate-300 pl-4">> Dropped 6 — off-topic or too shallow.</p>
+                                <p class="text-slate-300 pl-4">> Dropped 6 — off-topic or too shallow.</p>
                                 <p class="text-yellow-500">[08:00:14] Writing your digest...</p>
                                 <div class="flex gap-2 text-slate-100">
                                     <span class="animate-pulse">_</span>
-                                    <span>Done. Sending to [email&#160;protected]
-                                        ✓</span>
+                                    <span>Done. Sending to [email&#160;protected] ✓</span>
                                 </div>
                             </div>
                         </div>
@@ -225,8 +277,8 @@
 
     <footer class="py-12 bg-white border-t border-slate-50">
         <div class="max-w-7xl mx-auto px-6 text-center">
-            <p class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] md:tracking-[0.4em] px-4">
-                DROPREAD 2026</p>
+            <p class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] md:tracking-[0.4em] px-4">DROPREAD
+                2026</p>
         </div>
     </footer>
 

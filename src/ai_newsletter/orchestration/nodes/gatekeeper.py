@@ -4,6 +4,7 @@ from datetime import datetime
 from src.ai_newsletter.core.llm import classifier_llm
 from src.ai_newsletter.orchestration.prompts import GATEKEEPER_SYSTEM_PROMPT
 from src.ai_newsletter.orchestration.states import GraphState, TopicAssessment
+from src.ai_newsletter.utils.query_sanitizer import sanitize_newsapi_query
 from src.ai_newsletter.utils.shared import update_status
 
 logger = logging.getLogger(__name__)
@@ -12,14 +13,17 @@ logger = logging.getLogger(__name__)
 async def gatekeeper_check(state: GraphState) -> dict:
     await update_status(state, "running", "Evaluating topic...")
     user_raw_input = state.get("topic", "")
+    user_sanitized_input = sanitize_newsapi_query(user_raw_input)
     current_year = str(datetime.now().year)
     formatted_system_prompt = GATEKEEPER_SYSTEM_PROMPT.format(current_year=current_year)
-    structured_llm = classifier_llm.with_structured_output(TopicAssessment)
+    structured_llm = classifier_llm.with_structured_output(
+        TopicAssessment, method="json_mode"
+    )
     try:
         assessment = await structured_llm.ainvoke(
             [
                 {"role": "system", "content": formatted_system_prompt},
-                {"role": "user", "content": f"User Input: '{user_raw_input}'"},
+                {"role": "user", "content": f"User Input: '{user_sanitized_input}'"},
             ]
         )
     except Exception as e:
@@ -28,7 +32,7 @@ async def gatekeeper_check(state: GraphState) -> dict:
             security_risk_level="unsafe_content",
             is_valid=False,
             rejection_reason="unsafe_content",
-            ui_error_message="This topic cannot be processed due to content policies.",
+            ui_error_message="We couldn't process this topic right now. Please try again.",
             canonical_title="",
             pipeline_mode="news_roundup",
             optimized_search_queries=[],

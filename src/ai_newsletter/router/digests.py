@@ -77,7 +77,23 @@ async def get_digest_status(
         context={"request": request, "item": item},
     )
 
-    if item.status in ("ready", "failed"):
+    if item.status == "failed":
+        rejection_detail = ""
+        if item.extra_data and isinstance(item.extra_data, dict):
+            rejection_detail = item.extra_data.get("rejection_reason", "")
+
+        error_context = f"Research failed for '{item.title}'"
+
+        if rejection_detail and rejection_detail != "none":
+            clean_reason = rejection_detail.replace("_", " ").title()
+            message_text = f"{error_context} due to: {clean_reason}."
+        else:
+            message_text = f"{error_context}: {item.current_step or 'Pipeline processing exception'}"
+        response.headers["HX-Trigger-After-Swap"] = json.dumps(
+            {"digest-done": {}, "add-toast": {"message": message_text, "type": "error"}}
+        )
+
+    elif item.status == "ready":
         response.headers["HX-Trigger"] = "digest-done"
 
     return response
@@ -122,13 +138,37 @@ async def get_digest_text(request: Request):
     topic = form.get("topic", "").strip()
 
     if not topic:
-        return HTMLResponse(status_code=400, content="Topic is required")
-    if len(topic) > MAX_TOPIC_LENGTH:
-        return HTMLResponse(status_code=400, content="Topic too long")
-    if not ALLOWED_TOPIC_RE.match(topic):
-        return HTMLResponse(
-            status_code=400, content="Topic contains invalid characters"
+        trigger_payload = json.dumps(
+            {
+                "add-toast": {
+                    "message": "Topic text field cannot be left blank.",
+                    "type": "error",
+                }
+            }
         )
+        return Response(headers={"HX-Trigger": trigger_payload}, status_code=200)
+
+    if len(topic) > MAX_TOPIC_LENGTH:
+        trigger_payload = json.dumps(
+            {
+                "add-toast": {
+                    "message": f"Topic payload exceeds boundary of {MAX_TOPIC_LENGTH} characters.",
+                    "type": "error",
+                }
+            }
+        )
+        return Response(headers={"HX-Trigger": trigger_payload}, status_code=200)
+
+    if not ALLOWED_TOPIC_RE.match(topic):
+        trigger_payload = json.dumps(
+            {
+                "add-toast": {
+                    "message": "Topic input contains forbidden special characters or code injections.",
+                    "type": "error",
+                }
+            }
+        )
+        return Response(headers={"HX-Trigger": trigger_payload}, status_code=200)
 
     user = request.session.get("user")
     if not user:

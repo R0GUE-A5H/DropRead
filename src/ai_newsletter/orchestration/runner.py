@@ -1,12 +1,10 @@
-import logging
-
-
 import asyncio
-from datetime import datetime, timezone
+import logging
+from datetime import UTC, datetime
 
 from src.ai_newsletter.core.config import get_settings
-from src.ai_newsletter.orchestration.states import TopicAssessment
 from src.ai_newsletter.orchestration.nodes.search import newsapi
+from src.ai_newsletter.orchestration.states import TopicAssessment
 
 settings = get_settings()
 
@@ -88,7 +86,7 @@ async def is_stale_topic(query_string: str) -> bool:
         )
         return True
 
-    age_in_days = (datetime.now(timezone.utc) - newest_dt).total_seconds() / 86400
+    age_in_days = (datetime.now(UTC) - newest_dt).total_seconds() / 86400
 
     if age_in_days < 3:
         logger.info(

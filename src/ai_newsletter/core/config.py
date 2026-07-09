@@ -26,7 +26,7 @@ class Settings(BaseSettings):
     allowed_origins: str = "*"
 
     serper_api_key: str
-    news_page_num: int = 20
+    news_page_num: int = 15
     resend_api_key: str
     newsapi_key: str
 

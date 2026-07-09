@@ -19,7 +19,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 import src.ai_newsletter.models.models as models
 from src.ai_newsletter.core.config import get_settings
 from src.ai_newsletter.database.engine import get_db
-from src.ai_newsletter.services.cache import get_cached_digest
 from src.ai_newsletter.services.digest import create_digest
 from src.ai_newsletter.utils.limiter import limiter
 
@@ -110,22 +109,22 @@ async def init_pipeline(
         response = HTMLResponse("")
         response.headers["HX-Trigger"] = "topic-limit-reached"
         return response
-    cached = await get_cached_digest(topic)
-    if cached:
-        logger.info(f">>> Cache hit ({cached['similarity']}) for: {topic}")
-        new_digest = models.Digest(
-            content=cached["content"],
-            extra_data=cached["extra_data"],
-            user_id=uuid.UUID(user["id"]),
-            title=topic,
-            status="ready",
-        )
-        db.add(new_digest)
-        await db.commit()
-        await db.refresh(new_digest)
-        logger.info(f">>> Created from cache: {new_digest.id}")
-        return new_response(new_digest)
-    logger.info(">>> Creating NEW digest")
+    # cached = await get_cached_digest(topic)
+    # if cached:
+    #     logger.info(f">>> Cache hit ({cached['similarity']}) for: {topic}")
+    #     new_digest = models.Digest(
+    #         content=cached["content"],
+    #         extra_data=cached["extra_data"],
+    #         user_id=uuid.UUID(user["id"]),
+    #         title=topic,
+    #         status="ready",
+    #     )
+    #     db.add(new_digest)
+    #     await db.commit()
+    #     await db.refresh(new_digest)
+    #     logger.info(f">>> Created from cache: {new_digest.id}")
+    #     return new_response(new_digest)
+    logger.info(">>> Creating NEW background tracking task now")
     digest = models.Digest(
         content="",
         user_id=uuid.UUID(user["id"]),

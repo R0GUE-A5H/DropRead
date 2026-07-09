@@ -213,7 +213,9 @@ async def browser_fallback(url: str) -> dict:
 
     try:
         async with AsyncWebCrawler(config=browser_config) as crawler:
-            res = await crawler.arun(url=url, config=run_config)
+            res = await asyncio.wait_for(
+                crawler.arun(url=url, config=run_config), timeout=25.0
+            )
             if not res or not res.success:
                 return {"url": url, "error": f"browser_failed: {res.error_message}"}
             clean = res.markdown or ""
@@ -274,12 +276,27 @@ async def web_crawl(
 
     async def bounded_crawl(u: str):
         async with semaphore:
-            return await crawl_one(u, snippets.get(u, ""))
+            try:
+                return await asyncio.wait_for(
+                    crawl_one(u, snippets.get(u, "")), timeout=25.0
+                )
+            except asyncio.TimeoutError:
+                logger.warning(
+                    f"Task dropped: Crawler slot execution timed out for {u}"
+                )
+                if snippets.get(u):
+                    return {
+                        "url": u,
+                        "title": None,
+                        "content": snippets[u],
+                        "source_type": "snippet",
+                    }
+                return {"url": u, "error": "task_execution_timeout"}
 
     results = await asyncio.gather(
         *(bounded_crawl(u) for u in safe_urls), return_exceptions=True
     )
-    return [r for r in results if not isinstance(r, Exception)]
+    return [r for r in results if not isinstance(r, Exception) and r is not None]
 
 
 def run_crawler_in_thread(
@@ -291,7 +308,6 @@ def run_crawler_in_thread(
 
 
 async def node_web_crawl(state: GraphState) -> dict:
-
     async with async_session() as db:
         digest_exists = await db.execute(
             select(Digest.id).where(Digest.id == uuid.UUID(state["digest_id"]))
@@ -301,6 +317,7 @@ async def node_web_crawl(state: GraphState) -> dict:
                 f"Kill switch: Digest {state['digest_id']} deleted. Halting crawl."
             )
             raise RuntimeError("Digest was deleted by user. Pipeline halted.")
+
     urls = list(dict.fromkeys(state.get("search_links", [])))
     snippets = state.get("search_snippets", {})
     logger.info(f"Starting crawl for {len(urls)} URLs")
@@ -311,13 +328,10 @@ async def node_web_crawl(state: GraphState) -> dict:
         return {"state_result_page": {}}
 
     await update_status(state, "running", "Crawling Internet...")
-
     try:
-        result_pages = await asyncio.wait_for(
-            asyncio.to_thread(run_crawler_in_thread, urls, snippets), timeout=120
-        )
-    except TimeoutError:
-        logger.warning("Crawl timed out after 120s")
+        result_pages = await asyncio.wait_for(web_crawl(urls, snippets), timeout=110.0)
+    except asyncio.TimeoutError:
+        logger.warning("Global crawl timeout boundary breached.")
         result_pages = []
 
     new_pages = {}

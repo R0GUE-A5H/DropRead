@@ -27,6 +27,18 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
         logger.warning(
             f"Topic rejected: {assessment.rejection_reason if assessment else 'Unknown'}"
         )
+        async with async_session() as db:
+            await db.execute(
+                update(Digest)
+                .where(Digest.id == uuid.UUID(digest_id))
+                .values(
+                    status="failed",
+                    current_step=assessment.ui_error_message
+                    or "Topic validation failed.",
+                    extra_data={"rejection_reason": assessment.rejection_reason},
+                )
+            )
+            await db.commit()
         return
 
     canonical_topic = gatekeeper_result["topic"]
@@ -52,6 +64,7 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
                 )
                 cached = None
     if cached:
+        logger.info("Serving fresh semantic cache entry for query match.")
         async with async_session() as db:
             await db.execute(
                 update(Digest)
@@ -77,8 +90,9 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
 
         crawled_pages = final_state.get("state_result_page", {})
         valid_links = final_state.get("final_search_links", [])
+        summary_text = final_state.get("synthesis_summary", "")
 
-        if not crawled_pages or not valid_links:
+        if not crawled_pages or not valid_links or not summary_text.strip():
             logger.warning(
                 f"No valid content retrieved for digest: {digest_id}. Failing early."
             )
@@ -87,6 +101,19 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
                     update(Digest)
                     .where(Digest.id == uuid.UUID(digest_id))
                     .values(status="failed", current_step="No valid sources found")
+                )
+                await db.commit()
+            return
+
+        if "LOW_SIGNAL_ERROR" in final_state.get("synthesis_summary", ""):
+            logger.warning(
+                f"Low signal error detected in digest: {digest_id}. Failing early."
+            )
+            async with async_session() as db:
+                await db.execute(
+                    update(Digest)
+                    .where(Digest.id == uuid.UUID(digest_id))
+                    .values(status="failed", current_step="Low signal error detected")
                 )
                 await db.commit()
             return
