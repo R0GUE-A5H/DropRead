@@ -7,7 +7,7 @@
 
 DropRead is an autonomous AI agent pipeline that researches, synthesizes, and schedules weekly newsletters on any highly specific topic. Subscribe to any topic and it lands in your inbox on a schedule.
 
-This project is written in **Python** and **FastAPI**, uses **LangGraph** for the agent pipeline, **Groq (Llama 3.3 70B)** for synthesis, **BAAI/bge-reranker-base** for cross-encoder reranking, **pgvector** for semantic caching, and **Serper + crawl4ai** for live web research.
+This project is written in **Python** and **FastAPI**, uses **LangGraph** for the agent pipeline, **Groq (GPT-OSS 120B)** for synthesis, **FlashRank** for lightweight reranking, **pgvector** for semantic caching, **NewsAPI + crawl4ai** for live web research, and **Langfuse** for LLM call tracing.
 
 **Live Website**: https://dropread.site/
 
@@ -19,20 +19,20 @@ This project is written in **Python** and **FastAPI**, uses **LangGraph** for th
 
 ![Architecture](docs/Arch.png)
 
-The core is a **LangGraph** pipeline with 6 nodes and **PostgreSQL** _checkpointing_ for resumable execution:
+Every topic first passes through a **Gatekeeper** — a structured-output LLM call that validates, canonicalizes, and generates search queries — before ever reaching the pipeline. The **LangGraph** pipeline itself has 5 nodes with **PostgreSQL** _checkpointing_ for resumable execution, and every run is traced end-to-end in **Langfuse** (tagged by `pipeline_mode` and keyed to the digest ID):
 
-query_generation → search → web_crawl → validation → rerank → synthesis
+gatekeeper → search → web_crawl → validation → rerank → synthesis
 
-1. Query generation — rewrites the user's topic into an optimized Serper search query
-2. Search — fetches top 20 organic results via Serper API
-3. Web crawl — tiered fetching: `curl_cffi` (TLS fingerprint spoofing) → `crawl4ai` (Playwright/Chromium for JS-heavy sites) → `Serper snippet fallback`. WAF detection skips challenge pages automatically.
-4. Validation — LLM filters crawled pages to only those genuinely relevant to the topic
-5. Rerank — `BAAI/bge-reranker-base` cross-encoder scores each page against the topic; top-N kept
-6. Synthesis — `Llama 3.3 70B` synthesizes a readable newsletter from the surviving sources
+0. Gatekeeper — validates the topic is a legitimate, safe, newsletter-worthy subject (not gibberish, unsafe, unanswerable, or a one-off factual lookup); canonicalizes it (e.g. "AMD" → "Advanced Micro Devices") for consistent caching; generates a broad + narrow query pair
+1. Search — queries NewsAPI with the broad query, automatically retrying with the narrower fallback query if the first returns zero results
+2. Web crawl — tiered fetching: `curl_cffi` (TLS fingerprint spoofing) → `crawl4ai` (Playwright/Chromium for JS-heavy sites) → search snippet fallback. WAF detection skips challenge pages automatically.
+3. Validation — LLM filters crawled pages to only those genuinely relevant to the topic
+4. Rerank — `FlashRank` (nano model, ~4MB) scores each page against the topic; top-N kept
+5. Synthesis — `GPT-OSS 120B` (via Groq) synthesizes a readable newsletter from the surviving sources, using a mode-specific prompt (`news_roundup` / `deep_dive`)
 
-- Semantic cache: Topics are embedded with **BAAI/bge-small-en-v1.5** and compared against a `pgvector` HNSW index (cosine similarity ≥ 0.82 = cache hit, 3-day TTL). Similar topics like "rust async" and "async rust programming" reuse the same digest, skipping the pipeline entirely.
-
+- Semantic cache: two-tier lookup — an exact match on a normalized cache slug first (instant), falling back to `pgvector` HNSW cosine similarity on **BAAI/bge-small-en-v1.5** embeddings (≥ 0.82 = hit) if no exact match exists. Cached results older than 3 days get a lightweight NewsAPI freshness check before being trusted, rather than being served blindly.
 - Scheduler: **APScheduler** fires every 15 minutes inside **FastAPI**'s lifespan. _next_delivery_ is bumped before pipeline execution — a failed run never causes infinite retries.
+- Observability: every pipeline run is traced in **Langfuse** via a `CallbackHandler` bound to the digest ID, with each LLM call (gatekeeper, validation, synthesis) visible as a step in the trace — makes it possible to inspect exactly what a model saw and returned for any given digest, not just the final output.
 
 ---
 
@@ -41,24 +41,27 @@ query_generation → search → web_crawl → validation → rerank → synthesi
 | Layer | Tech |
 |-------|------|
 | Backend | FastAPI + async SQLAlchemy + PostgreSQL (Supabase) |
-| AI pipeline | LangGraph + LangChain + Groq (Llama 3.3 70B) |
-| ML models | `BAAI/bge-small-en-v1.5` (embeddings), `BAAI/bge-reranker-base` (cross-encoder) |
+| AI pipeline | LangGraph + LangChain + Groq (GPT-OSS 120B for synthesis, GPT-OSS 20B for the gatekeeper) |
+| ML models | `BAAI/bge-small-en-v1.5` (embeddings), `FlashRank` nano (reranking) |
 | Vector search | pgvector with HNSW index |
 | Web crawling | `curl_cffi` + `crawl4ai` (Playwright/Chromium) + `trafilatura` |
+| Search | NewsAPI |
 | Frontend | HTMX + AlpineJs + Jinja2 |
 | Email | Resend |
 | Deployment | AWS EC2 (t3.small) + Docker + Caddy (auto HTTPS) |
 | CI/CD | GitHub Actions |
-| Observability | CloudWatch |
+| Observability | CloudWatch (infra logs) + Langfuse (LLM call tracing) |
 
 ## Features
 
-1. Live pipeline status - HTMX polls every 2s; triggers a digest-done event when ready
-2. Email subscriptions - per-digest schedule (day + time), stored in UTC, displayed in local timezone
-3. Digest archive - all past emailed digests preserved and browsable per topic
-4. Semantic cache - similar topics return cached results instantly, no LLM call
-5. Security - double-submit cookie `CSRF`, `SSRF` protection, `SlowAPI` rate limiting, `DOMPurify XSS` sanitization
-6. Kill switch - synthesis node checks if digest was deleted mid-run before spending tokens
+1. Input gatekeeper - LLM-validated topic gate rejects gibberish, unsafe content, prompt injection attempts, and non-newsletter-worthy topics before any search/crawl cost is spent
+2. Live pipeline status - HTMX polls every 2s; triggers a digest-done event when ready
+3. Email subscriptions - per-digest schedule (day + time), stored in UTC, displayed in local timezone
+4. Digest archive - all past emailed digests preserved and browsable per topic
+5. Two-tier semantic cache - exact-slug and embedding-similarity lookups return cached results instantly, no LLM call, with freshness triage on aged entries
+6. LLM tracing - every pipeline run traced in Langfuse, tagged by pipeline mode, for step-by-step debugging of what each model call actually saw and returned
+7. Security - double-submit cookie `CSRF`, `SSRF` protection, `SlowAPI` rate limiting, `DOMPurify XSS` sanitization
+8. Kill switch - synthesis node checks if digest was deleted mid-run before spending tokens
 
 ---
 
@@ -76,11 +79,14 @@ POSTGRES_PORT=
 POSTGRES_DB=
 SECRET_KEY=
 GROQ_API_KEY=
-SERPER_API_KEY=
+NEWSAPI_KEY=
 RESEND_API_KEY=
 GOOGLE_CLIENT_ID=
 GOOGLE_CLIENT_SECRET=
 RESEND_FROM_EMAIL=onboarding@resend.dev
+LANGFUSE_PUBLIC_KEY=
+LANGFUSE_SECRET_KEY=
+LANGFUSE_BASE_URL=https://cloud.langfuse.com
 APP_ENV=local
 APP_URL=http://127.0.0.1:8000
 ALLOWED_ORIGINS=*
@@ -101,17 +107,17 @@ python -c "import secrets; print(secrets.token_hex(32))"
 - **Option 2 — Local PostgreSQL (15+ with pgvector installed):**
 
   Install pgvector first:
-  ```bash
+```bash
   # Mac
   brew install pgvector
   # Ubuntu
   apt install postgresql-15-pgvector
-  ```
+```
 
   Then create the database:
-  ```bash
+```bash
   psql -U postgres -c "CREATE DATABASE dropread;"
-  ```
+```
 
   Set `POSTGRES_HOST=localhost` and `POSTGRES_DB=dropread` in `.env.local`.
 
@@ -127,8 +133,9 @@ _Note: Supabase recommended for local dev too, free tier is sufficient. Migratio
 ## 4. Grab other API keys
 
 - Groq: [console.groq.com](https://console.groq.com)
-- Serper: [serper.dev](https://serper.dev)
+- NewsAPI: [newsapi.org](https://newsapi.org)
 - Resend: [resend.com](https://resend.com)
+- Langfuse: [cloud.langfuse.com](https://cloud.langfuse.com) (free tier is sufficient)
 
 Note: for local dev, Resend allows sending from `onboarding@resend.dev` 
 to your registered email only. Set `RESEND_FROM_EMAIL=onboarding@resend.dev` 
@@ -143,7 +150,7 @@ uv run alembic upgrade head
 uv run uvicorn src.ai_newsletter.app:app --reload
 ```
 
-> **Note:** The first time you generate a topic, it will take 1-2 minutes to download ~500MB of ML models.
+> **Note:** The first time you generate a topic, it will take 1-2 minutes to download ML models.
 
 > Linux users should run  `uv run playwright install-deps chromium` 
 
@@ -165,4 +172,4 @@ uv run pytest tests/ -v
 - migrate runs `alembic upgrade head` against production `Supabase` before deploy
 - deploy SSH into EC2, pulls base image from GHCR, rebuilds app layer only
 
-Note: Base image (~650MB) includes Chromium, PyTorch CPU, and both ML models pre-downloaded. App layer rebuilds in seconds on code-only changes.
+Note: Base image includes Chromium, PyTorch CPU, and the embedding + reranking models pre-downloaded. App layer rebuilds in seconds on code-only changes.
