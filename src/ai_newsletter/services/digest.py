@@ -13,7 +13,9 @@ from src.ai_newsletter.services.cache import get_cached_digest, save_to_cache
 logging.basicConfig(level=logging.INFO)
 
 
-async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
+async def create_digest(
+    topic: str, digest_id: str, user_id: str = "anon", skip_cache: bool = False
+):
     logger = logging.getLogger(__name__)
 
     gatekeeper_result = await gatekeeper_check({"topic": topic, "digest_id": digest_id})
@@ -86,6 +88,7 @@ async def create_digest(topic: str, digest_id: str, skip_cache: bool = False):
             fallback_query=gatekeeper_result["fallback_query"],
             pipeline_mode=gatekeeper_result["pipeline_mode"],
             assessment=assessment,
+            user_id=user_id,
         )
 
         crawled_pages = final_state.get("state_result_page", {})

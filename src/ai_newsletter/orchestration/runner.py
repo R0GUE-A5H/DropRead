@@ -3,6 +3,7 @@ import logging
 from datetime import UTC, datetime
 
 from src.ai_newsletter.core.config import get_settings
+from src.ai_newsletter.core.llm import langfuse_trace
 from src.ai_newsletter.orchestration.nodes.search import newsapi
 from src.ai_newsletter.orchestration.states import TopicAssessment
 
@@ -16,10 +17,18 @@ async def run_pipeline(
     pipeline_mode: str,
     assessment: TopicAssessment,
     fallback_query: str = "",
+    user_id: str = "anon",
 ) -> dict:
     from src.ai_newsletter.orchestration import graph
 
-    config = {"configurable": {"thread_id": digest_id}}
+    langfuse_callback = langfuse_trace(
+        trace_id=digest_id, user_id=user_id, tags=[pipeline_mode, "async_pipeline"]
+    )
+
+    config = {
+        "configurable": {"thread_id": digest_id},
+        "callbacks": [langfuse_callback] if langfuse_callback else [],
+    }
     return await graph.pipeline.ainvoke(
         {
             "topic": topic,

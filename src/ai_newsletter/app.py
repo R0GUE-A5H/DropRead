@@ -1,7 +1,11 @@
 # ruff: noqa: E402
+import asyncio
 import logging
 import os
+import sys
 
+if sys.platform == "win32":
+    asyncio.set_event_loop_policy(asyncio.WindowsProactorEventLoopPolicy())
 from src.ai_newsletter.router import digest_router
 from src.ai_newsletter.utils.csrf import generate_csrf_token, set_csrf_cookie
 from src.ai_newsletter.utils.logging_config import setup_logging
@@ -14,8 +18,7 @@ os.environ["HF_HUB_DISABLE_PROGRESS_BARS"] = "1"
 os.environ["TRANSFORMERS_NO_ADVISORY_WARNINGS"] = "1"
 setup_logging()
 logger = logging.getLogger(__name__)
-import asyncio
-import sys
+
 from contextlib import asynccontextmanager
 
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
@@ -36,9 +39,6 @@ from src.ai_newsletter.services.scheduler import run_scheduled_digests
 from src.ai_newsletter.utils.dependencies import settings, verify_csrf
 from src.ai_newsletter.utils.limiter import limiter
 from src.ai_newsletter.utils.metrics import MetricsMiddleware
-
-if sys.platform == "win32":
-    asyncio.set_event_loop_policy(asyncio.WindowsProactorEventLoopPolicy())
 
 
 @asynccontextmanager

@@ -97,7 +97,9 @@ async def init_pipeline(
         )
         await db.commit()
         await db.refresh(digest)
-        background_tasks.add_task(create_digest, topic, str(digest.id))
+        background_tasks.add_task(
+            create_digest, topic, str(digest.id), user_id=user["id"]
+        )
         return existing_response(digest)
     count_stmt = select(func.count(models.Digest.title.distinct())).where(
         models.Digest.user_id == uuid.UUID(user["id"])
@@ -134,5 +136,5 @@ async def init_pipeline(
     db.add(digest)
     await db.commit()
     await db.refresh(digest)
-    background_tasks.add_task(create_digest, topic, str(digest.id))
+    background_tasks.add_task(create_digest, topic, str(digest.id), user_id=user["id"])
     return new_response(digest)

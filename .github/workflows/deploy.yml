@@ -67,6 +67,9 @@ jobs:
           POSTGRES_HOST: localhost
           POSTGRES_PORT: 5432
           POSTGRES_DB: test
+          LANGFUSE_SECRET_KEY: test
+          LANGFUSE_PUBLIC_KEY: test
+          LANGFUSE_BASE_URL: test
           SECRET_KEY: test-secret-key-for-ci-only
           GROQ_API_KEY: test
           NEWSAPI_KEY: test
@@ -93,6 +96,9 @@ jobs:
       POSTGRES_DB: ${{ secrets.POSTGRES_DB }}
       SECRET_KEY: test-secret-key-for-ci-only
       GROQ_API_KEY: test
+      LANGFUSE_SECRET_KEY: test
+      LANGFUSE_PUBLIC_KEY: test
+      LANGFUSE_BASE_URL: test
       SERPER_API_KEY: test
       RESEND_API_KEY: test
       GOOGLE_CLIENT_ID: test

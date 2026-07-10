@@ -26,9 +26,13 @@ class Settings(BaseSettings):
     allowed_origins: str = "*"
 
     serper_api_key: str
-    news_page_num: int = 15
+    news_page_num: int = 12
     resend_api_key: str
     newsapi_key: str
+
+    LANGFUSE_PUBLIC_KEY: str
+    LANGFUSE_SECRET_KEY: str
+    LANGFUSE_BASE_URL: str = "https://cloud.langfuse.com"
 
     google_client_id: str
     google_client_secret: str

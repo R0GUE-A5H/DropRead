@@ -25,7 +25,9 @@ async def validation_node(state: GraphState):
         for url, page in crawled_pages_data.items()
     }
 
-    structured_validator = classifier_llm.with_structured_output(ValidatorAgent)
+    structured_validator = classifier_llm.with_structured_output(
+        ValidatorAgent, method="json_mode"
+    )
 
     validation_result = await structured_validator.ainvoke(
         synth_prompt.format(

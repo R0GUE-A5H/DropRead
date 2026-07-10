@@ -98,10 +98,14 @@ CRITERIA FOR DROPPING A URL (Set to REMOVE if true):
 4. Superficial Mention: The text only mentions the topic or corporate brand name in passing without providing analytical substance.
 
 OUTPUT REQUIREMENT:
-You MUST use the provided tool schema to return the final list of clean URLs to KEEP for the synthesis layer. Do not output raw text, code blocks, or conversational explanations.
+Respond with ONLY a single valid JSON object and nothing else — no preamble, no code blocks, no explanations.
+The JSON object must have exactly this shape:
+{{
+  "final_url": ["<url1>", "<url2>", ...]
+}}
+"final_url" must be a list of the full URL strings (copied exactly as given in the input keys) that should be KEPT. Return an empty list if none qualify.
 """,
 )
-
 
 summarization_prompt = PromptTemplate(
     input_variables=["validated_contents", "canonical_title", "pipeline_mode"],

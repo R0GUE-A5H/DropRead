@@ -280,7 +280,7 @@ async def web_crawl(
                 return await asyncio.wait_for(
                     crawl_one(u, snippets.get(u, "")), timeout=25.0
                 )
-            except asyncio.TimeoutError:
+            except TimeoutError:
                 logger.warning(
                     f"Task dropped: Crawler slot execution timed out for {u}"
                 )
@@ -330,7 +330,7 @@ async def node_web_crawl(state: GraphState) -> dict:
     await update_status(state, "running", "Crawling Internet...")
     try:
         result_pages = await asyncio.wait_for(web_crawl(urls, snippets), timeout=110.0)
-    except asyncio.TimeoutError:
+    except TimeoutError:
         logger.warning("Global crawl timeout boundary breached.")
         result_pages = []
 

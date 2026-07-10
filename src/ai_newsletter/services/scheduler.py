@@ -97,7 +97,12 @@ async def run_scheduled_digests():
                 await db.refresh(new_digest)
                 new_digest_id = str(new_digest.id)
 
-            await create_digest(item["title"], new_digest_id, skip_cache=True)
+            await create_digest(
+                item["title"],
+                new_digest_id,
+                skip_cache=True,
+                user_id=str(item["user_id"]),
+            )
 
             async with async_session() as db:
                 result = await db.execute(
