@@ -51,12 +51,12 @@ A PostgreSQL queue keeps slot uniqueness and content publication in the same dat
 
 ## Original application on Windows
 
-The original FastAPI application runs at http://localhost:8080/ using the separate dropread_app database on the same loopback PostgreSQL instance. Use the same hostname throughout OAuth. For OAuth, register http://localhost:8080/auth/google/callback. The synthetic page stays on 8000.
+The [local desktop app](http://localhost:8080/) runs on your computer using the separate dropread_app database on the same loopback PostgreSQL instance. Use the same hostname throughout OAuth. For OAuth, register the local callback URI `http://localhost:8080/auth/google/callback`. The synthetic page stays on 8000.
 
 - Run `.\dev.cmd original` to migrate the application database and start the original server. Run `.\dev.cmd original-stop` to stop it independently.
 - Run `.\dev.cmd keys` to replace the provider bundle through a Windows dialog. Enter all seven fields or paste the labelled block using the button. This writes a Windows current-user encrypted file outside the checkout, checks provider metadata and restarts the original app. Clear the clipboard after pasting. Do not put credentials in source code, command arguments or a synced .env file.
-- Run `.\dev.cmd providers` to repeat metadata requests. [Provider status](http://localhost:8080/local/providers) shows the last results. Access to model listings, domains, sources and projects does not establish delivery, generation, sign-in or available billing quota. Google requires browser consent.
-- Use [readiness](http://localhost:8080/local/ready) to check database availability and configuration. The app uses a separate random session signing key. When keys are saved, original process output is discarded to prevent credential logging.
+- Run `.\dev.cmd providers` to repeat metadata requests. [Local provider status](http://localhost:8080/local/providers) shows the last results. Access to model listings, domains, sources and projects does not establish delivery, generation, sign-in or available billing quota. Google requires browser consent.
+- Use [local readiness](http://localhost:8080/local/ready) to check database availability and configuration. The app uses a separate random session signing key. When keys are saved, original process output is discarded to prevent credential logging.
 - Desktop mode disables the scheduler, email sends and remote tracing. Manual generation can use provider quota. Confirm free-tier availability first. No Serper credential is needed by the current NewsAPI search path.
 - The default down command stops both applications and preserves the database volume. Restart reopens the original app if it was running. Never use the production Compose stack for this profile.
 

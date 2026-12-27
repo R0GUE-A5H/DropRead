@@ -2,7 +2,7 @@
 
 See the [release handover](FINAL-HANDOVER.md) for current desktop integration, measurements and limitations.
 
-Run `dev monitoring`, then `dev monitoring-status`. Open `dev dashboard` or `dev traces`. The [dashboard](http://127.0.0.1:13000/d/dropread/local), [Prometheus](http://127.0.0.1:19090) and [Jaeger](http://127.0.0.1:16686) are loopback-only. Run `dev browser` for traffic. Allow five seconds for export and two minutes for rate windows. Stop with `dev monitoring-stop`. Already initialized exporters may retry until the fixture processes restart.
+Run `dev monitoring`, then `dev monitoring-status`. Open `dev dashboard` or `dev traces`. These demo links work only on the computer running the monitoring stack. Open the [local Grafana dashboard](http://127.0.0.1:13000/d/dropread/local), [local Prometheus metrics](http://127.0.0.1:19090) or [local Jaeger traces](http://127.0.0.1:16686). Run `dev browser` for traffic. Allow five seconds for export and two minutes for rate windows. Stop with `dev monitoring-stop`. Already initialized exporters may retry until the fixture processes restart.
 
 The fixture API injects W3C traceparent into new PostgreSQL jobs. Workers extract it and start render spans, including retries. Scheduled jobs can start independent traces. The OpenTelemetry SDK exports OTLP HTTP to Prometheus and Jaeger. Grafana reads both in the Compose network. No topics, source bodies or account identifiers are labels.
 
