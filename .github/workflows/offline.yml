@@ -1,0 +1,48 @@
+name: Offline checks
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg18
+        env:
+          POSTGRES_USER: dropread_test
+          POSTGRES_DB: dropread_test
+          POSTGRES_PASSWORD: fixture
+        ports:
+          - 127.0.0.1:55432:5432
+        options: --health-cmd "pg_isready -U dropread_test" --health-interval 5s --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked --group dev
+      - run: uv run --locked python dev.py check
+      - name: Disposable service migrations and races
+        env:
+          POSTGRES_USER: dropread_test
+          POSTGRES_DB: dropread_test
+          POSTGRES_PASSWORD: fixture
+          POSTGRES_HOST: 127.0.0.1
+          POSTGRES_PORT: "55432"
+          GROQ_API_KEY: fixture
+          SERPER_API_KEY: fixture
+          RESEND_API_KEY: fixture
+          NEWSAPI_KEY: fixture
+          LANGFUSE_PUBLIC_KEY: fixture
+          LANGFUSE_SECRET_KEY: fixture
+          GOOGLE_CLIENT_ID: fixture
+          GOOGLE_CLIENT_SECRET: fixture
+          SECRET_KEY: fixture
+          APP_ENV: offline
+          DROPREAD_LOCAL: fixtures
+          LANGFUSE_TRACING_ENABLED: "false"
+        run: |
+          uv run --locked alembic upgrade head
+          uv run --locked alembic check
+          uv run --locked python db_checks.py
+          uv run --locked python scheduler_check.py
+          uv run --locked python resume_check.py stop
+          uv run --locked python resume_check.py resume
