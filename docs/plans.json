@@ -1,0 +1,29 @@
+{
+  "recall10": 0.9,
+  "hnsw_bytes": 2064384,
+  "vector": [
+    "Limit  (cost=411.66..425.83 rows=10 width=11) (actual time=0.716..0.730 rows=10.00 loops=1)",
+    "  Buffers: shared hit=625",
+    "  ->  Index Scan using digest_cache_embedding_idx on digest_cache  (cost=411.66..1832.04 rows=1002 width=11) (actual time=0.715..0.728 rows=10.00 loops=1)",
+    "        Order By: (topic_embedding <=> '<fixture vector>'::vector)",
+    "        Index Searches: 1",
+    "        Buffers: shared hit=625",
+    "Planning:",
+    "  Buffers: shared hit=1",
+    "Planning Time: 0.071 ms",
+    "Execution Time: 0.749 ms"
+  ],
+  "claim": [
+    "Limit  (cost=0.15..8.18 rows=1 width=30) (actual time=0.014..0.014 rows=0.00 loops=1)",
+    "  Buffers: shared hit=3",
+    "  ->  LockRows  (cost=0.15..8.18 rows=1 width=30) (actual time=0.014..0.014 rows=0.00 loops=1)",
+    "        Buffers: shared hit=3",
+    "        ->  Index Scan using due_jobs on jobs  (cost=0.15..8.17 rows=1 width=30) (actual time=0.013..0.013 rows=0.00 loops=1)",
+    "              Index Cond: (available <= now())",
+    "              Filter: (state = ANY ('{queued,running}'::text[]))",
+    "              Index Searches: 1",
+    "              Buffers: shared hit=3",
+    "Planning Time: 0.113 ms",
+    "Execution Time: 0.028 ms"
+  ]
+}

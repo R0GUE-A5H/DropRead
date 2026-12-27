@@ -9,7 +9,14 @@ import os
 from dotenv import load_dotenv
 
 env = os.getenv("APP_ENV", "local")
-load_dotenv(f".env.{env}")
+if env == "offline":
+    from briefing.jobs import guard
+    guard(os.environ)
+elif env=="desktop":
+    from provider_local import check_target
+    check_target(os.environ)
+else:
+    load_dotenv(f".env.{env}")
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
@@ -96,4 +103,3 @@ if context.is_offline_mode():
     run_migrations_offline()
 else:
     run_migrations_online()
-

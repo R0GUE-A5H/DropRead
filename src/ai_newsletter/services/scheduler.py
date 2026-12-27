@@ -3,11 +3,14 @@ import uuid
 from datetime import UTC, datetime, timedelta
 
 from sqlalchemy import select, update
+from sqlalchemy.orm import aliased
 
 from src.ai_newsletter.database.engine import async_session
-from src.ai_newsletter.models.models import Digest, User
+from src.ai_newsletter.models.models import Digest, ScheduledMail, User
 from src.ai_newsletter.services.digest import create_digest
-from src.ai_newsletter.services.digest_email import send_digest_email
+from src.ai_newsletter.services.digest_email import MailOutcome, send_digest_email
+from src.ai_newsletter.services.generation import generate_pending
+from src.ai_newsletter.utils import telemetry
 
 logger = logging.getLogger(__name__)
 DAYS = {
@@ -57,6 +60,7 @@ async def run_scheduled_digests():
                 "id": d.id,
                 "user_id": d.user_id,
                 "title": d.title,
+                "slot": d.next_delivery,
                 "delivery_day": d.delivery_day,
                 "delivery_time": d.delivery_time,
                 "email": u.email,
@@ -69,98 +73,109 @@ async def run_scheduled_digests():
     for item in due:
         try:
             async with async_session() as db:
-                await db.execute(
+                # Compare the exact observed slot. PostgreSQL rechecks this predicate
+                # after waiting on any concurrent subscription update.
+                claimed = await db.execute(
                     update(Digest)
-                    .where(Digest.id == item["id"])
+                    .where(
+                        Digest.id == item["id"],
+                        Digest.auto_digest.is_(True),
+                        Digest.status == "ready",
+                        Digest.next_delivery == item["slot"],
+                    )
                     .values(
                         next_delivery=next_delivery_dt(
                             item["delivery_day"], item["delivery_time"]
                         )
                     )
                 )
-                await db.commit()
-            async with async_session() as db:
+                if not claimed.rowcount:
+                    continue
                 new_digest = Digest(
+                    id=uuid.uuid4(),
                     user_id=item["user_id"],
                     title=item["title"],
                     content="",
                     status="running",
-                    auto_digest=False,  # we keep just once instane to True
-                    # delivery_day=item["delivery_day"],
-                    # delivery_time=item["delivery_time"],
-                    # next_delivery=next_delivery_dt(
-                    #     item["delivery_day"], item["delivery_time"]
-                    # ),
+                    auto_digest=False,
                 )
                 db.add(new_digest)
-                await db.commit()
-                await db.refresh(new_digest)
-                new_digest_id = str(new_digest.id)
-
-            await create_digest(
-                item["title"],
-                new_digest_id,
-                skip_cache=True,
-                user_id=str(item["user_id"]),
-            )
-
-            async with async_session() as db:
-                result = await db.execute(
-                    select(Digest).where(Digest.id == uuid.UUID(new_digest_id))
-                )
-                fresh = result.scalar_one_or_none()
-
-            if not fresh or fresh.status != "ready":
-                logger.error(
-                    f"Digest {new_digest_id} not ready after pipeline, skipping"
-                )
-                async with async_session() as db:
-                    await db.execute(
-                        update(Digest)
-                        .where(Digest.id == uuid.UUID(new_digest_id))
-                        .values(status="failed", current_step="Scheduled run failed")
+                await db.flush()
+                db.add(
+                    ScheduledMail(
+                        digest_id=new_digest.id,
+                        subscription=item["id"],
+                        slot=item["slot"].replace(tzinfo=UTC),
+                        state="queued",
                     )
-                    await db.commit()
+                )
+                await db.commit()
+        except Exception as exc:
+            logger.error(
+                "Scheduled digest %s failed (%s)", item["id"], type(exc).__name__
+            )
+    await generate_pending(create_digest)
+    await dispatch_pending()
+
+
+async def dispatch_pending():
+    subscription = aliased(Digest)
+    async with async_session() as db:
+        result = await db.execute(
+            select(Digest, User)
+            .join(User, Digest.user_id == User.id)
+            .join(ScheduledMail, ScheduledMail.digest_id == Digest.id)
+            .join(subscription, subscription.id == ScheduledMail.subscription)
+            .where(
+                ScheduledMail.state == "pending",
+                Digest.status == "ready",
+                subscription.auto_digest.is_(True),
+                subscription.user_id == Digest.user_id,
+                User.email_notifications.is_(True),
+            )
+            .order_by(ScheduledMail.slot)
+            .limit(50)
+        )
+        pending = [(d.id, u.email, d.title, d.content) for d, u in result.all()]
+    for job, email, title, body in pending:
+        # A crash after this commit could have occurred on either side of provider
+        # acceptance. Never silently resend or report delivery in that case.
+        async with async_session() as db:
+            claimed = await db.execute(
+                update(ScheduledMail)
+                .where(
+                    ScheduledMail.digest_id == job,
+                    ScheduledMail.state == "pending",
+                    ScheduledMail.subscription.in_(
+                        select(Digest.id).where(Digest.auto_digest.is_(True))
+                    ),
+                )
+                .values(state="indeterminate")
+            )
+            if not claimed.rowcount:
                 continue
-
-            await send_digest_email(
-                to_email=item["email"],
-                topic=fresh.title,
-                content=fresh.content,
-                digest_id=str(fresh.id),
+            await db.commit()
+        try:
+            with telemetry.span("mail.submit"):
+                outcome = await send_digest_email(
+                    to_email=email, topic=title, content=body, digest_id=str(job)
+                )
+        except (TimeoutError, ConnectionError) as exc:
+            logger.warning("Mail outcome unavailable (%s)", type(exc).__name__)
+            outcome = MailOutcome.UNKNOWN
+        telemetry.count("mail_" + outcome.name.lower())
+        async with async_session() as db:
+            await db.execute(
+                update(ScheduledMail)
+                .where(
+                    ScheduledMail.digest_id == job,
+                    ScheduledMail.state == "indeterminate",
+                )
+                .values(state=outcome.value)
             )
-
-            async with async_session() as db:
-                await db.execute(
-                    update(Digest)
-                    .where(Digest.id == fresh.id)
-                    .values(current_step="Emailed")
-                )
-                await db.commit()
-
-            async with async_session() as db:
-                await db.execute(
-                    update(Digest)
-                    .where(Digest.id == item["id"])
-                    .values(
-                        next_delivery=next_delivery_dt(
-                            item["delivery_day"], item["delivery_time"]
-                        )
-                    )
-                )
-                await db.commit()
-
-        except Exception as e:
-            logger.error(f"Scheduler failed for {item['id']}: {e}", exc_info=True)
-            async with async_session() as db:
-                await db.execute(
-                    update(Digest)
-                    .where(Digest.id == item["id"])
-                    .values(
-                        next_delivery=next_delivery_dt(
-                            item["delivery_day"], item["delivery_time"]
-                        )
-                    )
-                )
-                await db.commit()
-            continue
+            await db.execute(
+                update(Digest)
+                .where(Digest.id == job)
+                .values(current_step=outcome.value)
+            )
+            await db.commit()

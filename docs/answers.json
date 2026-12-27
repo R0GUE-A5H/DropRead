@@ -1,0 +1,1636 @@
+{
+  "approved funding for solar farms": {
+    "outcome": "excerpt",
+    "ids": [
+      "D001",
+      "D003",
+      "D002",
+      "D009",
+      "D005",
+      "D004",
+      "D007",
+      "D006",
+      "D010",
+      "D008"
+    ],
+    "ms": 487.4259000062011
+  },
+  "What repairs affect photovoltaic panels": {
+    "outcome": "excerpt",
+    "ids": [
+      "D003",
+      "D007",
+      "D009",
+      "D001",
+      "D005"
+    ],
+    "ms": 129.44739998783916
+  },
+  "staff courses on inverters": {
+    "outcome": "excerpt",
+    "ids": [
+      "D002",
+      "D010",
+      "D004",
+      "D006",
+      "D008"
+    ],
+    "ms": 134.73550000344403
+  },
+  "What held up solar farms": {
+    "outcome": "excerpt",
+    "ids": [
+      "D003",
+      "D005",
+      "D001",
+      "D009",
+      "D008",
+      "D002",
+      "D007",
+      "D010",
+      "D004",
+      "D006"
+    ],
+    "ms": 228.21560001466423
+  },
+  "reuse of waste from photovoltaic panels": {
+    "outcome": "excerpt",
+    "ids": [
+      "D001",
+      "D005",
+      "D007",
+      "D009",
+      "D003"
+    ],
+    "ms": 232.8486000187695
+  },
+  "solar farms insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D001",
+      "D003",
+      "D005",
+      "D002",
+      "D009",
+      "D007",
+      "D006",
+      "D008",
+      "D004",
+      "D010"
+    ],
+    "ms": 133.73060000594705
+  },
+  "approved funding for underwater turbines": {
+    "outcome": "excerpt",
+    "ids": [
+      "D011",
+      "D015",
+      "D017",
+      "D013",
+      "D019"
+    ],
+    "ms": 121.6980000026524
+  },
+  "What repairs affect marine cables": {
+    "outcome": "excerpt",
+    "ids": [
+      "D016",
+      "D018",
+      "D014",
+      "D020",
+      "D012"
+    ],
+    "ms": 134.112899977481
+  },
+  "staff courses on tidal power": {
+    "outcome": "excerpt",
+    "ids": [
+      "D015",
+      "D013",
+      "D011",
+      "D016",
+      "D019",
+      "D012",
+      "D014",
+      "D018",
+      "D017",
+      "D020"
+    ],
+    "ms": 130.19379999605007
+  },
+  "What held up underwater turbines": {
+    "outcome": "excerpt",
+    "ids": [
+      "D013",
+      "D017",
+      "D011",
+      "D019",
+      "D015"
+    ],
+    "ms": 132.36509999842383
+  },
+  "reuse of waste from marine cables": {
+    "outcome": "excerpt",
+    "ids": [
+      "D014",
+      "D012",
+      "D018",
+      "D016",
+      "D020"
+    ],
+    "ms": 124.5976000209339
+  },
+  "tidal power insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D015",
+      "D013",
+      "D014",
+      "D019",
+      "D017",
+      "D011",
+      "D012",
+      "D020",
+      "D016",
+      "D018"
+    ],
+    "ms": 126.89939999836497
+  },
+  "approved funding for floating foundations": {
+    "outcome": "excerpt",
+    "ids": [
+      "D030",
+      "D022",
+      "D028",
+      "D026",
+      "D024"
+    ],
+    "ms": 97.41420001955703
+  },
+  "What repairs affect offshore wind": {
+    "outcome": "excerpt",
+    "ids": [
+      "D029",
+      "D027",
+      "D030",
+      "D021",
+      "D022",
+      "D025",
+      "D028",
+      "D026",
+      "D024",
+      "D023"
+    ],
+    "ms": 134.00809999438934
+  },
+  "staff courses on rotor blades": {
+    "outcome": "excerpt",
+    "ids": [
+      "D025",
+      "D023",
+      "D027",
+      "D029",
+      "D021"
+    ],
+    "ms": 129.93639998603612
+  },
+  "What held up floating foundations": {
+    "outcome": "excerpt",
+    "ids": [
+      "D028",
+      "D030",
+      "D022",
+      "D024",
+      "D026"
+    ],
+    "ms": 244.08309999853373
+  },
+  "reuse of waste from offshore wind": {
+    "outcome": "excerpt",
+    "ids": [
+      "D025",
+      "D023",
+      "D024",
+      "D022",
+      "D029",
+      "D021",
+      "D026",
+      "D027",
+      "D030",
+      "D028"
+    ],
+    "ms": 137.24509999155998
+  },
+  "offshore wind insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D022",
+      "D030",
+      "D025",
+      "D023",
+      "D027",
+      "D029",
+      "D021",
+      "D024",
+      "D028",
+      "D026"
+    ],
+    "ms": 148.13059999141842
+  },
+  "approved funding for district heating": {
+    "outcome": "excerpt",
+    "ids": [
+      "D035",
+      "D036",
+      "D040",
+      "D034",
+      "D033",
+      "D031",
+      "D032",
+      "D039",
+      "D037"
+    ],
+    "ms": 133.859499997925
+  },
+  "What repairs affect heat pumps": {
+    "outcome": "excerpt",
+    "ids": [
+      "D037",
+      "D039",
+      "D035",
+      "D031",
+      "D033"
+    ],
+    "ms": 140.17600001534447
+  },
+  "staff courses on insulated pipes": {
+    "outcome": "excerpt",
+    "ids": [
+      "D032",
+      "D034",
+      "D038",
+      "D036",
+      "D040"
+    ],
+    "ms": 103.22769999038428
+  },
+  "What held up district heating": {
+    "outcome": "excerpt",
+    "ids": [
+      "D031",
+      "D035",
+      "D032",
+      "D036",
+      "D034",
+      "D033",
+      "D037",
+      "D039",
+      "D038",
+      "D040"
+    ],
+    "ms": 138.37219998822547
+  },
+  "reuse of waste from heat pumps": {
+    "outcome": "excerpt",
+    "ids": [
+      "D033",
+      "D035",
+      "D039",
+      "D037",
+      "D031"
+    ],
+    "ms": 120.29399999300949
+  },
+  "district heating insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D034",
+      "D035",
+      "D031",
+      "D033",
+      "D039",
+      "D037",
+      "D040",
+      "D032",
+      "D038",
+      "D036"
+    ],
+    "ms": 138.07829999132082
+  },
+  "approved funding for electric trains": {
+    "outcome": "excerpt",
+    "ids": [
+      "D047",
+      "D049",
+      "D041",
+      "D045",
+      "D043"
+    ],
+    "ms": 118.76529999426566
+  },
+  "What repairs affect signalling equipment": {
+    "outcome": "excerpt",
+    "ids": [
+      "D050",
+      "D046",
+      "D044",
+      "D042",
+      "D048",
+      "D130",
+      "D126",
+      "D124",
+      "D128"
+    ],
+    "ms": 106.56610000296496
+  },
+  "staff courses on urban rail": {
+    "outcome": "excerpt",
+    "ids": [
+      "D045",
+      "D041",
+      "D043",
+      "D049",
+      "D042",
+      "D047",
+      "D048",
+      "D046",
+      "D044",
+      "D050"
+    ],
+    "ms": 103.9763999870047
+  },
+  "What held up electric trains": {
+    "outcome": "excerpt",
+    "ids": [
+      "D045",
+      "D066",
+      "D041",
+      "D047",
+      "D064",
+      "D049"
+    ],
+    "ms": 151.3917000265792
+  },
+  "reuse of waste from signalling equipment": {
+    "outcome": "excerpt",
+    "ids": [
+      "D050",
+      "D042",
+      "D048",
+      "D046",
+      "D044",
+      "D130",
+      "D128",
+      "D122"
+    ],
+    "ms": 249.05220000073314
+  },
+  "urban rail insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D045",
+      "D048",
+      "D101",
+      "D043",
+      "D041",
+      "D049",
+      "D047",
+      "D044",
+      "D042",
+      "D046"
+    ],
+    "ms": 135.3073000209406
+  },
+  "approved funding for loading cranes": {
+    "outcome": "excerpt",
+    "ids": [
+      "D052",
+      "D056",
+      "D054",
+      "D060",
+      "D058"
+    ],
+    "ms": 122.01940000522882
+  },
+  "What repairs affect cargo shipping": {
+    "outcome": "excerpt",
+    "ids": [
+      "D053",
+      "D059",
+      "D058",
+      "D055",
+      "D057",
+      "D054",
+      "D052",
+      "D051",
+      "D056",
+      "D060"
+    ],
+    "ms": 140.15970000764355
+  },
+  "staff courses on container terminals": {
+    "outcome": "excerpt",
+    "ids": [
+      "D055",
+      "D053",
+      "D051",
+      "D059",
+      "D057"
+    ],
+    "ms": 134.82039998052642
+  },
+  "What held up loading cranes": {
+    "outcome": "excerpt",
+    "ids": [
+      "D060",
+      "D052",
+      "D058",
+      "D054",
+      "D056"
+    ],
+    "ms": 96.81359998648986
+  },
+  "reuse of waste from cargo shipping": {
+    "outcome": "excerpt",
+    "ids": [
+      "D055",
+      "D054",
+      "D053",
+      "D051",
+      "D056",
+      "D059",
+      "D060",
+      "D058",
+      "D057",
+      "D052"
+    ],
+    "ms": 152.4140000110492
+  },
+  "cargo shipping insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D052",
+      "D055",
+      "D053",
+      "D051",
+      "D059",
+      "D057",
+      "D054",
+      "D060",
+      "D056",
+      "D058"
+    ],
+    "ms": 137.688499991782
+  },
+  "approved funding for electric buses": {
+    "outcome": "excerpt",
+    "ids": [
+      "D069",
+      "D061",
+      "D063",
+      "D065",
+      "D067",
+      "D041",
+      "D068",
+      "D062",
+      "D070"
+    ],
+    "ms": 130.8906000049319
+  },
+  "What repairs affect battery coaches": {
+    "outcome": "excerpt",
+    "ids": [
+      "D065",
+      "D061",
+      "D067",
+      "D069",
+      "D063"
+    ],
+    "ms": 208.67459999863058
+  },
+  "staff courses on charging stations": {
+    "outcome": "excerpt",
+    "ids": [
+      "D066",
+      "D070",
+      "D062",
+      "D064",
+      "D068"
+    ],
+    "ms": 114.5620999741368
+  },
+  "What held up electric buses": {
+    "outcome": "excerpt",
+    "ids": [
+      "D065",
+      "D067",
+      "D066",
+      "D063",
+      "D064",
+      "D062",
+      "D043",
+      "D047",
+      "D068",
+      "D045"
+    ],
+    "ms": 157.81000000424683
+  },
+  "reuse of waste from battery coaches": {
+    "outcome": "excerpt",
+    "ids": [
+      "D063",
+      "D069",
+      "D065",
+      "D061",
+      "D067"
+    ],
+    "ms": 141.79069999954663
+  },
+  "electric buses insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D070",
+      "D064",
+      "D066",
+      "D043",
+      "D065",
+      "D063",
+      "D061",
+      "D069",
+      "D067"
+    ],
+    "ms": 96.74149999045767
+  },
+  "approved funding for protected routes": {
+    "outcome": "excerpt",
+    "ids": [
+      "D073",
+      "D079",
+      "D075",
+      "D071",
+      "D077"
+    ],
+    "ms": 96.02289999020286
+  },
+  "What repairs affect traffic counters": {
+    "outcome": "excerpt",
+    "ids": [
+      "D080",
+      "D076",
+      "D074",
+      "D078",
+      "D072"
+    ],
+    "ms": 191.85520001337864
+  },
+  "staff courses on cycle lanes": {
+    "outcome": "excerpt",
+    "ids": [
+      "D076",
+      "D080",
+      "D077",
+      "D078",
+      "D074",
+      "D075",
+      "D073",
+      "D079",
+      "D071",
+      "D072"
+    ],
+    "ms": 109.59320000256412
+  },
+  "What held up protected routes": {
+    "outcome": "excerpt",
+    "ids": [
+      "D075",
+      "D077",
+      "D071",
+      "D073",
+      "D079"
+    ],
+    "ms": 105.20580000593327
+  },
+  "reuse of waste from traffic counters": {
+    "outcome": "excerpt",
+    "ids": [
+      "D072",
+      "D074",
+      "D078",
+      "D080",
+      "D076"
+    ],
+    "ms": 145.50210000015795
+  },
+  "cycle lanes insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D079",
+      "D075",
+      "D073",
+      "D071",
+      "D077",
+      "D074",
+      "D072",
+      "D080",
+      "D076",
+      "D078"
+    ],
+    "ms": 110.64130000886507
+  },
+  "approved funding for research vessels": {
+    "outcome": "excerpt",
+    "ids": [
+      "D082",
+      "D084",
+      "D090",
+      "D086",
+      "D088"
+    ],
+    "ms": 129.83439999516122
+  },
+  "What repairs affect ocean mapping": {
+    "outcome": "excerpt",
+    "ids": [
+      "D086",
+      "D084",
+      "D088",
+      "D089",
+      "D081",
+      "D087",
+      "D090",
+      "D083",
+      "D085",
+      "D082"
+    ],
+    "ms": 185.0990999955684
+  },
+  "staff courses on sonar surveys": {
+    "outcome": "excerpt",
+    "ids": [
+      "D089",
+      "D083",
+      "D085",
+      "D081",
+      "D087"
+    ],
+    "ms": 155.26019997196272
+  },
+  "What held up research vessels": {
+    "outcome": "excerpt",
+    "ids": [
+      "D082",
+      "D088",
+      "D086",
+      "D084",
+      "D090"
+    ],
+    "ms": 96.5598999755457
+  },
+  "reuse of waste from ocean mapping": {
+    "outcome": "excerpt",
+    "ids": [
+      "D083",
+      "D087",
+      "D090",
+      "D082",
+      "D086",
+      "D089",
+      "D085",
+      "D081",
+      "D084",
+      "D088"
+    ],
+    "ms": 95.88249999796972
+  },
+  "ocean mapping insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D090",
+      "D087",
+      "D086",
+      "D088",
+      "D085",
+      "D083",
+      "D081",
+      "D084",
+      "D089",
+      "D082"
+    ],
+    "ms": 100.60169998905621
+  },
+  "approved funding for wildlife monitoring": {
+    "outcome": "excerpt",
+    "ids": [
+      "D093",
+      "D097",
+      "D091",
+      "D092",
+      "D094",
+      "D100",
+      "D096",
+      "D095",
+      "D099",
+      "D098"
+    ],
+    "ms": 122.76640001800843
+  },
+  "What repairs affect camera traps": {
+    "outcome": "excerpt",
+    "ids": [
+      "D093",
+      "D097",
+      "D095",
+      "D099",
+      "D091"
+    ],
+    "ms": 94.91459999117069
+  },
+  "staff courses on tracking collars": {
+    "outcome": "excerpt",
+    "ids": [
+      "D092",
+      "D094",
+      "D100",
+      "D096",
+      "D098"
+    ],
+    "ms": 97.51819999655709
+  },
+  "What held up wildlife monitoring": {
+    "outcome": "excerpt",
+    "ids": [
+      "D099",
+      "D091",
+      "D093",
+      "D095",
+      "D097",
+      "D098",
+      "D100",
+      "D096",
+      "D094",
+      "D092"
+    ],
+    "ms": 228.939900000114
+  },
+  "reuse of waste from camera traps": {
+    "outcome": "excerpt",
+    "ids": [
+      "D091",
+      "D095",
+      "D093",
+      "D099",
+      "D097"
+    ],
+    "ms": 140.92440000968054
+  },
+  "wildlife monitoring insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D093",
+      "D095",
+      "D091",
+      "D094",
+      "D099",
+      "D092",
+      "D097",
+      "D100",
+      "D098",
+      "D096"
+    ],
+    "ms": 121.42680000397377
+  },
+  "approved funding for street trees": {
+    "outcome": "excerpt",
+    "ids": [
+      "D109",
+      "D101",
+      "D105",
+      "D107",
+      "D103"
+    ],
+    "ms": 144.6146999951452
+  },
+  "What repairs affect irrigation systems": {
+    "outcome": "excerpt",
+    "ids": [
+      "D102",
+      "D106",
+      "D110",
+      "D104",
+      "D108",
+      "D152",
+      "D154",
+      "D158",
+      "D160"
+    ],
+    "ms": 125.27459999546409
+  },
+  "staff courses on urban forestry": {
+    "outcome": "excerpt",
+    "ids": [
+      "D049",
+      "D106",
+      "D102",
+      "D105",
+      "D041",
+      "D043",
+      "D044",
+      "D108",
+      "D047",
+      "D050"
+    ],
+    "ms": 126.09750000410713
+  },
+  "What held up street trees": {
+    "outcome": "excerpt",
+    "ids": [
+      "D107",
+      "D105",
+      "D103",
+      "D109",
+      "D101"
+    ],
+    "ms": 138.05440001306124
+  },
+  "reuse of waste from irrigation systems": {
+    "outcome": "excerpt",
+    "ids": [
+      "D108",
+      "D102",
+      "D110",
+      "D104",
+      "D158",
+      "D106",
+      "D154",
+      "D160"
+    ],
+    "ms": 140.75140000204556
+  },
+  "urban forestry insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D104",
+      "D101",
+      "D102",
+      "D042",
+      "D105",
+      "D103",
+      "D109",
+      "D107",
+      "D110",
+      "D108"
+    ],
+    "ms": 90.43829998699948
+  },
+  "approved funding for diving teams": {
+    "outcome": "excerpt",
+    "ids": [
+      "D112",
+      "D029",
+      "D019",
+      "D009",
+      "D114",
+      "D149",
+      "D116",
+      "D120",
+      "D089",
+      "D139"
+    ],
+    "ms": 136.4383000181988
+  },
+  "What repairs affect coral recovery": {
+    "outcome": "excerpt",
+    "ids": [
+      "D113",
+      "D119",
+      "D115",
+      "D118",
+      "D116",
+      "D059",
+      "D112",
+      "D111",
+      "D114",
+      "D109"
+    ],
+    "ms": 127.7774999907706
+  },
+  "staff courses on reef nurseries": {
+    "outcome": "excerpt",
+    "ids": [
+      "D119",
+      "D117",
+      "D111",
+      "D115",
+      "D113"
+    ],
+    "ms": 78.27220001490787
+  },
+  "What held up diving teams": {
+    "outcome": "excerpt",
+    "ids": [
+      "D019",
+      "D029",
+      "D009",
+      "D112",
+      "D120",
+      "D119",
+      "D149",
+      "D169",
+      "D089",
+      "D159"
+    ],
+    "ms": 136.61499999579974
+  },
+  "reuse of waste from coral recovery": {
+    "outcome": "excerpt",
+    "ids": [
+      "D009",
+      "D019",
+      "D116",
+      "D115",
+      "D049",
+      "D089",
+      "D109",
+      "D039",
+      "D118",
+      "D199"
+    ],
+    "ms": 135.29860001290217
+  },
+  "coral recovery insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D115",
+      "D009",
+      "D029",
+      "D039",
+      "D079",
+      "D113",
+      "D119",
+      "D111",
+      "D117",
+      "D114"
+    ],
+    "ms": 126.00419999216683
+  },
+  "approved funding for school meals": {
+    "outcome": "excerpt",
+    "ids": [
+      "D121",
+      "D129",
+      "D124",
+      "D127",
+      "D123",
+      "D125",
+      "D122",
+      "D130",
+      "D126"
+    ],
+    "ms": 131.1701999802608
+  },
+  "What repairs affect lunch programs": {
+    "outcome": "excerpt",
+    "ids": [
+      "D123",
+      "D129",
+      "D125",
+      "D127",
+      "D121"
+    ],
+    "ms": 124.30520000634715
+  },
+  "staff courses on kitchen equipment": {
+    "outcome": "excerpt",
+    "ids": [
+      "D042",
+      "D122",
+      "D126",
+      "D050",
+      "D130",
+      "D046",
+      "D128",
+      "D044",
+      "D048",
+      "D124"
+    ],
+    "ms": 127.84340002690442
+  },
+  "What held up school meals": {
+    "outcome": "excerpt",
+    "ids": [
+      "D124",
+      "D125",
+      "D129",
+      "D123",
+      "D121",
+      "D127",
+      "D122",
+      "D128",
+      "D126",
+      "D130"
+    ],
+    "ms": 129.10269998246804
+  },
+  "reuse of waste from lunch programs": {
+    "outcome": "excerpt",
+    "ids": [
+      "D123",
+      "D121",
+      "D129",
+      "D125",
+      "D127"
+    ],
+    "ms": 122.60989999049343
+  },
+  "school meals insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D125",
+      "D123",
+      "D121",
+      "D129",
+      "D127",
+      "D124",
+      "D122",
+      "D130",
+      "D126",
+      "D128"
+    ],
+    "ms": 125.46920002205297
+  },
+  "approved funding for book lending": {
+    "outcome": "excerpt",
+    "ids": [
+      "D133",
+      "D131",
+      "D139",
+      "D135"
+    ],
+    "ms": 132.97980002244003
+  },
+  "What repairs affect catalogue servers": {
+    "outcome": "excerpt",
+    "ids": [
+      "D132",
+      "D140",
+      "D134",
+      "D138",
+      "D136"
+    ],
+    "ms": 122.68260002019815
+  },
+  "staff courses on public libraries": {
+    "outcome": "excerpt",
+    "ids": [
+      "D138",
+      "D135",
+      "D133",
+      "D139",
+      "D131",
+      "D136",
+      "D137",
+      "D134",
+      "D132",
+      "D140"
+    ],
+    "ms": 124.75120002636686
+  },
+  "What held up book lending": {
+    "outcome": "excerpt",
+    "ids": [
+      "D135",
+      "D139",
+      "D131",
+      "D133",
+      "D137"
+    ],
+    "ms": 129.13040001876652
+  },
+  "reuse of waste from catalogue servers": {
+    "outcome": "excerpt",
+    "ids": [
+      "D134",
+      "D132",
+      "D140",
+      "D138",
+      "D136"
+    ],
+    "ms": 124.88499999744818
+  },
+  "public libraries insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D136",
+      "D135",
+      "D133",
+      "D131",
+      "D139",
+      "D137",
+      "D134",
+      "D132",
+      "D140",
+      "D138"
+    ],
+    "ms": 130.2237000199966
+  },
+  "approved funding for humidity sensors": {
+    "outcome": "excerpt",
+    "ids": [
+      "D146",
+      "D150",
+      "D142",
+      "D144",
+      "D148"
+    ],
+    "ms": 132.96540000010282
+  },
+  "What repairs affect museum archives": {
+    "outcome": "excerpt",
+    "ids": [
+      "D149",
+      "D147",
+      "D141",
+      "D144",
+      "D150",
+      "D143",
+      "D145",
+      "D148",
+      "D142",
+      "D146"
+    ],
+    "ms": 137.47600000351667
+  },
+  "staff courses on artifact storage": {
+    "outcome": "excerpt",
+    "ids": [
+      "D143",
+      "D145",
+      "D147",
+      "D149",
+      "D141"
+    ],
+    "ms": 134.2536000011023
+  },
+  "What held up humidity sensors": {
+    "outcome": "excerpt",
+    "ids": [
+      "D148",
+      "D150",
+      "D144",
+      "D142",
+      "D146"
+    ],
+    "ms": 136.1410999961663
+  },
+  "reuse of waste from museum archives": {
+    "outcome": "excerpt",
+    "ids": [
+      "D142",
+      "D150",
+      "D148",
+      "D144",
+      "D149",
+      "D143",
+      "D145",
+      "D147",
+      "D141",
+      "D146"
+    ],
+    "ms": 120.73059999966063
+  },
+  "museum archives insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D145",
+      "D148",
+      "D143",
+      "D141",
+      "D149",
+      "D147",
+      "D144",
+      "D142",
+      "D150",
+      "D146"
+    ],
+    "ms": 135.09740002336912
+  },
+  "approved funding for music festivals": {
+    "outcome": "excerpt",
+    "ids": [
+      "D160",
+      "D155",
+      "D152",
+      "D158",
+      "D153",
+      "D151",
+      "D159",
+      "D157",
+      "D154"
+    ],
+    "ms": 137.6241999969352
+  },
+  "What repairs affect concert stages": {
+    "outcome": "excerpt",
+    "ids": [
+      "D159",
+      "D151",
+      "D153",
+      "D155",
+      "D157"
+    ],
+    "ms": 130.47600002028048
+  },
+  "staff courses on sound systems": {
+    "outcome": "excerpt",
+    "ids": [
+      "D102",
+      "D156",
+      "D152",
+      "D154",
+      "D158",
+      "D160",
+      "D108",
+      "D106",
+      "D110"
+    ],
+    "ms": 133.55690002208576
+  },
+  "What held up music festivals": {
+    "outcome": "excerpt",
+    "ids": [
+      "D155",
+      "D159",
+      "D153",
+      "D151",
+      "D157",
+      "D152",
+      "D154",
+      "D158",
+      "D156",
+      "D160"
+    ],
+    "ms": 143.04819999961182
+  },
+  "reuse of waste from concert stages": {
+    "outcome": "excerpt",
+    "ids": [
+      "D159",
+      "D157",
+      "D153",
+      "D155"
+    ],
+    "ms": 118.20679999073036
+  },
+  "music festivals insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D153",
+      "D151",
+      "D155",
+      "D159",
+      "D157",
+      "D154",
+      "D152",
+      "D160",
+      "D158",
+      "D156"
+    ],
+    "ms": 141.8122999893967
+  },
+  "approved funding for server clusters": {
+    "outcome": "excerpt",
+    "ids": [
+      "D161",
+      "D165",
+      "D167",
+      "D163",
+      "D169"
+    ],
+    "ms": 143.84180001798086
+  },
+  "What repairs affect network switches": {
+    "outcome": "excerpt",
+    "ids": [
+      "D164",
+      "D168",
+      "D162",
+      "D166",
+      "D170"
+    ],
+    "ms": 146.58000000054017
+  },
+  "staff courses on cloud computing": {
+    "outcome": "excerpt",
+    "ids": [
+      "D165",
+      "D163",
+      "D161",
+      "D169",
+      "D166",
+      "D167",
+      "D164",
+      "D162",
+      "D168",
+      "D170"
+    ],
+    "ms": 220.94379999907687
+  },
+  "What held up server clusters": {
+    "outcome": "excerpt",
+    "ids": [
+      "D165",
+      "D163",
+      "D169",
+      "D167",
+      "D161"
+    ],
+    "ms": 134.2880000011064
+  },
+  "reuse of waste from network switches": {
+    "outcome": "excerpt",
+    "ids": [
+      "D162",
+      "D170",
+      "D164",
+      "D168",
+      "D166"
+    ],
+    "ms": 135.69590001134202
+  },
+  "cloud computing insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D165",
+      "D161",
+      "D163",
+      "D167",
+      "D164",
+      "D169",
+      "D170",
+      "D162",
+      "D166",
+      "D168"
+    ],
+    "ms": 145.41940001072362
+  },
+  "approved funding for lithography machines": {
+    "outcome": "excerpt",
+    "ids": [
+      "D174",
+      "D172",
+      "D180",
+      "D176",
+      "D178"
+    ],
+    "ms": 129.45880001643673
+  },
+  "What repairs affect chip fabrication": {
+    "outcome": "excerpt",
+    "ids": [
+      "D173",
+      "D179",
+      "D174",
+      "D177",
+      "D175",
+      "D171",
+      "D178",
+      "D172",
+      "D180",
+      "D176"
+    ],
+    "ms": 126.38820000574924
+  },
+  "staff courses on wafer processing": {
+    "outcome": "excerpt",
+    "ids": [
+      "D173",
+      "D171",
+      "D175",
+      "D179",
+      "D177"
+    ],
+    "ms": 164.72989998874255
+  },
+  "What held up lithography machines": {
+    "outcome": "excerpt",
+    "ids": [
+      "D176",
+      "D178",
+      "D172",
+      "D174",
+      "D180"
+    ],
+    "ms": 104.20159998466261
+  },
+  "reuse of waste from chip fabrication": {
+    "outcome": "excerpt",
+    "ids": [
+      "D174",
+      "D172",
+      "D179",
+      "D173",
+      "D175",
+      "D177",
+      "D171",
+      "D180",
+      "D178"
+    ],
+    "ms": 104.33510001166724
+  },
+  "chip fabrication insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D175",
+      "D173",
+      "D171",
+      "D179",
+      "D177",
+      "D174",
+      "D172",
+      "D180",
+      "D178",
+      "D176"
+    ],
+    "ms": 95.29080000356771
+  },
+  "approved funding for radio astronomy": {
+    "outcome": "excerpt",
+    "ids": [
+      "D183",
+      "D187",
+      "D184",
+      "D181",
+      "D185",
+      "D189",
+      "D182",
+      "D190",
+      "D186"
+    ],
+    "ms": 132.40840000798926
+  },
+  "What repairs affect telescope arrays": {
+    "outcome": "excerpt",
+    "ids": [
+      "D189",
+      "D183",
+      "D185",
+      "D187",
+      "D181"
+    ],
+    "ms": 209.95200000470504
+  },
+  "staff courses on receiver dishes": {
+    "outcome": "excerpt",
+    "ids": [
+      "D184",
+      "D186",
+      "D182",
+      "D188",
+      "D190"
+    ],
+    "ms": 88.31399999326095
+  },
+  "What held up radio astronomy": {
+    "outcome": "excerpt",
+    "ids": [
+      "D185",
+      "D189",
+      "D183",
+      "D187",
+      "D181",
+      "D184",
+      "D188",
+      "D182",
+      "D186",
+      "D190"
+    ],
+    "ms": 138.00259999698028
+  },
+  "reuse of waste from telescope arrays": {
+    "outcome": "excerpt",
+    "ids": [
+      "D189",
+      "D183",
+      "D185",
+      "D187",
+      "D181"
+    ],
+    "ms": 132.13489999179728
+  },
+  "radio astronomy insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D185",
+      "D183",
+      "D181",
+      "D189",
+      "D187",
+      "D184",
+      "D182",
+      "D190",
+      "D186"
+    ],
+    "ms": 137.37040001433343
+  },
+  "approved funding for moon missions": {
+    "outcome": "excerpt",
+    "ids": [
+      "D199",
+      "D197",
+      "D191",
+      "D193",
+      "D195"
+    ],
+    "ms": 152.2636000008788
+  },
+  "What repairs affect surface rovers": {
+    "outcome": "excerpt",
+    "ids": [
+      "D194",
+      "D198",
+      "D192",
+      "D196",
+      "D200"
+    ],
+    "ms": 246.46409999695607
+  },
+  "staff courses on lunar exploration": {
+    "outcome": "excerpt",
+    "ids": [
+      "D195",
+      "D198",
+      "D193",
+      "D199",
+      "D191",
+      "D196",
+      "D197",
+      "D194",
+      "D192",
+      "D200"
+    ],
+    "ms": 135.0508000177797
+  },
+  "What held up moon missions": {
+    "outcome": "excerpt",
+    "ids": [
+      "D195",
+      "D193",
+      "D199",
+      "D191",
+      "D197"
+    ],
+    "ms": 133.01719998707995
+  },
+  "reuse of waste from surface rovers": {
+    "outcome": "excerpt",
+    "ids": [
+      "D192",
+      "D200",
+      "D196",
+      "D194",
+      "D198"
+    ],
+    "ms": 136.27839999389835
+  },
+  "lunar exploration insurance premiums": {
+    "outcome": "excerpt",
+    "ids": [
+      "D193",
+      "D191",
+      "D195",
+      "D199",
+      "D197",
+      "D194",
+      "D192",
+      "D200",
+      "D198",
+      "D196"
+    ],
+    "ms": 233.05539999273606
+  },
+  "classical chess openings": {
+    "outcome": "abstain",
+    "ids": [],
+    "ms": 143.7895999988541
+  },
+  "rainfall on Venus": {
+    "outcome": "abstain",
+    "ids": [],
+    "ms": 133.03160000941716
+  },
+  "Italian pasta recipes": {
+    "outcome": "abstain",
+    "ids": [],
+    "ms": 133.0137999902945
+  },
+  "medieval poetry": {
+    "outcome": "abstain",
+    "ids": [],
+    "ms": 133.805499994196
+  },
+  "baseball scores": {
+    "outcome": "abstain",
+    "ids": [],
+    "ms": 87.28410000912845
+  }
+}

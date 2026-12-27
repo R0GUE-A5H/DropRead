@@ -53,20 +53,13 @@ class TestNextDeliveryDt:
     def test_same_day_past_time_goes_to_next_week(self):
         from src.ai_newsletter.services.scheduler import next_delivery_dt  # noqa: E402
 
-        now = datetime.now(UTC)
-        day_names = [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday",
-        ]
-        today = day_names[now.weekday()]
-        past_hour = (now.hour - 2) % 24
-        result = next_delivery_dt(today, f"{past_hour:02d}:00")
-        assert result > datetime.utcnow() + timedelta(days=5)
+        with patch(
+            "src.ai_newsletter.services.scheduler.datetime", wraps=datetime
+        ) as clock:
+            clock.now.return_value = datetime(2026, 12, 21, 0, 2, tzinfo=UTC)
+            assert next_delivery_dt("Monday", "00:01") == datetime(2026, 12, 28, 0, 1)
+            assert next_delivery_dt("Monday", "00:02") == datetime(2026, 12, 28, 0, 2)
+            assert next_delivery_dt("Monday", "22:00") == datetime(2026, 12, 21, 22)
 
     def test_midnight_delivery(self):
         from src.ai_newsletter.services.scheduler import next_delivery_dt  # noqa: E402

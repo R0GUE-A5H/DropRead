@@ -2,7 +2,7 @@ import uuid
 from typing import Annotated
 from urllib.parse import urlparse
 
-from fastapi import APIRouter, Depends, Request
+from fastapi import APIRouter, Depends, Query, Request
 from fastapi.responses import RedirectResponse
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -15,6 +15,7 @@ from src.ai_newsletter.services.digest import (
     get_past_digests_by_topic,
 )
 from src.ai_newsletter.utils.dependencies import templates
+from src.ai_newsletter.utils.markup import safe_markup
 from src.ai_newsletter.utils.shared import estimate_read_time
 
 router = APIRouter()
@@ -54,6 +55,7 @@ async def view_digest(
     request: Request,
     digest_id: uuid.UUID,
     db: Annotated[AsyncSession, Depends(get_db)],
+    page: Annotated[int, Query(ge=1, le=1000000)] = 1,
 ):
     user = request.session.get("user")
     if not user:
@@ -77,7 +79,8 @@ async def view_digest(
                 Digest.title == digest.title,
                 Digest.status == "ready",
             )
-            .order_by(Digest.created_at.desc())
+            .order_by(Digest.created_at.desc().nulls_last(), Digest.id.desc())
+            .limit(1)
         )
         latest_digest = (await db.execute(stmt)).scalars().first()
 
@@ -116,7 +119,11 @@ async def view_digest(
             source["domain"] = ""
 
     past_digests_raw = await get_past_digests_by_topic(
-        db, user_id=str(user["id"]), current_digest_id=digest.id, topic=digest.title
+        db,
+        user_id=str(user["id"]),
+        current_digest_id=digest.id,
+        topic=digest.title,
+        page=page,
     )
 
     previous_digests = [
@@ -125,7 +132,7 @@ async def view_digest(
             "created_at": p.created_at,
             "read_time": estimate_read_time(p.content),
         }
-        for p in past_digests_raw
+        for p in past_digests_raw[:20]
     ]
 
     return templates.TemplateResponse(
@@ -135,10 +142,13 @@ async def view_digest(
             "request": request,
             "user": user,
             "digest": digest,
+            "rendered_content": safe_markup(digest.content),
             "web_info": web_info,
             "source": source_count,
             "read_time": read_time,
             "previous_digests": previous_digests,
+            "history_page": page,
+            "more_history": len(past_digests_raw) > 20,
             "parent_digest_id": parent_digest_id,
             "is_archive": is_archive,
         },

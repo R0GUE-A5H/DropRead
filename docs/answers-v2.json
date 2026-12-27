@@ -1,0 +1,4416 @@
+{
+  "development": {
+    "How much funding did Harbor bridge receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-0-0",
+          "text": "Harbor bridge received a grant of 12 million pounds for steel decking."
+        }
+      ],
+      "admitted": [
+        "dev-0-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-0-0"
+      ],
+      "generated": true,
+      "ms": 16136.665499994706
+    },
+    "Why was Harbor bridge delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-0-1",
+          "text": "The opening of Harbor bridge was postponed because of foundation cracks."
+        }
+      ],
+      "admitted": [
+        "dev-0-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-0-1"
+      ],
+      "generated": true,
+      "ms": 167.9610999999568
+    },
+    "Harbor bridge repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-0-2",
+          "text": "Engineers repaired the entrance at Harbor bridge and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-0-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-0-2"
+      ],
+      "generated": true,
+      "ms": 161.75980000116397
+    },
+    "Harbor bridge ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 249.22890000016196
+    },
+    "How much funding did Valley clinic receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-1-0",
+          "text": "Valley clinic received a grant of 13 million pounds for scanning equipment."
+        }
+      ],
+      "admitted": [
+        "dev-1-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-1-0"
+      ],
+      "generated": true,
+      "ms": 259.20890000270447
+    },
+    "Why was Valley clinic delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-1-1",
+          "text": "The opening of Valley clinic was postponed because of shipping disruption."
+        }
+      ],
+      "admitted": [
+        "dev-1-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-1-1"
+      ],
+      "generated": true,
+      "ms": 281.8630000037956
+    },
+    "Valley clinic repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-1-2",
+          "text": "Engineers repaired the entrance at Valley clinic and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-1-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-1-2"
+      ],
+      "generated": true,
+      "ms": 207.69450000079814
+    },
+    "Valley clinic ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 181.98430000484223
+    },
+    "How much funding did Atlas bakery receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-2-0",
+          "text": "Atlas bakery received a grant of 14 million pounds for new ovens."
+        }
+      ],
+      "admitted": [
+        "dev-2-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-2-0"
+      ],
+      "generated": true,
+      "ms": 268.86060000106227
+    },
+    "Why was Atlas bakery delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-2-1",
+          "text": "The opening of Atlas bakery was postponed because of permit checks."
+        }
+      ],
+      "admitted": [
+        "dev-2-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-2-1"
+      ],
+      "generated": true,
+      "ms": 223.07140000339132
+    },
+    "Atlas bakery repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-2-2",
+          "text": "Engineers repaired the entrance at Atlas bakery and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-2-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-2-2"
+      ],
+      "generated": true,
+      "ms": 193.61520000529708
+    },
+    "Atlas bakery ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 178.86189999990165
+    },
+    "How much funding did Beacon theatre receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-3-0",
+          "text": "Beacon theatre received a grant of 15 million pounds for stage lighting."
+        }
+      ],
+      "admitted": [
+        "dev-3-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-3-0"
+      ],
+      "generated": true,
+      "ms": 227.09369999938644
+    },
+    "Why was Beacon theatre delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-3-1",
+          "text": "The opening of Beacon theatre was postponed because of electrical faults."
+        }
+      ],
+      "admitted": [
+        "dev-3-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-3-1"
+      ],
+      "generated": true,
+      "ms": 173.5262000001967
+    },
+    "Beacon theatre repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-3-2",
+          "text": "Engineers repaired the entrance at Beacon theatre and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-3-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-3-2"
+      ],
+      "generated": true,
+      "ms": 184.7258999987389
+    },
+    "Beacon theatre ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 302.9610000012326
+    },
+    "How much funding did Maple reservoir receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-4-0",
+          "text": "Maple reservoir received a grant of 16 million pounds for intake pipes."
+        }
+      ],
+      "admitted": [
+        "dev-4-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-4-0"
+      ],
+      "generated": true,
+      "ms": 244.75669999810634
+    },
+    "Why was Maple reservoir delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-4-1",
+          "text": "The opening of Maple reservoir was postponed because of heavy rain."
+        }
+      ],
+      "admitted": [
+        "dev-4-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-4-1"
+      ],
+      "generated": true,
+      "ms": 163.2850000023609
+    },
+    "Maple reservoir repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-4-2",
+          "text": "Engineers repaired the entrance at Maple reservoir and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-4-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-4-2"
+      ],
+      "generated": true,
+      "ms": 158.47170000051847
+    },
+    "Maple reservoir ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 149.96320000500418
+    },
+    "How much funding did Delta ferry receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-5-0",
+          "text": "Delta ferry received a grant of 17 million pounds for safety equipment."
+        }
+      ],
+      "admitted": [
+        "dev-5-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-5-0"
+      ],
+      "generated": true,
+      "ms": 217.75840000191238
+    },
+    "Why was Delta ferry delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-5-1",
+          "text": "The opening of Delta ferry was postponed because of fog."
+        }
+      ],
+      "admitted": [
+        "dev-5-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-5-1"
+      ],
+      "generated": true,
+      "ms": 161.18719999940367
+    },
+    "Delta ferry repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-5-2",
+          "text": "Engineers repaired the entrance at Delta ferry and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-5-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-5-2"
+      ],
+      "generated": true,
+      "ms": 166.30830000212882
+    },
+    "Delta ferry ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 131.9554000001517
+    },
+    "How much funding did Orchid shelter receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-6-0",
+          "text": "Orchid shelter received a grant of 18 million pounds for heated kennels."
+        }
+      ],
+      "admitted": [
+        "dev-6-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-6-0"
+      ],
+      "generated": true,
+      "ms": 197.6243000026443
+    },
+    "Why was Orchid shelter delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-6-1",
+          "text": "The opening of Orchid shelter was postponed because of a staffing shortage."
+        }
+      ],
+      "admitted": [
+        "dev-6-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-6-1"
+      ],
+      "generated": true,
+      "ms": 134.2469000010169
+    },
+    "Orchid shelter repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-6-2",
+          "text": "Engineers repaired the entrance at Orchid shelter and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-6-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-6-2"
+      ],
+      "generated": true,
+      "ms": 256.5259999973932
+    },
+    "Orchid shelter ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 140.00310000119498
+    },
+    "How much funding did Pioneer courthouse receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-7-0",
+          "text": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating."
+        }
+      ],
+      "admitted": [
+        "dev-7-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-7-0"
+      ],
+      "generated": true,
+      "ms": 213.8695000030566
+    },
+    "Why was Pioneer courthouse delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-7-1",
+          "text": "The opening of Pioneer courthouse was postponed because of a contract dispute."
+        }
+      ],
+      "admitted": [
+        "dev-7-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-7-1"
+      ],
+      "generated": true,
+      "ms": 155.5614000026253
+    },
+    "Pioneer courthouse repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-7-2",
+          "text": "Engineers repaired the entrance at Pioneer courthouse and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-7-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-7-2"
+      ],
+      "generated": true,
+      "ms": 269.34719999553636
+    },
+    "Pioneer courthouse ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 154.00899999804096
+    },
+    "How much funding did Birch pottery receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-8-0",
+          "text": "Birch pottery received a grant of 20 million pounds for clay kilns."
+        }
+      ],
+      "admitted": [
+        "dev-8-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-8-0"
+      ],
+      "generated": true,
+      "ms": 208.13579999958165
+    },
+    "Why was Birch pottery delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-8-1",
+          "text": "The opening of Birch pottery was postponed because of power cuts."
+        }
+      ],
+      "admitted": [
+        "dev-8-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-8-1"
+      ],
+      "generated": true,
+      "ms": 158.53929999866523
+    },
+    "Birch pottery repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-8-2",
+          "text": "Engineers repaired the entrance at Birch pottery and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-8-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-8-2"
+      ],
+      "generated": true,
+      "ms": 156.25740000541555
+    },
+    "Birch pottery ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 156.33530000195606
+    },
+    "How much funding did Lake stadium receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-9-0",
+          "text": "Lake stadium received a grant of 21 million pounds for floodlights."
+        }
+      ],
+      "admitted": [
+        "dev-9-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-9-0"
+      ],
+      "generated": true,
+      "ms": 216.61460000177613
+    },
+    "Why was Lake stadium delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-9-1",
+          "text": "The opening of Lake stadium was postponed because of drainage issues."
+        }
+      ],
+      "admitted": [
+        "dev-9-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-9-1"
+      ],
+      "generated": true,
+      "ms": 141.4033000037307
+    },
+    "Lake stadium repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-9-2",
+          "text": "Engineers repaired the entrance at Lake stadium and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-9-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-9-2"
+      ],
+      "generated": true,
+      "ms": 132.61849999980768
+    },
+    "Lake stadium ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 240.67180000565713
+    },
+    "How much funding did Central observatory receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-10-0",
+          "text": "Central observatory received a grant of 22 million pounds for optical lenses."
+        }
+      ],
+      "admitted": [
+        "dev-10-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-10-0"
+      ],
+      "generated": true,
+      "ms": 201.755600006436
+    },
+    "Why was Central observatory delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-10-1",
+          "text": "The opening of Central observatory was postponed because of supplier shortages."
+        }
+      ],
+      "admitted": [
+        "dev-10-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-10-1"
+      ],
+      "generated": true,
+      "ms": 144.59690000512637
+    },
+    "Central observatory repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-10-2",
+          "text": "Engineers repaired the entrance at Central observatory and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-10-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-10-2"
+      ],
+      "generated": true,
+      "ms": 136.14150000648806
+    },
+    "Central observatory ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 145.11060000222642
+    },
+    "How much funding did Ridge trail receive?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-11-0",
+          "text": "Ridge trail received a grant of 23 million pounds for footpaths."
+        }
+      ],
+      "admitted": [
+        "dev-11-0"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-11-0"
+      ],
+      "generated": true,
+      "ms": 319.89790000079665
+    },
+    "Why was Ridge trail delayed?": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-11-1",
+          "text": "The opening of Ridge trail was postponed because of erosion."
+        }
+      ],
+      "admitted": [
+        "dev-11-1"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-11-1"
+      ],
+      "generated": true,
+      "ms": 163.43980000237934
+    },
+    "Ridge trail repairs": {
+      "items": [
+        {
+          "type": "claim",
+          "source": "dev-11-2",
+          "text": "Engineers repaired the entrance at Ridge trail and replaced worn hinges."
+        }
+      ],
+      "admitted": [
+        "dev-11-2"
+      ],
+      "proposed": 1,
+      "outcome": "summary",
+      "ids": [
+        "dev-11-2"
+      ],
+      "generated": true,
+      "ms": 172.9170000035083
+    },
+    "Ridge trail ticket prices": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 160.18009999970673
+    }
+  },
+  "frozen_desktop": {
+    "approved funding for solar farms": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 221.3368000011542
+    },
+    "What repairs affect photovoltaic panels": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 161.10260000277776
+    },
+    "staff courses on inverters": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 103.9775000026566
+    },
+    "What held up solar farms": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 205.6875000052969
+    },
+    "reuse of waste from photovoltaic panels": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D009",
+          "text": "In the solar farms project involving photovoltaic panels, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D009"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D009"
+      ],
+      "generated": true,
+      "ms": 188.3811000006972
+    },
+    "solar farms insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 205.93469999585068
+    },
+    "approved funding for underwater turbines": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 163.98660000413656
+    },
+    "What repairs affect marine cables": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D014",
+          "text": "In the tidal power project involving marine cables, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D014"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D014"
+      ],
+      "generated": true,
+      "ms": 150.99380000174278
+    },
+    "staff courses on tidal power": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D015",
+          "text": "In the tidal power project involving underwater turbines, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D016",
+          "text": "In the tidal power project involving marine cables, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D015",
+        "D016"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D015",
+        "D016"
+      ],
+      "generated": true,
+      "ms": 185.25080000108574
+    },
+    "What held up underwater turbines": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 180.39629999839235
+    },
+    "reuse of waste from marine cables": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D014",
+          "text": "In the tidal power project involving marine cables, engineers replaced worn components during servicing."
+        },
+        {
+          "type": "quote",
+          "source": "D020",
+          "text": "In the tidal power project involving marine cables, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D014",
+        "D020"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D014",
+        "D020"
+      ],
+      "generated": true,
+      "ms": 199.46550000167917
+    },
+    "tidal power insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 208.87979999679374
+    },
+    "approved funding for floating foundations": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 183.25690000347095
+    },
+    "What repairs affect offshore wind": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D024",
+          "text": "In the offshore wind project involving floating foundations, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D024"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D024"
+      ],
+      "generated": true,
+      "ms": 204.22169999801554
+    },
+    "staff courses on rotor blades": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D025",
+          "text": "In the offshore wind project involving rotor blades, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D025"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D025"
+      ],
+      "generated": true,
+      "ms": 177.51829999906477
+    },
+    "What held up floating foundations": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 176.17540000355802
+    },
+    "reuse of waste from offshore wind": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D024",
+          "text": "In the offshore wind project involving floating foundations, engineers replaced worn components during servicing."
+        },
+        {
+          "type": "quote",
+          "source": "D029",
+          "text": "In the offshore wind project involving rotor blades, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D030",
+          "text": "In the offshore wind project involving floating foundations, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D024",
+        "D029",
+        "D030"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D024",
+        "D029",
+        "D030"
+      ],
+      "generated": true,
+      "ms": 192.01179999799933
+    },
+    "offshore wind insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 226.16869999910705
+    },
+    "approved funding for district heating": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 218.58679999422748
+    },
+    "What repairs affect heat pumps": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 176.1929999993299
+    },
+    "staff courses on insulated pipes": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D036",
+          "text": "In the district heating project involving insulated pipes, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D036"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D036"
+      ],
+      "generated": true,
+      "ms": 190.0543000010657
+    },
+    "What held up district heating": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 198.47760000266135
+    },
+    "reuse of waste from heat pumps": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D039",
+          "text": "In the district heating project involving heat pumps, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D039"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D039"
+      ],
+      "generated": true,
+      "ms": 168.46169999917038
+    },
+    "district heating insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 188.0918999959249
+    },
+    "approved funding for electric trains": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 174.31789999682223
+    },
+    "What repairs affect signalling equipment": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D044",
+          "text": "In the urban rail project involving signalling equipment, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D044"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D044"
+      ],
+      "generated": true,
+      "ms": 162.6341000010143
+    },
+    "staff courses on urban rail": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D045",
+          "text": "In the urban rail project involving electric trains, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D046",
+          "text": "In the urban rail project involving signalling equipment, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D045",
+        "D046"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D045",
+        "D046"
+      ],
+      "generated": true,
+      "ms": 193.77679999888642
+    },
+    "What held up electric trains": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 158.60129999782657
+    },
+    "reuse of waste from signalling equipment": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D050",
+          "text": "In the urban rail project involving signalling equipment, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D044",
+          "text": "In the urban rail project involving signalling equipment, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D050",
+        "D044"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D050",
+        "D044"
+      ],
+      "generated": true,
+      "ms": 173.29119999340037
+    },
+    "urban rail insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 177.93759999767644
+    },
+    "approved funding for loading cranes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 156.63569999742322
+    },
+    "What repairs affect cargo shipping": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D054",
+          "text": "In the cargo shipping project involving loading cranes, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D054"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D054"
+      ],
+      "generated": true,
+      "ms": 189.1576999987592
+    },
+    "staff courses on container terminals": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D055",
+          "text": "In the cargo shipping project involving container terminals, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D055"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D055"
+      ],
+      "generated": true,
+      "ms": 151.20820000447566
+    },
+    "What held up loading cranes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 188.8212999983807
+    },
+    "reuse of waste from cargo shipping": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D054",
+          "text": "In the cargo shipping project involving loading cranes, engineers replaced worn components during servicing."
+        },
+        {
+          "type": "quote",
+          "source": "D059",
+          "text": "In the cargo shipping project involving container terminals, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D060",
+          "text": "In the cargo shipping project involving loading cranes, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D054",
+        "D059",
+        "D060"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D054",
+        "D059",
+        "D060"
+      ],
+      "generated": true,
+      "ms": 204.3310000008205
+    },
+    "cargo shipping insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 191.2947000018903
+    },
+    "approved funding for electric buses": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 183.08429999888176
+    },
+    "What repairs affect battery coaches": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D069",
+          "text": "In the electric buses project involving battery coaches, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D069"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D069"
+      ],
+      "generated": true,
+      "ms": 168.23640000075102
+    },
+    "staff courses on charging stations": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D066",
+          "text": "In the electric buses project involving charging stations, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D066"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D066"
+      ],
+      "generated": true,
+      "ms": 152.48770000471268
+    },
+    "What held up electric buses": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 180.32340000354452
+    },
+    "reuse of waste from battery coaches": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D069",
+          "text": "In the electric buses project involving battery coaches, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D069"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D069"
+      ],
+      "generated": true,
+      "ms": 172.779200001969
+    },
+    "electric buses insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 280.05969999503577
+    },
+    "approved funding for protected routes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 276.05779999430524
+    },
+    "What repairs affect traffic counters": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D074",
+          "text": "In the cycle lanes project involving traffic counters, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D074"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D074"
+      ],
+      "generated": true,
+      "ms": 157.48619999794755
+    },
+    "staff courses on cycle lanes": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D076",
+          "text": "In the cycle lanes project involving traffic counters, instructors added safety lessons for apprentices."
+        },
+        {
+          "type": "quote",
+          "source": "D075",
+          "text": "In the cycle lanes project involving protected routes, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D076",
+        "D075"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D076",
+        "D075"
+      ],
+      "generated": true,
+      "ms": 183.07840000488795
+    },
+    "What held up protected routes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 156.53870000096504
+    },
+    "reuse of waste from traffic counters": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D074",
+          "text": "In the cycle lanes project involving traffic counters, engineers replaced worn components during servicing."
+        },
+        {
+          "type": "quote",
+          "source": "D080",
+          "text": "In the cycle lanes project involving traffic counters, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D074",
+        "D080"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D074",
+        "D080"
+      ],
+      "generated": true,
+      "ms": 157.59490000345977
+    },
+    "cycle lanes insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 201.522000003024
+    },
+    "approved funding for research vessels": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 176.75489999965066
+    },
+    "What repairs affect ocean mapping": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D084",
+          "text": "In the ocean mapping project involving research vessels, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D084"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D084"
+      ],
+      "generated": true,
+      "ms": 197.1505999972578
+    },
+    "staff courses on sonar surveys": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D085",
+          "text": "In the ocean mapping project involving sonar surveys, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D085"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D085"
+      ],
+      "generated": true,
+      "ms": 155.39060000446625
+    },
+    "What held up research vessels": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 168.0999999953201
+    },
+    "reuse of waste from ocean mapping": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D090",
+          "text": "In the ocean mapping project involving research vessels, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D089",
+          "text": "In the ocean mapping project involving sonar surveys, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D084",
+          "text": "In the ocean mapping project involving research vessels, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D090",
+        "D089",
+        "D084"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D090",
+        "D089",
+        "D084"
+      ],
+      "generated": true,
+      "ms": 189.41369999811286
+    },
+    "ocean mapping insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 294.6029000013368
+    },
+    "approved funding for wildlife monitoring": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 217.61569999944186
+    },
+    "What repairs affect camera traps": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 156.7782999991323
+    },
+    "staff courses on tracking collars": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D096",
+          "text": "In the wildlife monitoring project involving tracking collars, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D096"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D096"
+      ],
+      "generated": true,
+      "ms": 173.56629999994766
+    },
+    "What held up wildlife monitoring": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 189.42129999777535
+    },
+    "reuse of waste from camera traps": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D099",
+          "text": "In the wildlife monitoring project involving camera traps, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D099"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D099"
+      ],
+      "generated": true,
+      "ms": 251.0939000057988
+    },
+    "wildlife monitoring insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 193.9314999981434
+    },
+    "approved funding for street trees": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 164.24019999976736
+    },
+    "What repairs affect irrigation systems": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D104",
+          "text": "In the urban forestry project involving irrigation systems, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D104"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D104"
+      ],
+      "generated": true,
+      "ms": 164.55110000242712
+    },
+    "staff courses on urban forestry": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D106",
+          "text": "In the urban forestry project involving irrigation systems, instructors added safety lessons for apprentices."
+        },
+        {
+          "type": "quote",
+          "source": "D105",
+          "text": "In the urban forestry project involving street trees, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D106",
+        "D105"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D106",
+        "D105"
+      ],
+      "generated": true,
+      "ms": 150.37370000209194
+    },
+    "What held up street trees": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 145.33929999743123
+    },
+    "reuse of waste from irrigation systems": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D110",
+          "text": "In the urban forestry project involving irrigation systems, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D104",
+          "text": "In the urban forestry project involving irrigation systems, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D110",
+        "D104"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D110",
+        "D104"
+      ],
+      "generated": true,
+      "ms": 264.8318999999901
+    },
+    "urban forestry insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 200.44619999680435
+    },
+    "approved funding for diving teams": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 171.9470000025467
+    },
+    "What repairs affect coral recovery": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D114",
+          "text": "In the coral recovery project involving diving teams, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D114"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D114"
+      ],
+      "generated": true,
+      "ms": 199.95449999987613
+    },
+    "staff courses on reef nurseries": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D115",
+          "text": "In the coral recovery project involving reef nurseries, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D115"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D115"
+      ],
+      "generated": true,
+      "ms": 175.7138999964809
+    },
+    "What held up diving teams": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 158.1858999998076
+    },
+    "reuse of waste from coral recovery": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 161.4058000050136
+    },
+    "coral recovery insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 197.04559999809135
+    },
+    "approved funding for school meals": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 196.1368999982369
+    },
+    "What repairs affect lunch programs": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 152.1465999976499
+    },
+    "staff courses on kitchen equipment": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D126",
+          "text": "In the school meals project involving kitchen equipment, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D126"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D126"
+      ],
+      "generated": true,
+      "ms": 159.91529999882914
+    },
+    "What held up school meals": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 183.58749999606516
+    },
+    "reuse of waste from lunch programs": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D129",
+          "text": "In the school meals project involving lunch programs, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D129"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D129"
+      ],
+      "generated": true,
+      "ms": 161.0013000026811
+    },
+    "school meals insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 191.6449999989709
+    },
+    "approved funding for book lending": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 163.88930000539403
+    },
+    "What repairs affect catalogue servers": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D134",
+          "text": "In the public libraries project involving catalogue servers, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D134"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D134"
+      ],
+      "generated": true,
+      "ms": 151.94390000397107
+    },
+    "staff courses on public libraries": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D135",
+          "text": "In the public libraries project involving book lending, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D136",
+          "text": "In the public libraries project involving catalogue servers, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D135",
+        "D136"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D135",
+        "D136"
+      ],
+      "generated": true,
+      "ms": 207.12120000098366
+    },
+    "What held up book lending": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 160.897699999623
+    },
+    "reuse of waste from catalogue servers": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D134",
+          "text": "In the public libraries project involving catalogue servers, engineers replaced worn components during servicing."
+        },
+        {
+          "type": "quote",
+          "source": "D140",
+          "text": "In the public libraries project involving catalogue servers, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D134",
+        "D140"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D134",
+        "D140"
+      ],
+      "generated": true,
+      "ms": 179.17870000383118
+    },
+    "public libraries insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 188.9110999982222
+    },
+    "approved funding for humidity sensors": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 161.93760000169277
+    },
+    "What repairs affect museum archives": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D144",
+          "text": "In the museum archives project involving humidity sensors, engineers replaced worn components during servicing."
+        },
+        {
+          "type": "quote",
+          "source": "D143",
+          "text": "In the museum archives project involving artifact storage, technicians scheduled preventive inspections."
+        }
+      ],
+      "admitted": [
+        "D144",
+        "D143"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D144",
+        "D143"
+      ],
+      "generated": true,
+      "ms": 303.20149999897694
+    },
+    "staff courses on artifact storage": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 163.18070000124862
+    },
+    "What held up humidity sensors": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 152.56070000032196
+    },
+    "reuse of waste from museum archives": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D150",
+          "text": "In the museum archives project involving humidity sensors, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D144",
+          "text": "In the museum archives project involving humidity sensors, engineers replaced worn components during servicing."
+        },
+        {
+          "type": "quote",
+          "source": "D149",
+          "text": "In the museum archives project involving artifact storage, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D145",
+          "text": "In the museum archives project involving artifact storage, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D150",
+        "D144",
+        "D149",
+        "D145"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D150",
+        "D144",
+        "D149",
+        "D145"
+      ],
+      "generated": true,
+      "ms": 198.98969999485416
+    },
+    "museum archives insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 284.50270000030287
+    },
+    "approved funding for music festivals": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D152",
+          "text": "In the music festivals project involving sound systems, accountants released revised spending estimates."
+        }
+      ],
+      "admitted": [
+        "D152"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D152"
+      ],
+      "generated": true,
+      "ms": 186.5313000016613
+    },
+    "What repairs affect concert stages": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 149.11679999931948
+    },
+    "staff courses on sound systems": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D156",
+          "text": "In the music festivals project involving sound systems, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D156"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D156"
+      ],
+      "generated": true,
+      "ms": 181.19560000195634
+    },
+    "What held up music festivals": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 197.04490000003716
+    },
+    "reuse of waste from concert stages": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D159",
+          "text": "In the music festivals project involving concert stages, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D159"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D159"
+      ],
+      "generated": true,
+      "ms": 173.18170000362443
+    },
+    "music festivals insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 300.0931999995373
+    },
+    "approved funding for server clusters": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 176.16480000287993
+    },
+    "What repairs affect network switches": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D164",
+          "text": "In the cloud computing project involving network switches, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D164"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D164"
+      ],
+      "generated": true,
+      "ms": 161.15299999364652
+    },
+    "staff courses on cloud computing": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D165",
+          "text": "In the cloud computing project involving server clusters, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D166",
+          "text": "In the cloud computing project involving network switches, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D165",
+        "D166"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D165",
+        "D166"
+      ],
+      "generated": true,
+      "ms": 195.04480000614421
+    },
+    "What held up server clusters": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 166.97439999552444
+    },
+    "reuse of waste from network switches": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D170",
+          "text": "In the cloud computing project involving network switches, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D170"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D170"
+      ],
+      "generated": true,
+      "ms": 171.42250000324566
+    },
+    "cloud computing insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 181.252599999425
+    },
+    "approved funding for lithography machines": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 158.17619999870658
+    },
+    "What repairs affect chip fabrication": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D173",
+          "text": "In the chip fabrication project involving wafer processing, technicians scheduled preventive inspections."
+        },
+        {
+          "type": "quote",
+          "source": "D179",
+          "text": "In the chip fabrication project involving wafer processing, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D174",
+          "text": "In the chip fabrication project involving lithography machines, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D173",
+        "D179",
+        "D174"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D173",
+        "D179",
+        "D174"
+      ],
+      "generated": true,
+      "ms": 284.5655999990413
+    },
+    "staff courses on wafer processing": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 169.55050000251504
+    },
+    "What held up lithography machines": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 153.12059999996563
+    },
+    "reuse of waste from chip fabrication": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D174",
+          "text": "In the chip fabrication project involving lithography machines, engineers replaced worn components during servicing."
+        },
+        {
+          "type": "quote",
+          "source": "D179",
+          "text": "In the chip fabrication project involving wafer processing, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D180",
+          "text": "In the chip fabrication project involving lithography machines, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D174",
+        "D179",
+        "D180"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D174",
+        "D179",
+        "D180"
+      ],
+      "generated": true,
+      "ms": 203.97560000128578
+    },
+    "chip fabrication insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 194.11479999689618
+    },
+    "approved funding for radio astronomy": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 195.66710000071907
+    },
+    "What repairs affect telescope arrays": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 171.9751999989967
+    },
+    "staff courses on receiver dishes": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D186",
+          "text": "In the radio astronomy project involving receiver dishes, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D186"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D186"
+      ],
+      "generated": true,
+      "ms": 166.81210000388091
+    },
+    "What held up radio astronomy": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 190.69149999995716
+    },
+    "reuse of waste from telescope arrays": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D189",
+          "text": "In the radio astronomy project involving telescope arrays, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D189"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D189"
+      ],
+      "generated": true,
+      "ms": 187.68550000095274
+    },
+    "radio astronomy insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 193.58439999632537
+    },
+    "approved funding for moon missions": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 162.25029999623075
+    },
+    "What repairs affect surface rovers": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D194",
+          "text": "In the lunar exploration project involving surface rovers, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D194"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D194"
+      ],
+      "generated": true,
+      "ms": 166.884400001436
+    },
+    "staff courses on lunar exploration": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D196",
+          "text": "In the lunar exploration project involving surface rovers, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D196"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D196"
+      ],
+      "generated": true,
+      "ms": 293.510099996638
+    },
+    "What held up moon missions": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 169.97660000197357
+    },
+    "reuse of waste from surface rovers": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D200",
+          "text": "In the lunar exploration project involving surface rovers, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D194",
+          "text": "In the lunar exploration project involving surface rovers, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D200",
+        "D194"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D200",
+        "D194"
+      ],
+      "generated": true,
+      "ms": 163.2677999950829
+    },
+    "lunar exploration insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 183.99379999755183
+    },
+    "classical chess openings": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 209.69830000103684
+    },
+    "rainfall on Venus": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 194.8848000029102
+    },
+    "Italian pasta recipes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 93.13420000398764
+    },
+    "medieval poetry": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 104.6247999984189
+    },
+    "baseball scores": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 101.3334000017494
+    }
+  },
+  "frozen_dense": {
+    "approved funding for solar farms": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 200.49209999706363
+    },
+    "What repairs affect photovoltaic panels": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 139.61960000597173
+    },
+    "staff courses on inverters": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 97.67599999759113
+    },
+    "What held up solar farms": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 209.90140000503743
+    },
+    "reuse of waste from photovoltaic panels": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D009",
+          "text": "In the solar farms project involving photovoltaic panels, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D009"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D009"
+      ],
+      "generated": true,
+      "ms": 137.03170000371756
+    },
+    "solar farms insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 208.07159999822034
+    },
+    "approved funding for underwater turbines": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 165.8960000058869
+    },
+    "What repairs affect marine cables": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D014",
+          "text": "In the tidal power project involving marine cables, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D014"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D014"
+      ],
+      "generated": true,
+      "ms": 159.73680000024615
+    },
+    "staff courses on tidal power": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D015",
+          "text": "In the tidal power project involving underwater turbines, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D016",
+          "text": "In the tidal power project involving marine cables, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D015",
+        "D016"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D015",
+        "D016"
+      ],
+      "generated": true,
+      "ms": 172.00579999916954
+    },
+    "What held up underwater turbines": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 263.8851999945473
+    },
+    "reuse of waste from marine cables": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D020",
+          "text": "In the tidal power project involving marine cables, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D014",
+          "text": "In the tidal power project involving marine cables, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D020",
+        "D014"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D020",
+        "D014"
+      ],
+      "generated": true,
+      "ms": 146.97049999813316
+    },
+    "tidal power insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 188.67370000225492
+    },
+    "approved funding for floating foundations": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 153.23399999761023
+    },
+    "What repairs affect offshore wind": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D024",
+          "text": "In the offshore wind project involving floating foundations, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D024"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D024"
+      ],
+      "generated": true,
+      "ms": 188.88280000101076
+    },
+    "staff courses on rotor blades": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D025",
+          "text": "In the offshore wind project involving rotor blades, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D025"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D025"
+      ],
+      "generated": true,
+      "ms": 159.30190000653965
+    },
+    "What held up floating foundations": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 148.296899998968
+    },
+    "reuse of waste from offshore wind": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D029",
+          "text": "In the offshore wind project involving rotor blades, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D030",
+          "text": "In the offshore wind project involving floating foundations, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D024",
+          "text": "In the offshore wind project involving floating foundations, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D029",
+        "D030",
+        "D024"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D029",
+        "D030",
+        "D024"
+      ],
+      "generated": true,
+      "ms": 145.51919999939855
+    },
+    "offshore wind insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 178.19260000396753
+    },
+    "approved funding for district heating": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 182.22220000461675
+    },
+    "What repairs affect heat pumps": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 147.23919999960344
+    },
+    "staff courses on insulated pipes": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D036",
+          "text": "In the district heating project involving insulated pipes, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D036"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D036"
+      ],
+      "generated": true,
+      "ms": 142.6809000040521
+    },
+    "What held up district heating": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 188.64140000368934
+    },
+    "reuse of waste from heat pumps": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D039",
+          "text": "In the district heating project involving heat pumps, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D039"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D039"
+      ],
+      "generated": true,
+      "ms": 134.23189999593887
+    },
+    "district heating insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 194.01990000187652
+    },
+    "approved funding for electric trains": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 166.64780000428436
+    },
+    "What repairs affect signalling equipment": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D044",
+          "text": "In the urban rail project involving signalling equipment, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D044"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D044"
+      ],
+      "generated": true,
+      "ms": 142.0944000055897
+    },
+    "staff courses on urban rail": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D045",
+          "text": "In the urban rail project involving electric trains, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D046",
+          "text": "In the urban rail project involving signalling equipment, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D045",
+        "D046"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D045",
+        "D046"
+      ],
+      "generated": true,
+      "ms": 176.89579999569105
+    },
+    "What held up electric trains": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 173.9155999966897
+    },
+    "reuse of waste from signalling equipment": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D050",
+          "text": "In the urban rail project involving signalling equipment, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D050"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D050"
+      ],
+      "generated": true,
+      "ms": 143.75619999918854
+    },
+    "urban rail insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 301.61140000564046
+    },
+    "approved funding for loading cranes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 161.53949999716133
+    },
+    "What repairs affect cargo shipping": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D054",
+          "text": "In the cargo shipping project involving loading cranes, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D054"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D054"
+      ],
+      "generated": true,
+      "ms": 293.31059999822173
+    },
+    "staff courses on container terminals": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D055",
+          "text": "In the cargo shipping project involving container terminals, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D055"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D055"
+      ],
+      "generated": true,
+      "ms": 263.3629000047222
+    },
+    "What held up loading cranes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 147.0785999990767
+    },
+    "reuse of waste from cargo shipping": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D060",
+          "text": "In the cargo shipping project involving loading cranes, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D059",
+          "text": "In the cargo shipping project involving container terminals, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D060",
+        "D059"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D060",
+        "D059"
+      ],
+      "generated": true,
+      "ms": 139.30770000297343
+    },
+    "cargo shipping insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 181.21039999823552
+    },
+    "approved funding for electric buses": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 191.288900001382
+    },
+    "What repairs affect battery coaches": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D069",
+          "text": "In the electric buses project involving battery coaches, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D069"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D069"
+      ],
+      "generated": true,
+      "ms": 168.6559000008856
+    },
+    "staff courses on charging stations": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D066",
+          "text": "In the electric buses project involving charging stations, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D066"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D066"
+      ],
+      "generated": true,
+      "ms": 153.5154999946826
+    },
+    "What held up electric buses": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 172.55450000084238
+    },
+    "reuse of waste from battery coaches": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D069",
+          "text": "In the electric buses project involving battery coaches, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D069"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D069"
+      ],
+      "generated": true,
+      "ms": 137.77529999788385
+    },
+    "electric buses insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 179.41560000326717
+    },
+    "approved funding for protected routes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 168.84659999777796
+    },
+    "What repairs affect traffic counters": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D074",
+          "text": "In the cycle lanes project involving traffic counters, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D074"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D074"
+      ],
+      "generated": true,
+      "ms": 155.06180000375025
+    },
+    "staff courses on cycle lanes": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D075",
+          "text": "In the cycle lanes project involving protected routes, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D076",
+          "text": "In the cycle lanes project involving traffic counters, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D075",
+        "D076"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D075",
+        "D076"
+      ],
+      "generated": true,
+      "ms": 167.69519999797922
+    },
+    "What held up protected routes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 166.88559999602148
+    },
+    "reuse of waste from traffic counters": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D080",
+          "text": "In the cycle lanes project involving traffic counters, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D080"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D080"
+      ],
+      "generated": true,
+      "ms": 139.43180000205757
+    },
+    "cycle lanes insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 196.06539999949746
+    },
+    "approved funding for research vessels": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 139.58040000579786
+    },
+    "What repairs affect ocean mapping": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D084",
+          "text": "In the ocean mapping project involving research vessels, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D084"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D084"
+      ],
+      "generated": true,
+      "ms": 177.92970000300556
+    },
+    "staff courses on sonar surveys": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D085",
+          "text": "In the ocean mapping project involving sonar surveys, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D085"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D085"
+      ],
+      "generated": true,
+      "ms": 262.61689999955706
+    },
+    "What held up research vessels": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 139.6621000021696
+    },
+    "reuse of waste from ocean mapping": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D089",
+          "text": "In the ocean mapping project involving sonar surveys, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D090",
+          "text": "In the ocean mapping project involving research vessels, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D089",
+        "D090"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D089",
+        "D090"
+      ],
+      "generated": true,
+      "ms": 156.91819999483414
+    },
+    "ocean mapping insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 160.58069999417057
+    },
+    "approved funding for wildlife monitoring": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 194.09669999731705
+    },
+    "What repairs affect camera traps": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 152.32749999995576
+    },
+    "staff courses on tracking collars": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D096",
+          "text": "In the wildlife monitoring project involving tracking collars, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D096"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D096"
+      ],
+      "generated": true,
+      "ms": 160.3365999981179
+    },
+    "What held up wildlife monitoring": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 197.88040000275942
+    },
+    "reuse of waste from camera traps": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D099",
+          "text": "In the wildlife monitoring project involving camera traps, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D099"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D099"
+      ],
+      "generated": true,
+      "ms": 143.6762000012095
+    },
+    "wildlife monitoring insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 192.73369999427814
+    },
+    "approved funding for street trees": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 167.9461999956402
+    },
+    "What repairs affect irrigation systems": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D104",
+          "text": "In the urban forestry project involving irrigation systems, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D104"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D104"
+      ],
+      "generated": true,
+      "ms": 157.06899999349844
+    },
+    "staff courses on urban forestry": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D105",
+          "text": "In the urban forestry project involving street trees, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D106",
+          "text": "In the urban forestry project involving irrigation systems, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D105",
+        "D106"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D105",
+        "D106"
+      ],
+      "generated": true,
+      "ms": 179.52230000082636
+    },
+    "What held up street trees": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 172.32870000589173
+    },
+    "reuse of waste from irrigation systems": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D110",
+          "text": "In the urban forestry project involving irrigation systems, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D110"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D110"
+      ],
+      "generated": true,
+      "ms": 142.77060000313213
+    },
+    "urban forestry insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 181.0138000000734
+    },
+    "approved funding for diving teams": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 153.48930000618566
+    },
+    "What repairs affect coral recovery": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D114",
+          "text": "In the coral recovery project involving diving teams, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D114"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D114"
+      ],
+      "generated": true,
+      "ms": 181.13610000000335
+    },
+    "staff courses on reef nurseries": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D115",
+          "text": "In the coral recovery project involving reef nurseries, trainees completed practical workshops."
+        }
+      ],
+      "admitted": [
+        "D115"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D115"
+      ],
+      "generated": true,
+      "ms": 166.15659999661148
+    },
+    "What held up diving teams": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 156.2088999999105
+    },
+    "reuse of waste from coral recovery": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D119",
+          "text": "In the coral recovery project involving reef nurseries, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D120",
+          "text": "In the coral recovery project involving diving teams, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D114",
+          "text": "In the coral recovery project involving diving teams, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D119",
+        "D120",
+        "D114"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D119",
+        "D120",
+        "D114"
+      ],
+      "generated": true,
+      "ms": 171.4090999957989
+    },
+    "coral recovery insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 191.81140000000596
+    },
+    "approved funding for school meals": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 195.1487000042107
+    },
+    "What repairs affect lunch programs": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 151.94859999610344
+    },
+    "staff courses on kitchen equipment": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D126",
+          "text": "In the school meals project involving kitchen equipment, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D126"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D126"
+      ],
+      "generated": true,
+      "ms": 148.94210000056773
+    },
+    "What held up school meals": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 187.2869999933755
+    },
+    "reuse of waste from lunch programs": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D129",
+          "text": "In the school meals project involving lunch programs, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D129"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D129"
+      ],
+      "generated": true,
+      "ms": 135.18870000552852
+    },
+    "school meals insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 181.04559999483172
+    },
+    "approved funding for book lending": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 162.66760000144131
+    },
+    "What repairs affect catalogue servers": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D134",
+          "text": "In the public libraries project involving catalogue servers, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D134"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D134"
+      ],
+      "generated": true,
+      "ms": 160.82840000308352
+    },
+    "staff courses on public libraries": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D135",
+          "text": "In the public libraries project involving book lending, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D136",
+          "text": "In the public libraries project involving catalogue servers, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D135",
+        "D136"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D135",
+        "D136"
+      ],
+      "generated": true,
+      "ms": 181.6086999970139
+    },
+    "What held up book lending": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 168.38170000119135
+    },
+    "reuse of waste from catalogue servers": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D140",
+          "text": "In the public libraries project involving catalogue servers, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D134",
+          "text": "In the public libraries project involving catalogue servers, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D140",
+        "D134"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D140",
+        "D134"
+      ],
+      "generated": true,
+      "ms": 150.87209999910556
+    },
+    "public libraries insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 177.18930000410182
+    },
+    "approved funding for humidity sensors": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 151.0649999981979
+    },
+    "What repairs affect museum archives": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D143",
+          "text": "In the museum archives project involving artifact storage, technicians scheduled preventive inspections."
+        },
+        {
+          "type": "quote",
+          "source": "D144",
+          "text": "In the museum archives project involving humidity sensors, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D143",
+        "D144"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D143",
+        "D144"
+      ],
+      "generated": true,
+      "ms": 180.03719999978784
+    },
+    "staff courses on artifact storage": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 162.5869999988936
+    },
+    "What held up humidity sensors": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 147.16429999680258
+    },
+    "reuse of waste from museum archives": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D150",
+          "text": "In the museum archives project involving humidity sensors, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D149",
+          "text": "In the museum archives project involving artifact storage, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D144",
+          "text": "In the museum archives project involving humidity sensors, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D150",
+        "D149",
+        "D144"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D150",
+        "D149",
+        "D144"
+      ],
+      "generated": true,
+      "ms": 162.17329999926733
+    },
+    "museum archives insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 194.41180000285385
+    },
+    "approved funding for music festivals": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D152",
+          "text": "In the music festivals project involving sound systems, accountants released revised spending estimates."
+        }
+      ],
+      "admitted": [
+        "D152"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D152"
+      ],
+      "generated": true,
+      "ms": 187.02420000045095
+    },
+    "What repairs affect concert stages": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 135.73889999679523
+    },
+    "staff courses on sound systems": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D156",
+          "text": "In the music festivals project involving sound systems, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D156"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D156"
+      ],
+      "generated": true,
+      "ms": 147.5547000009101
+    },
+    "What held up music festivals": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 170.72449999977835
+    },
+    "reuse of waste from concert stages": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D159",
+          "text": "In the music festivals project involving concert stages, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D159"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D159"
+      ],
+      "generated": true,
+      "ms": 156.6034999996191
+    },
+    "music festivals insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 194.77829999959795
+    },
+    "approved funding for server clusters": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 164.95849999773782
+    },
+    "What repairs affect network switches": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D164",
+          "text": "In the cloud computing project involving network switches, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D164"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D164"
+      ],
+      "generated": true,
+      "ms": 135.716600001615
+    },
+    "staff courses on cloud computing": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D165",
+          "text": "In the cloud computing project involving server clusters, trainees completed practical workshops."
+        },
+        {
+          "type": "quote",
+          "source": "D166",
+          "text": "In the cloud computing project involving network switches, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D165",
+        "D166"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D165",
+        "D166"
+      ],
+      "generated": true,
+      "ms": 175.91430000175023
+    },
+    "What held up server clusters": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 156.54179999546614
+    },
+    "reuse of waste from network switches": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D170",
+          "text": "In the cloud computing project involving network switches, suppliers collected old parts to reduce landfill."
+        }
+      ],
+      "admitted": [
+        "D170"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D170"
+      ],
+      "generated": true,
+      "ms": 258.5629000022891
+    },
+    "cloud computing insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 202.19250000081956
+    },
+    "approved funding for lithography machines": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 159.58180000598077
+    },
+    "What repairs affect chip fabrication": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D174",
+          "text": "In the chip fabrication project involving lithography machines, engineers replaced worn components during servicing."
+        },
+        {
+          "type": "quote",
+          "source": "D173",
+          "text": "In the chip fabrication project involving wafer processing, technicians scheduled preventive inspections."
+        },
+        {
+          "type": "quote",
+          "source": "D179",
+          "text": "In the chip fabrication project involving wafer processing, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D174",
+        "D173",
+        "D179"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D174",
+        "D173",
+        "D179"
+      ],
+      "generated": true,
+      "ms": 196.30789999791887
+    },
+    "staff courses on wafer processing": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 151.920299998892
+    },
+    "What held up lithography machines": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 156.30740000051446
+    },
+    "reuse of waste from chip fabrication": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D180",
+          "text": "In the chip fabrication project involving lithography machines, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D179",
+          "text": "In the chip fabrication project involving wafer processing, teams separated discarded materials for recovery."
+        },
+        {
+          "type": "quote",
+          "source": "D174",
+          "text": "In the chip fabrication project involving lithography machines, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D180",
+        "D179",
+        "D174"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D180",
+        "D179",
+        "D174"
+      ],
+      "generated": true,
+      "ms": 145.0260000056005
+    },
+    "chip fabrication insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 213.72379999957047
+    },
+    "approved funding for radio astronomy": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 194.25960000080522
+    },
+    "What repairs affect telescope arrays": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 143.8717999990331
+    },
+    "staff courses on receiver dishes": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D186",
+          "text": "In the radio astronomy project involving receiver dishes, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D186"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D186"
+      ],
+      "generated": true,
+      "ms": 143.1382999944617
+    },
+    "What held up radio astronomy": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 182.23439999565016
+    },
+    "reuse of waste from telescope arrays": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D189",
+          "text": "In the radio astronomy project involving telescope arrays, teams separated discarded materials for recovery."
+        }
+      ],
+      "admitted": [
+        "D189"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D189"
+      ],
+      "generated": true,
+      "ms": 143.16170000529382
+    },
+    "radio astronomy insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 182.37670000235084
+    },
+    "approved funding for moon missions": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 167.7159999962896
+    },
+    "What repairs affect surface rovers": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D194",
+          "text": "In the lunar exploration project involving surface rovers, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D194"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D194"
+      ],
+      "generated": true,
+      "ms": 138.8805999959004
+    },
+    "staff courses on lunar exploration": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D196",
+          "text": "In the lunar exploration project involving surface rovers, instructors added safety lessons for apprentices."
+        }
+      ],
+      "admitted": [
+        "D196"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D196"
+      ],
+      "generated": true,
+      "ms": 157.51040000031935
+    },
+    "What held up moon missions": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 168.09859999921173
+    },
+    "reuse of waste from surface rovers": {
+      "items": [
+        {
+          "type": "quote",
+          "source": "D200",
+          "text": "In the lunar exploration project involving surface rovers, suppliers collected old parts to reduce landfill."
+        },
+        {
+          "type": "quote",
+          "source": "D194",
+          "text": "In the lunar exploration project involving surface rovers, engineers replaced worn components during servicing."
+        }
+      ],
+      "admitted": [
+        "D200",
+        "D194"
+      ],
+      "proposed": 0,
+      "outcome": "excerpt",
+      "ids": [
+        "D200",
+        "D194"
+      ],
+      "generated": true,
+      "ms": 138.89380000182427
+    },
+    "lunar exploration insurance premiums": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 210.50829999876441
+    },
+    "classical chess openings": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 95.84999999788124
+    },
+    "rainfall on Venus": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 110.60200000065379
+    },
+    "Italian pasta recipes": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 111.12969999521738
+    },
+    "medieval poetry": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 107.06999999820255
+    },
+    "baseball scores": {
+      "items": [],
+      "admitted": [],
+      "proposed": 0,
+      "outcome": "abstain",
+      "ids": [],
+      "generated": false,
+      "ms": 108.58720000396715
+    }
+  }
+}

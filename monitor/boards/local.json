@@ -1,0 +1,327 @@
+{
+  "title": "Local",
+  "uid": "dropread",
+  "schemaVersion": 40,
+  "refresh": "10s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "API requests / second",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "sum(rate(dr_requests_total[2m]))",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 2,
+      "title": "HTTP errors / second",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "sum(rate(dr_errors_total[2m]))",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 3,
+      "title": "API p95 ms",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95,sum by(le)(rate(dr_latency_bucket[2m])))",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 4,
+      "title": "Queued jobs",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "dr_queue",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 5,
+      "title": "Oldest due seconds",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "dr_age",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 8,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 6,
+      "title": "Worker busy (0 or 1)",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "dr_busy",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 8,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 7,
+      "title": "DB acquire p95 ms",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95,sum by(le)(rate(dr_pool_bucket[2m])))",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 16,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 8,
+      "title": "Cache hits / second",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "rate(dr_hits_total[2m])",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 16,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 9,
+      "title": "Cache misses / second",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "rate(dr_misses_total[2m])",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 16,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 10,
+      "title": "Retry attempts / second",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "clamp_min(deriv(dr_retries[2m]),0)",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 24,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 11,
+      "title": "Failed jobs",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "dr_failed",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 24,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 12,
+      "title": "Render p95 ms",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95,sum by(le)(rate(dr_render_bucket[2m])))",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 24,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 13,
+      "title": "Fixture LLM tokens",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "dr_tokens",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 32,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 14,
+      "title": "Fixture inference USD",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "dr_cost",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 32,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 15,
+      "title": "Waiting for capture",
+      "type": "timeseries",
+      "datasource": {
+        "uid": "local",
+        "type": "prometheus"
+      },
+      "targets": [
+        {
+          "expr": "dr_outbox",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 32,
+        "w": 8,
+        "h": 8
+      }
+    }
+  ]
+}

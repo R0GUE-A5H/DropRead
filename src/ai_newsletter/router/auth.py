@@ -19,8 +19,8 @@ router = APIRouter()
 @limiter.limit("5/minute")
 async def login_google(request: Request, topic: str = ""):
     redirect_uri = request.url_for("auth_google_callback")
-    state = topic or "none"
-    return await oauth.google.authorize_redirect(request, redirect_uri, state=state)
+    request.session["login_topic"] = topic[:200]
+    return await oauth.google.authorize_redirect(request, redirect_uri)
 
 
 @router.get("/auth/google/callback")
@@ -30,9 +30,7 @@ async def auth_google_callback(
 ):
     token = await oauth.google.authorize_access_token(request)
     user_info = token.get("userinfo")
-    topic = request.query_params.get("state", "")
-    if topic == "none":
-        topic = ""
+    topic = request.session.pop("login_topic", "")
 
     user_model = UserCreate(
         username=user_info["name"],

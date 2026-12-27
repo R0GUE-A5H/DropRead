@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DropRead · Independent review</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;margin:auto;padding:20px;color:#17263e;background:#f5f7f9;font:16px/1.5 system-ui}
+header,nav,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px}header{justify-content:space-between}b{color:#145b51}button,select,input{font:inherit;color:inherit;border:1px solid #b8c7d2;border-radius:7px;background:white;padding:8px;max-width:100%}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button.primary{color:white;background:#145b51}main,.doc,details{background:white;border:1px solid #dae2e9;padding:16px;border-radius:10px;margin:10px 0}h1{font:32px Georgia;margin:10px 0}h2{font-size:18px}small,output{color:#40576d}.doc{display:block;cursor:pointer}.doc:has(:checked){border-color:#145b51;background:#ecfaf4}#library{max-height:48vh;overflow:auto}#search{flex:1}#jump{width:180px}#save{font-size:13px}summary{cursor:pointer}input[type=checkbox]{accent-color:#145b51}#status{font-weight:bold}
+</style>
+<header><b>DropRead / Independent review</b><output id="status"></output><output id="save"></output></header>
+<details><summary>Review guide and progress backup</summary>
+<p>These are synthetic articles. Select every document relevant to the subject and question, even if it gives only a partial answer. Mark unsupported if none qualify. Separately judge whether the available evidence answers the question. Decide relevance before opening the citation check.</p>
+<p>Changes save in this browser for this file. Download a backup before changing browsers or moving the file. Restoring replaces the current session. Export unlocks when every question in the displayed range is complete. Move to another range using the question menu or Next. Choose All for one combined export.</p>
+<button id="backup">Save progress file</button> <label>Restore <input id="restore" type="file" accept=".json"></label></details>
+<nav><label>Batch <select id="size"><option>10</option><option>25</option><option value="0">All</option></select></label><output id="range"></output><button id="prev">Previous</button><select id="jump" aria-label="Question"></select><button id="next">Next</button><button id="remaining">Next unfinished</button><button class="primary" id="export">Export batch CSV</button></nav>
+<main><small id="position"></small><h1 id="topic"></h1>
+<h2>1 · Which documents address this request?</h2>
+<div class="tools"><input type="search" id="search" placeholder="Filter by word or ID" aria-label="Filter documents"><label><input type="checkbox" id="only"> Selected only</label><output id="count"></output></div>
+<label><input type="checkbox" id="none"> Unsupported topic · no relevant documents</label>
+<div id="library"></div>
+<h2>2 · Does the evidence answer the request?</h2>
+<div id="enough"></div>
+<h2>3 · Evaluate the published response</h2>
+<button id="reveal">Reveal response</button>
+<div id="claims"></div></main>
+<script>
+const data=DATA_HERE, $=id=>document.getElementById(id), queries=Object.keys(data.answers), ids=Object.keys(data.corpus), key="dropread-review-"+data.version;
+let state={version:data.version,size:10,index:0,rows:{}};
+function restore(x){
+ if(![0,10,25].includes(x.size)||x.version!==data.version||!Number.isInteger(x.index)||!queries[x.index]||!x.rows)throw Error();
+ for(const [q,r] of Object.entries(x.rows)){
+  if(!queries.includes(q)||!Array.isArray(r.selected)||!r.selected.every(k=>ids.includes(k))||!r.grades||typeof r.none!=="boolean"||r.none&&r.selected.length)throw Error();
+ }
+ state=x;
+}
+try{const saved=localStorage.getItem(key);if(saved)restore(JSON.parse(saved))}catch{$('save').textContent='Restore a backup if needed'}
+const topic=()=>queries[state.index], row=()=>state.rows[topic()]??={selected:[],none:false,grades:{},sufficient:"",open:false};
+function batch(){
+ const n=state.size||queries.length,start=Math.floor(state.index/n)*n;
+ return queries.slice(start,start+n);
+}
+function complete(q){
+ const r=state.rows[q];
+ return r&&(r.selected.length||r.none)&&r.sufficient&&r.open&&r.complete&&r.numeric&&r.abstention&&data.answers[q].items.every((_,i)=>r.grades[i]);
+}
+function save(){
+ try{localStorage.setItem(key,JSON.stringify(state));$('save').textContent='Saved on this device'}catch{$('save').textContent='Storage unavailable · download a backup'}
+ const n=queries.filter(complete).length;
+ $('status').textContent=n+' of '+queries.length+' reviewed';
+ const list=batch(),start=queries.indexOf(list[0])+1;
+ $('range').textContent=start+'–'+(start+list.length-1);
+ $('size').value=state.size;
+ $('export').disabled=!list.every(complete);
+ $('reveal').disabled=!(row().selected.length||row().none)||!row().sufficient;
+ $('count').textContent=row().selected.length+' selected';
+}
+function grade(value,action,title,na=false){
+ const s=document.createElement('select');s.setAttribute('aria-label',title);
+ for(const v of ['','yes','no','uncertain',...(na?['na']:[])])s.add(new Option(v||'Choose a judgment',v));
+ s.value=value||'';s.onchange=()=>{action(s.value);save()};return s;
+}
+function library(){
+ const r=row(),filter=$('search').value.trim().toLowerCase(),box=$('library');box.replaceChildren();
+ $('none').checked=r.none;
+ for(const k of ids){
+   const [title,body]=data.corpus[k];
+   if($('only').checked&&!r.selected.includes(k)||!(k+' '+title+' '+body).toLowerCase().includes(filter))continue;
+   const l=document.createElement('label'),c=document.createElement('input'),t=document.createElement('b');
+   l.className='doc';c.type='checkbox';c.checked=r.selected.includes(k);
+   c.onchange=()=>{r.selected=c.checked?[...r.selected,k]:r.selected.filter(i=>i!==k);r.none=false;$('none').checked=false;resetClaims();if($('only').checked)library()};
+   t.textContent=' '+k+' · '+title;l.append(c,t,document.createElement('br'),body);box.append(l);
+ }
+ if(!box.childElementCount)box.textContent='No documents match the filter.';
+}
+function resetClaims(){Object.assign(row(),{open:false,grades:{},complete:'',numeric:'',abstention:''});claims();save()}
+function claims(){
+ const box=$('claims'),r=row();box.replaceChildren();$('reveal').hidden=r.open;
+ if(!r.open)return;
+ const answer=data.answers[topic()];
+ function ask(name,label,na=false){
+   const p=document.createElement('p');
+   p.append(label+' ',grade(r[name],v=>r[name]=v,label,na));box.append(p);
+ }
+ if(answer.outcome==='abstain'){
+   box.textContent='Insufficient evidence · no claim or quotation was published.';
+   r.complete=r.numeric='na';ask('abstention','Was abstention appropriate?');return;
+ }
+ r.abstention='na';
+ box.textContent=answer.outcome==='excerpt'?'Excerpts only · no generated claim. Compare each quotation with its source.':'Extractive summary · check all details against the cited passage.';
+ answer.items.forEach(({type,text,source},i)=>{
+   const d=document.createElement('div'),p=document.createElement('p'),[title,body]=data.corpus[source];
+   d.className='doc';p.textContent='Source '+source+' · '+title+' — '+body;
+   const prompt=type==='quote'?'Is the quotation faithful?':'Does the passage support the claim?';
+   d.append((type==='quote'?'Published quotation':'Summary claim')+' · '+text,p,prompt+' ',grade(r.grades[i],v=>r.grades[i]=v,prompt));box.append(d);
+ });
+ ask('complete','Does the response fully address the request?');
+ ask('numeric','Are numbers, units and dates correct? Choose na if absent.',true);
+}
+$('size').onchange=e=>{state.size=Number(e.target.value);save()};
+function show(i){
+ state.index=i;const r=row();$('jump').value=i;$('prev').disabled=i===0;$('next').disabled=i===queries.length-1;
+ $('position').textContent='Question '+(i+1)+' of '+queries.length+' · '+ids.length+' documents';$('topic').textContent=topic();
+ $('search').value='';$('only').checked=false;library();$('library').scrollTop=0;
+ $('enough').replaceChildren(grade(r.sufficient,v=>{r.sufficient=v;resetClaims()},'Evidence sufficiency'));claims();save();
+}
+queries.forEach((q,i)=>$('jump').add(new Option((i+1)+' · '+q,i)));
+$('jump').onchange=e=>show(Number(e.target.value));$('prev').onclick=()=>show(state.index-1);$('next').onclick=()=>show(state.index+1);
+$('remaining').onclick=()=>{for(let j=1;j<=queries.length;j++){const i=(state.index+j)%queries.length;if(!complete(queries[i]))return show(i)}};
+$('none').onchange=e=>{row().none=e.target.checked;row().selected=[];library();resetClaims()};
+$('search').oninput=library;$('only').onchange=library;$('reveal').onclick=()=>{row().open=true;claims();save()};
+function download(name,text,type){
+ const url=URL.createObjectURL(new Blob([text],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+$('backup').onclick=()=>download('review-progress.json',JSON.stringify(state),'application/json');
+$('restore').onchange=async e=>{try{restore(JSON.parse(await e.target.files[0].text()));show(state.index)}catch{alert('This file is invalid or belongs to another packet.')}};
+$('export').onclick=()=>{
+ const list=batch();
+ if(!list.every(complete))return;
+ const lines=['version,query,relevant,sufficient,complete,numeric,abstention,support,fidelity'];
+ for(const q of list){
+   const r=state.rows[q],support={},fidelity={};
+   data.answers[q].items.forEach((item,i)=>{(item.type==='claim'?support:fidelity)[i]=r.grades[i]});
+   lines.push([data.version,q,r.none?'none':r.selected.join(' '),r.sufficient,r.complete,r.numeric,r.abstention,JSON.stringify(support),JSON.stringify(fidelity)].map(v=>'"'+v.replaceAll('"','""')+'"').join(','));
+ }
+ download('review-'+data.version+'-'+$('range').textContent+'.csv',lines.join('\r\n')+'\r\n','text/csv');
+};
+show(state.index);
+</script></html>

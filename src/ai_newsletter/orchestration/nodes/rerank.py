@@ -2,10 +2,14 @@ from __future__ import annotations
 
 import asyncio
 import logging
+import os
+from concurrent.futures import ThreadPoolExecutor
 from typing import TYPE_CHECKING
 
 from flashrank import Ranker, RerankRequest
 
+from src.ai_newsletter.orchestration.ranking import bm25_index
+from src.ai_newsletter.orchestration.weekly import choose
 from src.ai_newsletter.utils.shared import update_status
 
 if TYPE_CHECKING:
@@ -13,7 +17,8 @@ if TYPE_CHECKING:
 
 logger = logging.getLogger(__name__)
 MAX_CONTENT_CHARS = 1200
-TOP_N = 6
+TOP_N = 10
+_executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="rerank")
 
 _reranker: Ranker | None = None
 
@@ -35,34 +40,47 @@ async def rerank_node(state: GraphState):
 
     pages = (
         {url: all_pages[url] for url in validated_urls if url in all_pages}
-        if validated_urls
+        if "final_search_links" in state
         else all_pages
     )
 
     if not pages:
         return {"final_search_links": [], "state_result_page": {}}
 
-    pairs = []
-    urls = []
-
+    passages = []
     for url, data in pages.items():
         content = (data.get("content") or "")[:MAX_CONTENT_CHARS]
         title = data.get("title") or ""
-        doc_text = f"{title}\n{content}".strip()
-        pairs.append((topic, doc_text))
-        urls.append(url)
+        passages.append({"id": url, "text": f"{title}\n{content}".strip()})
 
     def _score():
-        passages = [
-            {"id": url, "text": doc_text}
-            for url, doc_text in zip(urls, [p[1] for p in pairs], strict=True)
-        ]
-        request = RerankRequest(query=topic, passages=passages)
-        return _get_reranker().rerank(request)
+        if os.getenv("APP_ENV") != "desktop":
+            request = RerankRequest(query=topic, passages=passages)
+            return [r["id"] for r in _get_reranker().rerank(request)]
+        from src.ai_newsletter.services.cache import _get_embedder
+
+        try:
+            vectors = _get_embedder().encode(
+                [topic] + [p["text"] for p in passages], normalize_embeddings=True
+            )
+            scores = vectors[1:] @ vectors[0]
+            return [
+                passages[i]["id"]
+                for i in (-scores).argsort()
+                if len(passages) <= TOP_N or scores[i] > 0.5
+            ]
+        except (OSError, RuntimeError, ValueError, ImportError) as exc:
+            logger.warning("Dense ranking unavailable (%s)", type(exc).__name__)
+            return bm25_index({p["id"]: (p["text"],) for p in passages})(topic)
 
     loop = asyncio.get_running_loop()
-    ranked_results = await loop.run_in_executor(None, _score)
-    top_urls = [r["id"] for r in ranked_results[:TOP_N]]
+    ranked_results = await loop.run_in_executor(_executor, _score)
+    top_urls = choose(
+        ranked_results,
+        pages,
+        state.get("publication_dates", {}),
+        TOP_N,
+    )
     ranked_pages = {url: pages[url] for url in top_urls if url in pages}
 
     logger.info(

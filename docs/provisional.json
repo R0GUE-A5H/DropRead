@@ -1,0 +1,427 @@
+{
+  "approved funding for solar farms": [
+    "D001",
+    "D002"
+  ],
+  "What repairs affect photovoltaic panels": [
+    "D003",
+    "D004"
+  ],
+  "staff courses on inverters": [
+    "D005",
+    "D006"
+  ],
+  "What held up solar farms": [
+    "D007",
+    "D008"
+  ],
+  "reuse of waste from photovoltaic panels": [
+    "D009",
+    "D010"
+  ],
+  "solar farms insurance premiums": [],
+  "approved funding for underwater turbines": [
+    "D011",
+    "D012"
+  ],
+  "What repairs affect marine cables": [
+    "D013",
+    "D014"
+  ],
+  "staff courses on tidal power": [
+    "D015",
+    "D016"
+  ],
+  "What held up underwater turbines": [
+    "D017",
+    "D018"
+  ],
+  "reuse of waste from marine cables": [
+    "D019",
+    "D020"
+  ],
+  "tidal power insurance premiums": [],
+  "approved funding for floating foundations": [
+    "D021",
+    "D022"
+  ],
+  "What repairs affect offshore wind": [
+    "D023",
+    "D024"
+  ],
+  "staff courses on rotor blades": [
+    "D025",
+    "D026"
+  ],
+  "What held up floating foundations": [
+    "D027",
+    "D028"
+  ],
+  "reuse of waste from offshore wind": [
+    "D029",
+    "D030"
+  ],
+  "offshore wind insurance premiums": [],
+  "approved funding for district heating": [
+    "D031",
+    "D032"
+  ],
+  "What repairs affect heat pumps": [
+    "D033",
+    "D034"
+  ],
+  "staff courses on insulated pipes": [
+    "D035",
+    "D036"
+  ],
+  "What held up district heating": [
+    "D037",
+    "D038"
+  ],
+  "reuse of waste from heat pumps": [
+    "D039",
+    "D040"
+  ],
+  "district heating insurance premiums": [],
+  "approved funding for electric trains": [
+    "D041",
+    "D042"
+  ],
+  "What repairs affect signalling equipment": [
+    "D043",
+    "D044"
+  ],
+  "staff courses on urban rail": [
+    "D045",
+    "D046"
+  ],
+  "What held up electric trains": [
+    "D047",
+    "D048"
+  ],
+  "reuse of waste from signalling equipment": [
+    "D049",
+    "D050"
+  ],
+  "urban rail insurance premiums": [],
+  "approved funding for loading cranes": [
+    "D051",
+    "D052"
+  ],
+  "What repairs affect cargo shipping": [
+    "D053",
+    "D054"
+  ],
+  "staff courses on container terminals": [
+    "D055",
+    "D056"
+  ],
+  "What held up loading cranes": [
+    "D057",
+    "D058"
+  ],
+  "reuse of waste from cargo shipping": [
+    "D059",
+    "D060"
+  ],
+  "cargo shipping insurance premiums": [],
+  "approved funding for electric buses": [
+    "D061",
+    "D062"
+  ],
+  "What repairs affect battery coaches": [
+    "D063",
+    "D064"
+  ],
+  "staff courses on charging stations": [
+    "D065",
+    "D066"
+  ],
+  "What held up electric buses": [
+    "D067",
+    "D068"
+  ],
+  "reuse of waste from battery coaches": [
+    "D069",
+    "D070"
+  ],
+  "electric buses insurance premiums": [],
+  "approved funding for protected routes": [
+    "D071",
+    "D072"
+  ],
+  "What repairs affect traffic counters": [
+    "D073",
+    "D074"
+  ],
+  "staff courses on cycle lanes": [
+    "D075",
+    "D076"
+  ],
+  "What held up protected routes": [
+    "D077",
+    "D078"
+  ],
+  "reuse of waste from traffic counters": [
+    "D079",
+    "D080"
+  ],
+  "cycle lanes insurance premiums": [],
+  "approved funding for research vessels": [
+    "D081",
+    "D082"
+  ],
+  "What repairs affect ocean mapping": [
+    "D083",
+    "D084"
+  ],
+  "staff courses on sonar surveys": [
+    "D085",
+    "D086"
+  ],
+  "What held up research vessels": [
+    "D087",
+    "D088"
+  ],
+  "reuse of waste from ocean mapping": [
+    "D089",
+    "D090"
+  ],
+  "ocean mapping insurance premiums": [],
+  "approved funding for wildlife monitoring": [
+    "D091",
+    "D092"
+  ],
+  "What repairs affect camera traps": [
+    "D093",
+    "D094"
+  ],
+  "staff courses on tracking collars": [
+    "D095",
+    "D096"
+  ],
+  "What held up wildlife monitoring": [
+    "D097",
+    "D098"
+  ],
+  "reuse of waste from camera traps": [
+    "D099",
+    "D100"
+  ],
+  "wildlife monitoring insurance premiums": [],
+  "approved funding for street trees": [
+    "D101",
+    "D102"
+  ],
+  "What repairs affect irrigation systems": [
+    "D103",
+    "D104"
+  ],
+  "staff courses on urban forestry": [
+    "D105",
+    "D106"
+  ],
+  "What held up street trees": [
+    "D107",
+    "D108"
+  ],
+  "reuse of waste from irrigation systems": [
+    "D109",
+    "D110"
+  ],
+  "urban forestry insurance premiums": [],
+  "approved funding for diving teams": [
+    "D111",
+    "D112"
+  ],
+  "What repairs affect coral recovery": [
+    "D113",
+    "D114"
+  ],
+  "staff courses on reef nurseries": [
+    "D115",
+    "D116"
+  ],
+  "What held up diving teams": [
+    "D117",
+    "D118"
+  ],
+  "reuse of waste from coral recovery": [
+    "D119",
+    "D120"
+  ],
+  "coral recovery insurance premiums": [],
+  "approved funding for school meals": [
+    "D121",
+    "D122"
+  ],
+  "What repairs affect lunch programs": [
+    "D123",
+    "D124"
+  ],
+  "staff courses on kitchen equipment": [
+    "D125",
+    "D126"
+  ],
+  "What held up school meals": [
+    "D127",
+    "D128"
+  ],
+  "reuse of waste from lunch programs": [
+    "D129",
+    "D130"
+  ],
+  "school meals insurance premiums": [],
+  "approved funding for book lending": [
+    "D131",
+    "D132"
+  ],
+  "What repairs affect catalogue servers": [
+    "D133",
+    "D134"
+  ],
+  "staff courses on public libraries": [
+    "D135",
+    "D136"
+  ],
+  "What held up book lending": [
+    "D137",
+    "D138"
+  ],
+  "reuse of waste from catalogue servers": [
+    "D139",
+    "D140"
+  ],
+  "public libraries insurance premiums": [],
+  "approved funding for humidity sensors": [
+    "D141",
+    "D142"
+  ],
+  "What repairs affect museum archives": [
+    "D143",
+    "D144"
+  ],
+  "staff courses on artifact storage": [
+    "D145",
+    "D146"
+  ],
+  "What held up humidity sensors": [
+    "D147",
+    "D148"
+  ],
+  "reuse of waste from museum archives": [
+    "D149",
+    "D150"
+  ],
+  "museum archives insurance premiums": [],
+  "approved funding for music festivals": [
+    "D151",
+    "D152"
+  ],
+  "What repairs affect concert stages": [
+    "D153",
+    "D154"
+  ],
+  "staff courses on sound systems": [
+    "D155",
+    "D156"
+  ],
+  "What held up music festivals": [
+    "D157",
+    "D158"
+  ],
+  "reuse of waste from concert stages": [
+    "D159",
+    "D160"
+  ],
+  "music festivals insurance premiums": [],
+  "approved funding for server clusters": [
+    "D161",
+    "D162"
+  ],
+  "What repairs affect network switches": [
+    "D163",
+    "D164"
+  ],
+  "staff courses on cloud computing": [
+    "D165",
+    "D166"
+  ],
+  "What held up server clusters": [
+    "D167",
+    "D168"
+  ],
+  "reuse of waste from network switches": [
+    "D169",
+    "D170"
+  ],
+  "cloud computing insurance premiums": [],
+  "approved funding for lithography machines": [
+    "D171",
+    "D172"
+  ],
+  "What repairs affect chip fabrication": [
+    "D173",
+    "D174"
+  ],
+  "staff courses on wafer processing": [
+    "D175",
+    "D176"
+  ],
+  "What held up lithography machines": [
+    "D177",
+    "D178"
+  ],
+  "reuse of waste from chip fabrication": [
+    "D179",
+    "D180"
+  ],
+  "chip fabrication insurance premiums": [],
+  "approved funding for radio astronomy": [
+    "D181",
+    "D182"
+  ],
+  "What repairs affect telescope arrays": [
+    "D183",
+    "D184"
+  ],
+  "staff courses on receiver dishes": [
+    "D185",
+    "D186"
+  ],
+  "What held up radio astronomy": [
+    "D187",
+    "D188"
+  ],
+  "reuse of waste from telescope arrays": [
+    "D189",
+    "D190"
+  ],
+  "radio astronomy insurance premiums": [],
+  "approved funding for moon missions": [
+    "D191",
+    "D192"
+  ],
+  "What repairs affect surface rovers": [
+    "D193",
+    "D194"
+  ],
+  "staff courses on lunar exploration": [
+    "D195",
+    "D196"
+  ],
+  "What held up moon missions": [
+    "D197",
+    "D198"
+  ],
+  "reuse of waste from surface rovers": [
+    "D199",
+    "D200"
+  ],
+  "lunar exploration insurance premiums": [],
+  "classical chess openings": [],
+  "rainfall on Venus": [],
+  "Italian pasta recipes": [],
+  "medieval poetry": [],
+  "baseball scores": []
+}

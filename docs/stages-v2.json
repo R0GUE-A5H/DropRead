@@ -1,0 +1,51 @@
+{
+  "development": {
+    "stages": {
+      "published_summary": 36,
+      "unsupported_abstention": 12
+    },
+    "proposals": 36,
+    "generation_calls": 36,
+    "outcomes": {
+      "summary": 36,
+      "abstain": 12
+    },
+    "citations": 36,
+    "matching_targets": 36,
+    "relevant_responses": 36
+  },
+  "frozen_desktop": {
+    "stages": {
+      "evidence_miss": 48,
+      "adapter_no_proposal": 50,
+      "unsupported_abstention": 25,
+      "retrieval_miss": 2
+    },
+    "proposals": 0,
+    "generation_calls": 51,
+    "outcomes": {
+      "abstain": 74,
+      "excerpt": 51
+    },
+    "citations": 77,
+    "matching_targets": 63,
+    "relevant_responses": 50
+  },
+  "frozen_dense": {
+    "stages": {
+      "evidence_miss": 43,
+      "adapter_no_proposal": 51,
+      "unsupported_abstention": 25,
+      "retrieval_miss": 6
+    },
+    "proposals": 0,
+    "generation_calls": 52,
+    "outcomes": {
+      "abstain": 73,
+      "excerpt": 52
+    },
+    "citations": 74,
+    "matching_targets": 65,
+    "relevant_responses": 51
+  }
+}

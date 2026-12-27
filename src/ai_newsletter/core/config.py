@@ -1,6 +1,7 @@
 import os
 from urllib.parse import quote_plus
 
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 _env = os.getenv("APP_ENV", "local")
@@ -26,7 +27,9 @@ class Settings(BaseSettings):
     allowed_origins: str = "*"
 
     serper_api_key: str
-    news_page_num: int = 12
+    news_page_num: int = Field(
+        default_factory=lambda: 30 if os.getenv("APP_ENV") == "desktop" else 12
+    )
     resend_api_key: str
     newsapi_key: str
 
@@ -42,7 +45,7 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
     SECRET_KEY: str
     model_config = SettingsConfigDict(
-        env_file=f".env.{_env}",
+        env_file=None if _env in ("offline", "desktop") else f".env.{_env}",
         env_file_encoding="utf-8",
         case_sensitive=False,
         extra="ignore",

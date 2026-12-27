@@ -1,20 +1,35 @@
 import logging
+import os
 import uuid
 
 from sqlalchemy import select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from src.ai_newsletter.database.engine import async_session
-from src.ai_newsletter.models.models import Digest
+from src.ai_newsletter.models.models import Digest, ScheduledMail
+from src.ai_newsletter.orchestration.evidence import cited_links, source_brief
 from src.ai_newsletter.orchestration.nodes.gatekeeper import gatekeeper_check
-from src.ai_newsletter.orchestration.runner import is_stale_topic, run_pipeline
-from src.ai_newsletter.services.cache import get_cached_digest, save_to_cache
+from src.ai_newsletter.orchestration.runner import run_pipeline
+from src.ai_newsletter.services.cache import (
+    get_cached_digest,
+    save_to_cache,
+    scoped_key,
+)
+from src.ai_newsletter.services.generation import (
+    LostClaim,
+    current_claim,
+    generation_session,
+    owns,
+)
 
 logging.basicConfig(level=logging.INFO)
 
 
 async def create_digest(
-    topic: str, digest_id: str, user_id: str = "anon", skip_cache: bool = False
+    topic: str,
+    digest_id: str,
+    user_id: str = "anon",
+    skip_cache: bool = False,
+    scheduled=False,
 ):
     logger = logging.getLogger(__name__)
 
@@ -29,15 +44,19 @@ async def create_digest(
         logger.warning(
             f"Topic rejected: {assessment.rejection_reason if assessment else 'Unknown'}"
         )
-        async with async_session() as db:
+        async with generation_session() as db:
             await db.execute(
                 update(Digest)
                 .where(Digest.id == uuid.UUID(digest_id))
                 .values(
                     status="failed",
-                    current_step=assessment.ui_error_message
+                    current_step=getattr(assessment, "ui_error_message", None)
                     or "Topic validation failed.",
-                    extra_data={"rejection_reason": assessment.rejection_reason},
+                    extra_data={
+                        "rejection_reason": getattr(
+                            assessment, "rejection_reason", "unavailable"
+                        )
+                    },
                 )
             )
             await db.commit()
@@ -46,28 +65,18 @@ async def create_digest(
     canonical_topic = gatekeeper_result["topic"]
 
     cached = None
-    if not skip_cache:
-        cached = await get_cached_digest(
-            canonical_topic, cache_slug=gatekeeper_result["final_cache_slug"]
-        )
+    cache_key = scoped_key(
+        user_id,
+        topic,
+        gatekeeper_result["final_cache_slug"],
+        mode=gatekeeper_result["pipeline_mode"],
+    )
+    if not scheduled and not skip_cache and user_id != "anon":
+        cached = await get_cached_digest(canonical_topic, cache_slug=cache_key)
 
     if cached:
-        age_in_days = cached.get("age_seconds", 0) / 86400
-
-        if age_in_days > 3.0:
-            logger.info(
-                f"Cache is {age_in_days:.1f} days old. Verifying if topic is still stale..."
-            )
-            still_stale = await is_stale_topic(gatekeeper_result["generated_query"])
-
-            if not still_stale:
-                logger.info(
-                    f"Topic '{canonical_topic}' is no longer stale. Proceeding to generate new digest."
-                )
-                cached = None
-    if cached:
-        logger.info("Serving fresh semantic cache entry for query match.")
-        async with async_session() as db:
+        logger.info("Serving scoped cache entry.")
+        async with generation_session() as db:
             await db.execute(
                 update(Digest)
                 .where(Digest.id == uuid.UUID(digest_id))
@@ -83,6 +92,7 @@ async def create_digest(
     try:
         final_state = await run_pipeline(
             topic=canonical_topic,
+            plain_topic=topic,
             digest_id=digest_id,
             generated_query=gatekeeper_result["generated_query"],
             fallback_query=gatekeeper_result["fallback_query"],
@@ -95,11 +105,47 @@ async def create_digest(
         valid_links = final_state.get("final_search_links", [])
         summary_text = final_state.get("synthesis_summary", "")
 
+        if (
+            summary_text == "LOW_SIGNAL_ERROR"
+            and os.getenv("APP_ENV") == "desktop"
+            and not scheduled
+        ):
+            body, refs = source_brief(
+                crawled_pages,
+                [] if final_state.get("evidence_lines") == [] else valid_links,
+                topic,
+                final_state.get("publication_dates"),
+                semantic=final_state.get("evidence_lines", ()),
+                weekly=gatekeeper_result["pipeline_mode"] != "deep_dive",
+            )
+            step = "Source excerpts only" if body else "Insufficient evidence"
+            async with generation_session() as db:
+                await db.execute(
+                    update(Digest)
+                    .where(
+                        Digest.id == uuid.UUID(digest_id),
+                        Digest.user_id == uuid.UUID(str(user_id)),
+                        Digest.status == "running",
+                    )
+                    .values(
+                        status="ready",
+                        current_step=step,
+                        content=body
+                        or (
+                            "## Insufficient evidence\n\nThe available sources do not reliably answer this request. "
+                            "Try a more specific topic or check again later."
+                        ),
+                        extra_data=refs,
+                    )
+                )
+                await db.commit()
+            return
+
         if not crawled_pages or not valid_links or not summary_text.strip():
             logger.warning(
                 f"No valid content retrieved for digest: {digest_id}. Failing early."
             )
-            async with async_session() as db:
+            async with generation_session() as db:
                 await db.execute(
                     update(Digest)
                     .where(Digest.id == uuid.UUID(digest_id))
@@ -112,7 +158,7 @@ async def create_digest(
             logger.warning(
                 f"Low signal error detected in digest: {digest_id}. Failing early."
             )
-            async with async_session() as db:
+            async with generation_session() as db:
                 await db.execute(
                     update(Digest)
                     .where(Digest.id == uuid.UUID(digest_id))
@@ -127,7 +173,7 @@ async def create_digest(
         )
         logger.info(f"Summary length: {len(final_state.get('synthesis_summary', ''))}")
 
-        async with async_session() as db:
+        async with generation_session() as db:
             await db.execute(
                 update(Digest)
                 .where(Digest.id == uuid.UUID(digest_id))
@@ -135,23 +181,45 @@ async def create_digest(
                     content=final_state["synthesis_summary"],
                     status="ready",
                     extra_data=[
-                        {"url": url, "title": page_data["title"]}
-                        for url, page_data in final_state["state_result_page"].items()
+                        {
+                            "url": url,
+                            "published": final_state.get("publication_dates", {}).get(
+                                url
+                            ),
+                            "title": f"[S{i:02}] {crawled_pages[url].get('title') or url}",
+                        }
+                        for i, url in cited_links(summary_text, valid_links)
+                        if url in crawled_pages
                     ],
                 )
             )
+            if scheduled:
+                claim = current_claim.get()
+                if not claim or claim[0] != uuid.UUID(digest_id):
+                    raise LostClaim
+                published = await db.execute(
+                    update(ScheduledMail)
+                    .where(owns(*claim))
+                    .values(state="pending", generation_token=None, lease_until=None)
+                )
+                if not published.rowcount:
+                    raise LostClaim
             await db.commit()
-        await save_to_cache(
-            canonical_topic, digest_id, cache_slug=gatekeeper_result["final_cache_slug"]
-        )
+        if user_id != "anon":
+            try:
+                await save_to_cache(canonical_topic, digest_id, cache_slug=cache_key)
+            except Exception:
+                logger.warning("Could not cache completed digest %s", digest_id)
 
+    except LostClaim:
+        raise
     except Exception as e:
-        logger.error(f">>> BG TASK FAILED: {digest_id} - {e}", exc_info=True)
-        async with async_session() as db:
+        logger.error("Digest %s failed (%s)", digest_id, type(e).__name__)
+        async with generation_session() as db:
             await db.execute(
                 update(Digest)
                 .where(Digest.id == uuid.UUID(digest_id))
-                .values(status="failed", current_step=str(e)[:200])
+                .values(status="failed", current_step="Generation failed")
             )
             await db.commit()
 
@@ -191,17 +259,24 @@ async def get_digests_per_topic(db: AsyncSession, user_id: str):
 
 
 async def get_past_digests_by_topic(
-    db: AsyncSession, user_id: str, topic: str, current_digest_id: uuid.UUID
+    db: AsyncSession,
+    user_id: str,
+    topic: str,
+    current_digest_id: uuid.UUID,
+    *,
+    page: int = 1,
 ):
     stmt = (
-        select(Digest)
+        select(Digest.id, Digest.created_at, Digest.content)
         .where(
             Digest.user_id == uuid.UUID(user_id),
             Digest.title == topic,
             Digest.id != current_digest_id,
             Digest.status == "ready",
         )
-        .order_by(Digest.created_at.desc())
+        .order_by(Digest.created_at.desc().nulls_last(), Digest.id.desc())
+        .limit(21)
+        .offset((page - 1) * 20)
     )
     result = await db.execute(stmt)
-    return result.scalars().all()
+    return result.all()

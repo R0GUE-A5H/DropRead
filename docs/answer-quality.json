@@ -1,0 +1,57 @@
+{
+  "baseline_pairs": 200,
+  "passing_pairs": 0,
+  "passing_queries": 0,
+  "before": {
+    "outcomes": {
+      "excerpt": 120,
+      "abstain": 5
+    },
+    "generation_calls": null,
+    "literal_eligible_anywhere": 0,
+    "topical_answered": 100,
+    "unsupported_answered": 20,
+    "citations": 889,
+    "matching_targets": 130,
+    "answered_with_matching_target": 98
+  },
+  "development": {
+    "outcomes": {
+      "summary": 36,
+      "abstain": 12
+    },
+    "generation_calls": 36,
+    "literal_eligible_anywhere": 36,
+    "topical_answered": 36,
+    "unsupported_answered": 0,
+    "citations": 36,
+    "matching_targets": 36,
+    "answered_with_matching_target": 36
+  },
+  "frozen_desktop": {
+    "outcomes": {
+      "abstain": 74,
+      "excerpt": 51
+    },
+    "generation_calls": 51,
+    "literal_eligible_anywhere": 0,
+    "topical_answered": 51,
+    "unsupported_answered": 0,
+    "citations": 77,
+    "matching_targets": 63,
+    "answered_with_matching_target": 50
+  },
+  "frozen_dense": {
+    "outcomes": {
+      "abstain": 73,
+      "excerpt": 52
+    },
+    "generation_calls": 52,
+    "literal_eligible_anywhere": 0,
+    "topical_answered": 52,
+    "unsupported_answered": 0,
+    "citations": 74,
+    "matching_targets": 65,
+    "answered_with_matching_target": 51
+  }
+}

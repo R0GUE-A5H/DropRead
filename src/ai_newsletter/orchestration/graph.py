@@ -10,6 +10,7 @@ from src.ai_newsletter.orchestration.nodes.search import node_tool_search
 from src.ai_newsletter.orchestration.nodes.synthesis import synthesis_node
 from src.ai_newsletter.orchestration.nodes.validate import validation_node
 from src.ai_newsletter.orchestration.states import GraphState
+from src.ai_newsletter.utils.metrics import timed_stage
 
 settings = get_settings()
 DB_URI = settings.DATABASE_URL.replace("postgresql+asyncpg://", "postgresql://")
@@ -28,11 +29,14 @@ pipeline = None
 def build_graph(cp: AsyncPostgresSaver):
     graph = StateGraph(GraphState)
 
-    graph.add_node("search_execution", node_tool_search)
-    graph.add_node("web_crawl", node_web_crawl)
-    graph.add_node("validation", validation_node)
-    graph.add_node("rerank", rerank_node)
-    graph.add_node("synthesis", synthesis_node)
+    for name, node in (
+        ("search_execution", node_tool_search),
+        ("web_crawl", node_web_crawl),
+        ("validation", validation_node),
+        ("rerank", rerank_node),
+        ("synthesis", synthesis_node),
+    ):
+        graph.add_node(name, timed_stage(name, node))
 
     graph.add_edge(START, "search_execution")
     graph.add_edge("search_execution", "web_crawl")

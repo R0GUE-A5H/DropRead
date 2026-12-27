@@ -5,6 +5,7 @@ from datetime import UTC, datetime
 from src.ai_newsletter.core.config import get_settings
 from src.ai_newsletter.core.llm import langfuse_trace
 from src.ai_newsletter.orchestration.nodes.search import newsapi
+from src.ai_newsletter.orchestration.resume import run_saved
 from src.ai_newsletter.orchestration.states import TopicAssessment
 
 settings = get_settings()
@@ -18,6 +19,7 @@ async def run_pipeline(
     assessment: TopicAssessment,
     fallback_query: str = "",
     user_id: str = "anon",
+    plain_topic: str = "",
 ) -> dict:
     from src.ai_newsletter.orchestration import graph
 
@@ -29,9 +31,11 @@ async def run_pipeline(
         "configurable": {"thread_id": digest_id},
         "callbacks": [langfuse_callback] if langfuse_callback else [],
     }
-    return await graph.pipeline.ainvoke(
+    return await run_saved(
+        graph.pipeline,
         {
             "topic": topic,
+            "plain_topic": plain_topic,
             "digest_id": digest_id,
             "generated_query": generated_query,
             "fallback_query": fallback_query,

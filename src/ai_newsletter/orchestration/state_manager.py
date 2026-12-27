@@ -2,7 +2,7 @@ import uuid
 
 from sqlalchemy import update
 
-from src.ai_newsletter.database.engine import async_session
+from src.ai_newsletter.services.generation import generation_session
 
 
 async def update_digest_status(
@@ -14,7 +14,7 @@ async def update_digest_status(
     if current_step is not None:
         values["current_step"] = current_step.strip()
 
-    async with async_session() as db:
+    async with generation_session() as db:
         await db.execute(
             update(Digest).where(Digest.id == uuid.UUID(digest_id)).values(**values)
         )

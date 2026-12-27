@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DropRead | Local briefing</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:980px;padding:0 5% 50px;background:#fafaf8;color:#182138;font:16px/1.6 'Segoe UI',sans-serif}
+header,form div{display:flex;justify-content:space-between;align-items:center;gap:12px}header{padding:23px 0;border-bottom:1px solid #ced3d9;font-weight:750;font-size:23px}
+small{letter-spacing:.12em;font-size:12px;color:#336558;font-weight:700}h1{font:clamp(40px,6vw,66px)/1.08 Georgia;margin:45px 0 10px;letter-spacing:-.04em}
+p,label{color:#495569}form{margin:30px 0}button,input{font:inherit;padding:12px 17px;border-radius:8px;border:1px solid #adb6be}
+input[type=text]{flex:1;min-width:0}button{background:#17243b;color:white;cursor:pointer;border-color:transparent;font-weight:600}
+button:hover{background:#34534b}button:disabled{opacity:.5}label{display:block;margin:12px 0;font-size:14px}
+section{border-top:1px solid #ced3d9;margin-top:24px;padding-top:16px}article{white-space:pre-wrap;overflow-wrap:anywhere;font:19px/1.55 Georgia;margin:17px 0}
+#status{color:#21604c;font-weight:600}h2{margin:6px 0;font-size:24px}button:focus-visible,input:focus-visible{outline:3px solid #cb8532}
+@media(max-width:580px){form div{display:grid;grid-template-columns:1fr}header{font-size:19px}small{font-size:10px}}
+</style><script src="/local.js" defer></script></head>
+<body><header>DropRead <small>OFFLINE · SAMPLE DATA</small></header>
+<main><h1>Your weekly briefing</h1>
+<p>Explore ten synthetic sources. Try Python, solar energy, space exploration or robotics. All mail stays on this computer.</p>
+<form><label for="topic">Briefing topic</label><div><input id="topic" type="text" required minlength="2" maxlength="120" value="Python"><button id="generate">Create briefing</button></div>
+<label><input type="checkbox" id="fail"> Simulate one source failure and retry automatically</label></form>
+<p role="status" id="status">Choose a topic to begin.</p>
+<section id="result" hidden><small>BRIEFING & SOURCES</small><h2 id="title"></h2><article id="content"></article>
+<button id="subscribe">Subscribe weekly</button> <button id="due" hidden>Simulate due run</button><p id="next"></p></section>
+<section><small>LOCAL MAILBOX</small><article id="mail">No captured message for this briefing.</article></section></main></body></html>

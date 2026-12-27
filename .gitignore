@@ -22,7 +22,29 @@ __pycache__/
 .env
 .env.*
 
+# Local independent review exports and development measurements
+review-progress*.json
+review-v2-*.csv
+review-complete*.csv
+docs/replay-*.json
+docs/relevance-replay.csv
+.coverage
+.coverage.*
+*.dump
+*.sqlite3
+
 # OS
 .DS_Store
 Thumbs.db
 *.sqlite
+# Machine-only configuration, credentials, and independent reviewer exports
+*.dpapi
+*.lnk
+*.log
+*.pem
+*.key
+*.backup
+db-password
+original-session
+A.csv
+B.csv
