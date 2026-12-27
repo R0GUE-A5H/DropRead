@@ -1,0 +1,3 @@
+# Decision 001 · Keep publication in PostgreSQL
+
+Accepted for local development. PostgreSQL already stores digest state, schedule slots and mail intent. Keeping claims there avoids a database-to-broker dual write. Redis provides expendable acceleration and a shared limiter. A Redis queue would require recovery of unacknowledged deliveries and reconciliation with PostgreSQL. Celery adds routing and process management but still requires idempotent consumers. Revisit if independent worker deployments or routing justify a broker. The current tradeoff is polling load and reliance on PostgreSQL availability.

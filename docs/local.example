@@ -1,0 +1,9 @@
+APP_ENV=offline
+DROPREAD_LOCAL=fixtures
+POSTGRES_HOST=127.0.0.1
+POSTGRES_PORT=55433
+POSTGRES_DB=dropread_dev
+POSTGRES_USER=dropread_dev
+# The launcher injects the generated password.
+LANGFUSE_TRACING_ENABLED=false
+HF_HUB_OFFLINE=1
