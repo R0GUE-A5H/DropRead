@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DropRead · Source review</title>
+<style>body{font:16px/1.5 system-ui;color:#142944;background:#f4f8fb;max-width:820px;margin:auto;padding:24px}label,article{display:block;padding:12px;background:white;margin:6px;border-radius:8px}button,select{padding:10px;background:#164e60;color:white;border:0;border-radius:6px;font:inherit}button:disabled{opacity:.4}nav{display:flex;gap:8px;flex-wrap:wrap}input{accent-color:#164e60}h1{margin:8px 0}small{color:#496575}</style>
+<small id="count"></small><h1 id="question"></h1>
+Choose all relevant sources before reviewing the excerpt. Answers stay on this device. Export to save a copy.
+<div id="choices"></div>
+<article><p id="excerpt"></p><label>Does the cited source support this excerpt? <select id="support"><option value="">Choose</option><option value="yes">Yes</option><option value="no">No</option><option value="na">No excerpt</option></select></label></article>
+<nav><button id="prev">Previous</button><button id="next">Next</button><button id="save">Export CSV</button></nav>
+<script>
+const {rows,corpus}=DATA_HERE, find=id=>document.getElementById(id);
+let i=0;
+function draw(){
+ const row=rows[i];
+ find("question").textContent=row.query;
+ find("count").textContent="DROPREAD / REVIEW   "+(i+1)+" of "+rows.length;
+ find("choices").replaceChildren();
+ for(const [key,entry] of Object.entries({...corpus,none:["None of these sources"]})){
+  const label=document.createElement("label"),box=document.createElement("input");
+  box.type="checkbox";box.checked=row.relevant.split(" ").includes(key);
+  box.onchange=()=>{
+    const set=new Set(row.relevant.split(" ").filter(Boolean));
+    if(key==="none")set.clear();else set.delete("none");
+    if(box.checked)set.add(key);else set.delete(key);
+    row.relevant=[...set].join(" ");draw();
+  };
+  label.append(box," "+key+" · "+entry.join(" — "));find("choices").append(label);
+ }
+ find("excerpt").textContent=row.relevant?(row.citation+" "+row.excerpt).trim()||"Abstention":"Select relevance first";
+ if(!row.citation)row.supported="na";
+ find("support").disabled=!row.citation||!row.relevant;
+ find("support").value=row.supported;
+ find("prev").disabled=i===0;find("next").disabled=i===rows.length-1;
+}
+find("support").onchange=e=>rows[i].supported=e.target.value;
+find("prev").onclick=()=>{i--;draw()};find("next").onclick=()=>{i++;draw()};
+find("save").onclick=()=>{
+ const table=[Object.keys(rows[0]),...rows.map(Object.values)];
+ const csv=table.map(row=>row.map(x=>'"'+x.replaceAll('"','""')+'"').join(",")).join("\r\n");
+ const link=document.createElement("a");link.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));link.download="completed.csv";link.click();
+};
+draw();
+</script></html>

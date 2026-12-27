@@ -1,0 +1,2899 @@
+{
+  "label": "synthetic provisional; dense character TF-IDF, no pretrained model",
+  "queries": [
+    [
+      "semaphore",
+      "S01"
+    ],
+    [
+      "asyncio",
+      "S01"
+    ],
+    [
+      "simultaneous downloads",
+      "S01"
+    ],
+    [
+      "limit Python downloads",
+      "S01"
+    ],
+    [
+      "testing",
+      "S02"
+    ],
+    [
+      "deterministic fixtures",
+      "S02"
+    ],
+    [
+      "network clients",
+      "S02"
+    ],
+    [
+      "Python suite",
+      "S02"
+    ],
+    [
+      "postgresql",
+      "S03"
+    ],
+    [
+      "cosine index",
+      "S03"
+    ],
+    [
+      "vector search",
+      "S03"
+    ],
+    [
+      "database indexing",
+      "S03"
+    ],
+    [
+      "solar",
+      "S04"
+    ],
+    [
+      "batteries",
+      "S04"
+    ],
+    [
+      "midday output",
+      "S04"
+    ],
+    [
+      "school energy",
+      "S04"
+    ],
+    [
+      "stereo cameras",
+      "S05"
+    ],
+    [
+      "space",
+      "S05"
+    ],
+    [
+      "rover",
+      "S05"
+    ],
+    [
+      "crater map",
+      "S05"
+    ],
+    [
+      "assistant",
+      "S06"
+    ],
+    [
+      "abstains",
+      "S06"
+    ],
+    [
+      "source set",
+      "S06"
+    ],
+    [
+      "AI safety",
+      "S06"
+    ],
+    [
+      "climate",
+      "S07"
+    ],
+    [
+      "coastal temperature",
+      "S07"
+    ],
+    [
+      "field team",
+      "S07"
+    ],
+    [
+      "morning samples",
+      "S07"
+    ],
+    [
+      "urban transport",
+      "S08"
+    ],
+    [
+      "bicycle",
+      "S08"
+    ],
+    [
+      "rail stations",
+      "S08"
+    ],
+    [
+      "city route",
+      "S08"
+    ],
+    [
+      "ocean",
+      "S09"
+    ],
+    [
+      "whale calls",
+      "S09"
+    ],
+    [
+      "microphones",
+      "S09"
+    ],
+    [
+      "underwater survey",
+      "S09"
+    ],
+    [
+      "robotics",
+      "S10"
+    ],
+    [
+      "warehouse",
+      "S10"
+    ],
+    [
+      "blocked sensor",
+      "S10"
+    ],
+    [
+      "prototype stops",
+      "S10"
+    ],
+    [
+      "volcano",
+      null
+    ],
+    [
+      "jazz",
+      null
+    ],
+    [
+      "French cuisine",
+      null
+    ],
+    [
+      "currency",
+      null
+    ],
+    [
+      "basketball",
+      null
+    ],
+    [
+      "poetry",
+      null
+    ],
+    [
+      "Python snakes",
+      null
+    ],
+    [
+      "solar eclipse",
+      null
+    ],
+    [
+      "space law",
+      null
+    ],
+    [
+      "rail fares",
+      null
+    ]
+  ],
+  "fixture_citations": {
+    "cited": 38,
+    "exact_excerpts": 38,
+    "matching_target": 38,
+    "citations_on_unsupported_queries": 0
+  },
+  "retrieval": {
+    "rank": {
+      "recall3": 1.0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr10": 1.0,
+      "ndcg10": 1.0,
+      "p95_ms": 0.07229999755509198,
+      "cpu_seconds": 0.0,
+      "process_rss": 113631232,
+      "samples": [
+        {
+          "query": "semaphore",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.055599986808374524
+        },
+        {
+          "query": "asyncio",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.05199998850002885
+        },
+        {
+          "query": "simultaneous downloads",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.05080000846646726
+        },
+        {
+          "query": "limit Python downloads",
+          "ids": [
+            "S01",
+            "S02"
+          ],
+          "ms": 0.05150001379661262
+        },
+        {
+          "query": "testing",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.04900002386420965
+        },
+        {
+          "query": "deterministic fixtures",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.057600002037361264
+        },
+        {
+          "query": "network clients",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.050300004659220576
+        },
+        {
+          "query": "Python suite",
+          "ids": [
+            "S02",
+            "S01"
+          ],
+          "ms": 0.05150001379661262
+        },
+        {
+          "query": "postgresql",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.0509000092279166
+        },
+        {
+          "query": "cosine index",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.04959999932907522
+        },
+        {
+          "query": "vector search",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.060399994254112244
+        },
+        {
+          "query": "database indexing",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.049700000090524554
+        },
+        {
+          "query": "solar",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.048699992476031184
+        },
+        {
+          "query": "batteries",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.04909999552182853
+        },
+        {
+          "query": "midday output",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.04959999932907522
+        },
+        {
+          "query": "school energy",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.04939999780617654
+        },
+        {
+          "query": "stereo cameras",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.05040000542066991
+        },
+        {
+          "query": "space",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.049299997044727206
+        },
+        {
+          "query": "rover",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.050700007705017924
+        },
+        {
+          "query": "crater map",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.05199998850002885
+        },
+        {
+          "query": "assistant",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.04939999780617654
+        },
+        {
+          "query": "abstains",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.050300004659220576
+        },
+        {
+          "query": "source set",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.05119998240843415
+        },
+        {
+          "query": "AI safety",
+          "ids": [
+            "S06",
+            "S10"
+          ],
+          "ms": 0.05080000846646726
+        },
+        {
+          "query": "climate",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.04959999932907522
+        },
+        {
+          "query": "coastal temperature",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.05080000846646726
+        },
+        {
+          "query": "field team",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.051099981646984816
+        },
+        {
+          "query": "morning samples",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.07229999755509198
+        },
+        {
+          "query": "urban transport",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.0549999822396785
+        },
+        {
+          "query": "bicycle",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.05110001075081527
+        },
+        {
+          "query": "rail stations",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.05080000846646726
+        },
+        {
+          "query": "city route",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.050499977078288794
+        },
+        {
+          "query": "ocean",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.049700000090524554
+        },
+        {
+          "query": "whale calls",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.05180001608096063
+        },
+        {
+          "query": "microphones",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.04990000161342323
+        },
+        {
+          "query": "underwater survey",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.04900002386420965
+        },
+        {
+          "query": "robotics",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.048600020818412304
+        },
+        {
+          "query": "warehouse",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.051700015319511294
+        },
+        {
+          "query": "blocked sensor",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.04880002234131098
+        },
+        {
+          "query": "prototype stops",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.04850002005696297
+        },
+        {
+          "query": "volcano",
+          "ids": [],
+          "ms": 0.15170002006925642
+        },
+        {
+          "query": "jazz",
+          "ids": [],
+          "ms": 0.05050000618211925
+        },
+        {
+          "query": "French cuisine",
+          "ids": [],
+          "ms": 0.048999994760379195
+        },
+        {
+          "query": "currency",
+          "ids": [],
+          "ms": 0.04859999171458185
+        },
+        {
+          "query": "basketball",
+          "ids": [],
+          "ms": 0.04779998562298715
+        },
+        {
+          "query": "poetry",
+          "ids": [],
+          "ms": 0.047600013203918934
+        },
+        {
+          "query": "Python snakes",
+          "ids": [
+            "S01",
+            "S02"
+          ],
+          "ms": 0.04959999932907522
+        },
+        {
+          "query": "solar eclipse",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.08170001092366874
+        },
+        {
+          "query": "space law",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.04909999552182853
+        },
+        {
+          "query": "rail fares",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.049299997044727206
+        }
+      ],
+      "mrr": 1.0,
+      "unsupported_hits": 4,
+      "median_ms": 0.050350005039945245
+    },
+    "qualified": {
+      "recall3": 0.95,
+      "recall5": 0.95,
+      "recall10": 0.95,
+      "precision5": 0.19,
+      "mrr10": 0.95,
+      "ndcg10": 0.95,
+      "p95_ms": 0.13299999409355223,
+      "cpu_seconds": 0.0,
+      "process_rss": 113639424,
+      "samples": [
+        {
+          "query": "semaphore",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.07009998080320656
+        },
+        {
+          "query": "asyncio",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.06150000263005495
+        },
+        {
+          "query": "simultaneous downloads",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.05729999975301325
+        },
+        {
+          "query": "limit Python downloads",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.06280001252889633
+        },
+        {
+          "query": "testing",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.05599998985417187
+        },
+        {
+          "query": "deterministic fixtures",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.05699999746866524
+        },
+        {
+          "query": "network clients",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.05639999289996922
+        },
+        {
+          "query": "Python suite",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.0619000056758523
+        },
+        {
+          "query": "postgresql",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.05640002200379968
+        },
+        {
+          "query": "cosine index",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.056100019719451666
+        },
+        {
+          "query": "vector search",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.05570001667365432
+        },
+        {
+          "query": "database indexing",
+          "ids": [],
+          "ms": 0.10189999011345208
+        },
+        {
+          "query": "solar",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.05639999289996922
+        },
+        {
+          "query": "batteries",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.057199998991563916
+        },
+        {
+          "query": "midday output",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.05740000051446259
+        },
+        {
+          "query": "school energy",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.05679999594576657
+        },
+        {
+          "query": "stereo cameras",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.057199998991563916
+        },
+        {
+          "query": "space",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.058399979025125504
+        },
+        {
+          "query": "rover",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.05750000127591193
+        },
+        {
+          "query": "crater map",
+          "ids": [],
+          "ms": 0.0585000088904053
+        },
+        {
+          "query": "assistant",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.05880001117475331
+        },
+        {
+          "query": "abstains",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.05810000584460795
+        },
+        {
+          "query": "source set",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.05709999823011458
+        },
+        {
+          "query": "AI safety",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.06180000491440296
+        },
+        {
+          "query": "climate",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.056199991377070546
+        },
+        {
+          "query": "coastal temperature",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.07689997437410057
+        },
+        {
+          "query": "field team",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.13160001253709197
+        },
+        {
+          "query": "morning samples",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.0585000088904053
+        },
+        {
+          "query": "urban transport",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.13299999409355223
+        },
+        {
+          "query": "bicycle",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.056200020480901
+        },
+        {
+          "query": "rail stations",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.05729999975301325
+        },
+        {
+          "query": "city route",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.05930001498199999
+        },
+        {
+          "query": "ocean",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.05549998604692519
+        },
+        {
+          "query": "whale calls",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.055899989092722535
+        },
+        {
+          "query": "microphones",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.13909998233430088
+        },
+        {
+          "query": "underwater survey",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.05520001286640763
+        },
+        {
+          "query": "robotics",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.15460001304745674
+        },
+        {
+          "query": "warehouse",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.0788999896030873
+        },
+        {
+          "query": "blocked sensor",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.05780000356025994
+        },
+        {
+          "query": "prototype stops",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.05629999213851988
+        },
+        {
+          "query": "volcano",
+          "ids": [],
+          "ms": 0.05099998088553548
+        },
+        {
+          "query": "jazz",
+          "ids": [],
+          "ms": 0.04949999856762588
+        },
+        {
+          "query": "French cuisine",
+          "ids": [],
+          "ms": 0.06999998004175723
+        },
+        {
+          "query": "currency",
+          "ids": [],
+          "ms": 0.1328999933321029
+        },
+        {
+          "query": "basketball",
+          "ids": [],
+          "ms": 0.051000009989365935
+        },
+        {
+          "query": "poetry",
+          "ids": [],
+          "ms": 0.05060000694356859
+        },
+        {
+          "query": "Python snakes",
+          "ids": [],
+          "ms": 0.06189997657202184
+        },
+        {
+          "query": "solar eclipse",
+          "ids": [],
+          "ms": 0.05570001667365432
+        },
+        {
+          "query": "space law",
+          "ids": [],
+          "ms": 0.05630002124235034
+        },
+        {
+          "query": "rail fares",
+          "ids": [],
+          "ms": 0.05640002200379968
+        }
+      ],
+      "mrr": 0.95,
+      "unsupported_hits": 0,
+      "median_ms": 0.05729999975301325
+    },
+    "bm25": {
+      "recall3": 1.0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr10": 1.0,
+      "ndcg10": 1.0,
+      "p95_ms": 0.06399999256245792,
+      "cpu_seconds": 0.0,
+      "process_rss": 113651712,
+      "samples": [
+        {
+          "query": "semaphore",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.06400002166628838
+        },
+        {
+          "query": "asyncio",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.0357000099029392
+        },
+        {
+          "query": "simultaneous downloads",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.038799975300207734
+        },
+        {
+          "query": "limit Python downloads",
+          "ids": [
+            "S01",
+            "S02"
+          ],
+          "ms": 0.04230000195093453
+        },
+        {
+          "query": "testing",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.03130000550299883
+        },
+        {
+          "query": "deterministic fixtures",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.03670001751743257
+        },
+        {
+          "query": "network clients",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.03530000685714185
+        },
+        {
+          "query": "Python suite",
+          "ids": [
+            "S02",
+            "S01"
+          ],
+          "ms": 0.03759999526664615
+        },
+        {
+          "query": "postgresql",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.03239998477511108
+        },
+        {
+          "query": "cosine index",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.0405999890062958
+        },
+        {
+          "query": "vector search",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.0357000099029392
+        },
+        {
+          "query": "database indexing",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.034999975468963385
+        },
+        {
+          "query": "solar",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.03170000854879618
+        },
+        {
+          "query": "batteries",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.03199998172931373
+        },
+        {
+          "query": "midday output",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.062000006437301636
+        },
+        {
+          "query": "school energy",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.03519997699186206
+        },
+        {
+          "query": "stereo cameras",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.034900003811344504
+        },
+        {
+          "query": "space",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.03169997944496572
+        },
+        {
+          "query": "rover",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.030700000934302807
+        },
+        {
+          "query": "crater map",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.03399999695830047
+        },
+        {
+          "query": "assistant",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.03130000550299883
+        },
+        {
+          "query": "abstains",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.034500000765547156
+        },
+        {
+          "query": "source set",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.03600001218728721
+        },
+        {
+          "query": "AI safety",
+          "ids": [
+            "S06",
+            "S10"
+          ],
+          "ms": 0.03609998384490609
+        },
+        {
+          "query": "climate",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.032899988582357764
+        },
+        {
+          "query": "coastal temperature",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.036999990697950125
+        },
+        {
+          "query": "field team",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.035900011425837874
+        },
+        {
+          "query": "morning samples",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.035299977753311396
+        },
+        {
+          "query": "urban transport",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.03619998460635543
+        },
+        {
+          "query": "bicycle",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.03190001007169485
+        },
+        {
+          "query": "rail stations",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.03659998765215278
+        },
+        {
+          "query": "city route",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.035999983083456755
+        },
+        {
+          "query": "ocean",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.03260001540184021
+        },
+        {
+          "query": "whale calls",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.034900003811344504
+        },
+        {
+          "query": "microphones",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.03220001235604286
+        },
+        {
+          "query": "underwater survey",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.03740002284757793
+        },
+        {
+          "query": "robotics",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.03270001616328955
+        },
+        {
+          "query": "warehouse",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.03169997944496572
+        },
+        {
+          "query": "blocked sensor",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.03540000761859119
+        },
+        {
+          "query": "prototype stops",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.06399999256245792
+        },
+        {
+          "query": "volcano",
+          "ids": [],
+          "ms": 0.030199997127056122
+        },
+        {
+          "query": "jazz",
+          "ids": [],
+          "ms": 0.029400020139291883
+        },
+        {
+          "query": "French cuisine",
+          "ids": [],
+          "ms": 0.03370002377778292
+        },
+        {
+          "query": "currency",
+          "ids": [],
+          "ms": 0.03370002377778292
+        },
+        {
+          "query": "basketball",
+          "ids": [],
+          "ms": 0.029600021662190557
+        },
+        {
+          "query": "poetry",
+          "ids": [],
+          "ms": 0.029300019377842546
+        },
+        {
+          "query": "Python snakes",
+          "ids": [
+            "S01",
+            "S02"
+          ],
+          "ms": 0.03579998156055808
+        },
+        {
+          "query": "solar eclipse",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.03369999467395246
+        },
+        {
+          "query": "space law",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.03359999391250312
+        },
+        {
+          "query": "rail fares",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.1396999869029969
+        }
+      ],
+      "mrr": 1.0,
+      "unsupported_hits": 4,
+      "median_ms": 0.034949989640153944
+    },
+    "dense": {
+      "recall3": 1.0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr10": 1.0,
+      "ndcg10": 1.0,
+      "p95_ms": 0.7194000063464046,
+      "cpu_seconds": 0.0,
+      "process_rss": 113770496,
+      "samples": [
+        {
+          "query": "semaphore",
+          "ids": [
+            "S01"
+          ],
+          "ms": 45.44070002157241
+        },
+        {
+          "query": "asyncio",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.7194000063464046
+        },
+        {
+          "query": "simultaneous downloads",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.5182000168133527
+        },
+        {
+          "query": "limit Python downloads",
+          "ids": [
+            "S01",
+            "S02"
+          ],
+          "ms": 0.39679999463260174
+        },
+        {
+          "query": "testing",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.308599992422387
+        },
+        {
+          "query": "deterministic fixtures",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.3853999951388687
+        },
+        {
+          "query": "network clients",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.3462999884504825
+        },
+        {
+          "query": "Python suite",
+          "ids": [
+            "S02",
+            "S01"
+          ],
+          "ms": 0.31549998675473034
+        },
+        {
+          "query": "postgresql",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.294400000711903
+        },
+        {
+          "query": "cosine index",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.3181000065524131
+        },
+        {
+          "query": "vector search",
+          "ids": [
+            "S03",
+            "S09"
+          ],
+          "ms": 0.298700004350394
+        },
+        {
+          "query": "database indexing",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.3066999779548496
+        },
+        {
+          "query": "solar",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.30509999487549067
+        },
+        {
+          "query": "batteries",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.39010000182315707
+        },
+        {
+          "query": "midday output",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.5368000129237771
+        },
+        {
+          "query": "school energy",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.5852000031154603
+        },
+        {
+          "query": "stereo cameras",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.4791000101249665
+        },
+        {
+          "query": "space",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.33400001120753586
+        },
+        {
+          "query": "rover",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.2815999905578792
+        },
+        {
+          "query": "crater map",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.2924000145867467
+        },
+        {
+          "query": "assistant",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.3206999972462654
+        },
+        {
+          "query": "abstains",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.27269998099654913
+        },
+        {
+          "query": "source set",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.26810000417754054
+        },
+        {
+          "query": "AI safety",
+          "ids": [
+            "S06",
+            "S10"
+          ],
+          "ms": 0.35620000562630594
+        },
+        {
+          "query": "climate",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.30880002304911613
+        },
+        {
+          "query": "coastal temperature",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.304599991068244
+        },
+        {
+          "query": "field team",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.31109998235479
+        },
+        {
+          "query": "morning samples",
+          "ids": [
+            "S07",
+            "S02"
+          ],
+          "ms": 0.368500011973083
+        },
+        {
+          "query": "urban transport",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.3640000068116933
+        },
+        {
+          "query": "bicycle",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.3166999958921224
+        },
+        {
+          "query": "rail stations",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.3598000039346516
+        },
+        {
+          "query": "city route",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.41149999015033245
+        },
+        {
+          "query": "ocean",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.42779999785125256
+        },
+        {
+          "query": "whale calls",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.5749999836552888
+        },
+        {
+          "query": "microphones",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.5131999787408859
+        },
+        {
+          "query": "underwater survey",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.6746999861206859
+        },
+        {
+          "query": "robotics",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.5441000103019178
+        },
+        {
+          "query": "warehouse",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.49459998263046145
+        },
+        {
+          "query": "blocked sensor",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.5927000020164996
+        },
+        {
+          "query": "prototype stops",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.3698000218719244
+        },
+        {
+          "query": "volcano",
+          "ids": [],
+          "ms": 1.0298000124748796
+        },
+        {
+          "query": "jazz",
+          "ids": [],
+          "ms": 0.4959000216331333
+        },
+        {
+          "query": "French cuisine",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.5634999834001064
+        },
+        {
+          "query": "currency",
+          "ids": [],
+          "ms": 0.40240000816993415
+        },
+        {
+          "query": "basketball",
+          "ids": [],
+          "ms": 0.4613000201061368
+        },
+        {
+          "query": "poetry",
+          "ids": [],
+          "ms": 0.5835999909322709
+        },
+        {
+          "query": "Python snakes",
+          "ids": [
+            "S02",
+            "S01"
+          ],
+          "ms": 0.535300001502037
+        },
+        {
+          "query": "solar eclipse",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.4057000041939318
+        },
+        {
+          "query": "space law",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.33680000342428684
+        },
+        {
+          "query": "rail fares",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.32539997482672334
+        }
+      ],
+      "mrr": 1.0,
+      "unsupported_hits": 5,
+      "median_ms": 0.37760000850539654
+    },
+    "hybrid": {
+      "recall3": 1.0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr10": 1.0,
+      "ndcg10": 1.0,
+      "p95_ms": 0.9303999831900001,
+      "cpu_seconds": 0.03125,
+      "process_rss": 113786880,
+      "samples": [
+        {
+          "query": "semaphore",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.7173000194597989
+        },
+        {
+          "query": "asyncio",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.6040000007487833
+        },
+        {
+          "query": "simultaneous downloads",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.5712999845854938
+        },
+        {
+          "query": "limit Python downloads",
+          "ids": [
+            "S01",
+            "S02"
+          ],
+          "ms": 0.6272000027820468
+        },
+        {
+          "query": "testing",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.6492999964393675
+        },
+        {
+          "query": "deterministic fixtures",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.7489999989047647
+        },
+        {
+          "query": "network clients",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.4558999789878726
+        },
+        {
+          "query": "Python suite",
+          "ids": [
+            "S02",
+            "S01"
+          ],
+          "ms": 0.6405999884009361
+        },
+        {
+          "query": "postgresql",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.73490000795573
+        },
+        {
+          "query": "cosine index",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.5322000070009381
+        },
+        {
+          "query": "vector search",
+          "ids": [
+            "S03",
+            "S09"
+          ],
+          "ms": 0.430600019171834
+        },
+        {
+          "query": "database indexing",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.38049998693168163
+        },
+        {
+          "query": "solar",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.37379999412223697
+        },
+        {
+          "query": "batteries",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.3559000033419579
+        },
+        {
+          "query": "midday output",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.37709999014623463
+        },
+        {
+          "query": "school energy",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.35519999801181257
+        },
+        {
+          "query": "stereo cameras",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.37280001561157405
+        },
+        {
+          "query": "space",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.38499999209307134
+        },
+        {
+          "query": "rover",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.44860001071356237
+        },
+        {
+          "query": "crater map",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.41080001392401755
+        },
+        {
+          "query": "assistant",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.42329999268986285
+        },
+        {
+          "query": "abstains",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.971500005107373
+        },
+        {
+          "query": "source set",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.8650000090710819
+        },
+        {
+          "query": "AI safety",
+          "ids": [
+            "S06",
+            "S10"
+          ],
+          "ms": 0.519599998369813
+        },
+        {
+          "query": "climate",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.460599985672161
+        },
+        {
+          "query": "coastal temperature",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.44850000995211303
+        },
+        {
+          "query": "field team",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.40099999750964344
+        },
+        {
+          "query": "morning samples",
+          "ids": [
+            "S07",
+            "S02"
+          ],
+          "ms": 0.41799998143687844
+        },
+        {
+          "query": "urban transport",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.37629998405463994
+        },
+        {
+          "query": "bicycle",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.3789000038523227
+        },
+        {
+          "query": "rail stations",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.3428999916650355
+        },
+        {
+          "query": "city route",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.33149999217130244
+        },
+        {
+          "query": "ocean",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.6218999915290624
+        },
+        {
+          "query": "whale calls",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.9303999831900001
+        },
+        {
+          "query": "microphones",
+          "ids": [
+            "S09"
+          ],
+          "ms": 1.0593000042717904
+        },
+        {
+          "query": "underwater survey",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.7936999900266528
+        },
+        {
+          "query": "robotics",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.38729998050257564
+        },
+        {
+          "query": "warehouse",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.3850999928545207
+        },
+        {
+          "query": "blocked sensor",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.3844000166282058
+        },
+        {
+          "query": "prototype stops",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.3487000067252666
+        },
+        {
+          "query": "volcano",
+          "ids": [],
+          "ms": 0.3014000249095261
+        },
+        {
+          "query": "jazz",
+          "ids": [],
+          "ms": 0.30330001027323306
+        },
+        {
+          "query": "French cuisine",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.32449999707750976
+        },
+        {
+          "query": "currency",
+          "ids": [],
+          "ms": 0.32339998870156705
+        },
+        {
+          "query": "basketball",
+          "ids": [],
+          "ms": 0.2964999875985086
+        },
+        {
+          "query": "poetry",
+          "ids": [],
+          "ms": 0.2806999837048352
+        },
+        {
+          "query": "Python snakes",
+          "ids": [
+            "S02",
+            "S01"
+          ],
+          "ms": 0.34520000917837024
+        },
+        {
+          "query": "solar eclipse",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.384899991331622
+        },
+        {
+          "query": "space law",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.36440000985749066
+        },
+        {
+          "query": "rail fares",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.4096000047866255
+        }
+      ],
+      "mrr": 1.0,
+      "unsupported_hits": 5,
+      "median_ms": 0.40530000114813447
+    },
+    "rerank": {
+      "recall3": 1.0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr10": 1.0,
+      "ndcg10": 1.0,
+      "p95_ms": 0.8452000038232654,
+      "cpu_seconds": 0.03125,
+      "process_rss": 113807360,
+      "samples": [
+        {
+          "query": "semaphore",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.5338999908417463
+        },
+        {
+          "query": "asyncio",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.45360001968219876
+        },
+        {
+          "query": "simultaneous downloads",
+          "ids": [
+            "S01"
+          ],
+          "ms": 0.4667000030167401
+        },
+        {
+          "query": "limit Python downloads",
+          "ids": [
+            "S01",
+            "S02"
+          ],
+          "ms": 0.4628000024240464
+        },
+        {
+          "query": "testing",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.44830000842921436
+        },
+        {
+          "query": "deterministic fixtures",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.6439999851863831
+        },
+        {
+          "query": "network clients",
+          "ids": [
+            "S02"
+          ],
+          "ms": 0.4188000166323036
+        },
+        {
+          "query": "Python suite",
+          "ids": [
+            "S02",
+            "S01"
+          ],
+          "ms": 0.3850000211969018
+        },
+        {
+          "query": "postgresql",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.5505000008270144
+        },
+        {
+          "query": "cosine index",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.513100007083267
+        },
+        {
+          "query": "vector search",
+          "ids": [
+            "S03",
+            "S09"
+          ],
+          "ms": 0.4926999972667545
+        },
+        {
+          "query": "database indexing",
+          "ids": [
+            "S03"
+          ],
+          "ms": 0.608200003625825
+        },
+        {
+          "query": "solar",
+          "ids": [
+            "S04"
+          ],
+          "ms": 1.1986000172328204
+        },
+        {
+          "query": "batteries",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.8036999788600951
+        },
+        {
+          "query": "midday output",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.6276000058278441
+        },
+        {
+          "query": "school energy",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.5512000061571598
+        },
+        {
+          "query": "stereo cameras",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.5570000212173909
+        },
+        {
+          "query": "space",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.44490001164376736
+        },
+        {
+          "query": "rover",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.3924999909941107
+        },
+        {
+          "query": "crater map",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.39939998532645404
+        },
+        {
+          "query": "assistant",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.36769997677765787
+        },
+        {
+          "query": "abstains",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.3406000032555312
+        },
+        {
+          "query": "source set",
+          "ids": [
+            "S06"
+          ],
+          "ms": 0.34920001053251326
+        },
+        {
+          "query": "AI safety",
+          "ids": [
+            "S06",
+            "S10"
+          ],
+          "ms": 0.35390001721680164
+        },
+        {
+          "query": "climate",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.4330000083427876
+        },
+        {
+          "query": "coastal temperature",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.5161000008229166
+        },
+        {
+          "query": "field team",
+          "ids": [
+            "S07"
+          ],
+          "ms": 0.4298000130802393
+        },
+        {
+          "query": "morning samples",
+          "ids": [
+            "S07",
+            "S02"
+          ],
+          "ms": 0.4388999950606376
+        },
+        {
+          "query": "urban transport",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.4037999897263944
+        },
+        {
+          "query": "bicycle",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.37750002229586244
+        },
+        {
+          "query": "rail stations",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.3471999953035265
+        },
+        {
+          "query": "city route",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.4186000151094049
+        },
+        {
+          "query": "ocean",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.4360000020824373
+        },
+        {
+          "query": "whale calls",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.6329999887384474
+        },
+        {
+          "query": "microphones",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.47209998592734337
+        },
+        {
+          "query": "underwater survey",
+          "ids": [
+            "S09"
+          ],
+          "ms": 0.46930002281442285
+        },
+        {
+          "query": "robotics",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.44529998558573425
+        },
+        {
+          "query": "warehouse",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.41989999590441585
+        },
+        {
+          "query": "blocked sensor",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.4437000025063753
+        },
+        {
+          "query": "prototype stops",
+          "ids": [
+            "S10"
+          ],
+          "ms": 0.40660001104697585
+        },
+        {
+          "query": "volcano",
+          "ids": [],
+          "ms": 0.5271999980323017
+        },
+        {
+          "query": "jazz",
+          "ids": [],
+          "ms": 0.8159000135492533
+        },
+        {
+          "query": "French cuisine",
+          "ids": [
+            "S03"
+          ],
+          "ms": 1.633800013223663
+        },
+        {
+          "query": "currency",
+          "ids": [],
+          "ms": 0.8452000038232654
+        },
+        {
+          "query": "basketball",
+          "ids": [],
+          "ms": 0.4292000085115433
+        },
+        {
+          "query": "poetry",
+          "ids": [],
+          "ms": 0.34340002457611263
+        },
+        {
+          "query": "Python snakes",
+          "ids": [
+            "S02",
+            "S01"
+          ],
+          "ms": 0.40079999598674476
+        },
+        {
+          "query": "solar eclipse",
+          "ids": [
+            "S04"
+          ],
+          "ms": 0.3589999978430569
+        },
+        {
+          "query": "space law",
+          "ids": [
+            "S05"
+          ],
+          "ms": 0.3237000200897455
+        },
+        {
+          "query": "rail fares",
+          "ids": [
+            "S08"
+          ],
+          "ms": 0.3142000059597194
+        }
+      ],
+      "mrr": 1.0,
+      "unsupported_hits": 5,
+      "median_ms": 0.44430000707507133
+    }
+  },
+  "pairs": [
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026",
+      true
+    ],
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026 ",
+      true
+    ],
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026 news",
+      true
+    ],
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026 latest",
+      true
+    ],
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026 update",
+      true
+    ],
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026 tutorial",
+      false
+    ],
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026 2025",
+      false
+    ],
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026 history",
+      false
+    ],
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026 opinions",
+      false
+    ],
+    [
+      "Python asyncio news 2026",
+      "Python asyncio news 2026 forecast",
+      false
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026",
+      true
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026 ",
+      true
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026 news",
+      true
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026 latest",
+      true
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026 update",
+      true
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026 tutorial",
+      false
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026 2025",
+      false
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026 history",
+      false
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026 opinions",
+      false
+    ],
+    [
+      "Python testing news 2026",
+      "Python testing news 2026 forecast",
+      false
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026",
+      true
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026 ",
+      true
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026 news",
+      true
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026 latest",
+      true
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026 update",
+      true
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026 tutorial",
+      false
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026 2025",
+      false
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026 history",
+      false
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026 opinions",
+      false
+    ],
+    [
+      "PostgreSQL indexes news 2026",
+      "PostgreSQL indexes news 2026 forecast",
+      false
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026",
+      true
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026 ",
+      true
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026 news",
+      true
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026 latest",
+      true
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026 update",
+      true
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026 tutorial",
+      false
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026 2025",
+      false
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026 history",
+      false
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026 opinions",
+      false
+    ],
+    [
+      "Solar energy news 2026",
+      "Solar energy news 2026 forecast",
+      false
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026",
+      true
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026 ",
+      true
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026 news",
+      true
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026 latest",
+      true
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026 update",
+      true
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026 tutorial",
+      false
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026 2025",
+      false
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026 history",
+      false
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026 opinions",
+      false
+    ],
+    [
+      "Space exploration news 2026",
+      "Space exploration news 2026 forecast",
+      false
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026",
+      true
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026 ",
+      true
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026 news",
+      true
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026 latest",
+      true
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026 update",
+      true
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026 tutorial",
+      false
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026 2025",
+      false
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026 history",
+      false
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026 opinions",
+      false
+    ],
+    [
+      "AI safety news 2026",
+      "AI safety news 2026 forecast",
+      false
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026",
+      true
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026 ",
+      true
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026 news",
+      true
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026 latest",
+      true
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026 update",
+      true
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026 tutorial",
+      false
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026 2025",
+      false
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026 history",
+      false
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026 opinions",
+      false
+    ],
+    [
+      "Climate science news 2026",
+      "Climate science news 2026 forecast",
+      false
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026",
+      true
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026 ",
+      true
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026 news",
+      true
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026 latest",
+      true
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026 update",
+      true
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026 tutorial",
+      false
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026 2025",
+      false
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026 history",
+      false
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026 opinions",
+      false
+    ],
+    [
+      "Urban transport news 2026",
+      "Urban transport news 2026 forecast",
+      false
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026",
+      true
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026 ",
+      true
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026 news",
+      true
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026 latest",
+      true
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026 update",
+      true
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026 tutorial",
+      false
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026 2025",
+      false
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026 history",
+      false
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026 opinions",
+      false
+    ],
+    [
+      "Ocean research news 2026",
+      "Ocean research news 2026 forecast",
+      false
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026",
+      true
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026 ",
+      true
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026 news",
+      true
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026 latest",
+      true
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026 update",
+      true
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026 tutorial",
+      false
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026 2025",
+      false
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026 history",
+      false
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026 opinions",
+      false
+    ],
+    [
+      "Robotics news 2026",
+      "Robotics news 2026 forecast",
+      false
+    ]
+  ],
+  "cache": {
+    "development": {
+      "0.7": {
+        "wrong": 25,
+        "miss": 0
+      },
+      "0.82": {
+        "wrong": 25,
+        "miss": 0
+      },
+      "0.9": {
+        "wrong": 0,
+        "miss": 10
+      },
+      "1.0": {
+        "wrong": 0,
+        "miss": 10
+      }
+    },
+    "held_out": {
+      "0.7": {
+        "wrong": 25,
+        "miss": 0
+      },
+      "0.82": {
+        "wrong": 25,
+        "miss": 0
+      },
+      "0.9": {
+        "wrong": 0,
+        "miss": 10
+      },
+      "1.0": {
+        "wrong": 0,
+        "miss": 10
+      }
+    }
+  },
+  "python": "3.11.9",
+  "machine": "AMD64"
+}

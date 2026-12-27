@@ -1,0 +1,802 @@
+{
+  "D001": [
+    "solar farms budget report",
+    "In the solar farms project involving photovoltaic panels, cost projections changed after the grant review."
+  ],
+  "D002": [
+    "photovoltaic panels budget report",
+    "In the solar farms project involving inverters, accountants released revised spending estimates."
+  ],
+  "D003": [
+    "solar farms maintenance report",
+    "In the solar farms project involving photovoltaic panels, technicians scheduled preventive inspections."
+  ],
+  "D004": [
+    "photovoltaic panels maintenance report",
+    "In the solar farms project involving inverters, engineers replaced worn components during servicing."
+  ],
+  "D005": [
+    "solar farms training report",
+    "In the solar farms project involving photovoltaic panels, trainees completed practical workshops."
+  ],
+  "D006": [
+    "photovoltaic panels training report",
+    "In the solar farms project involving inverters, instructors added safety lessons for apprentices."
+  ],
+  "D007": [
+    "solar farms delays report",
+    "In the solar farms project involving photovoltaic panels, the launch date slipped due to supply shortages."
+  ],
+  "D008": [
+    "photovoltaic panels delays report",
+    "In the solar farms project involving inverters, managers postponed the opening by several weeks."
+  ],
+  "D009": [
+    "solar farms recycling report",
+    "In the solar farms project involving photovoltaic panels, teams separated discarded materials for recovery."
+  ],
+  "D010": [
+    "photovoltaic panels recycling report",
+    "In the solar farms project involving inverters, suppliers collected old parts to reduce landfill."
+  ],
+  "D011": [
+    "tidal power budget report",
+    "In the tidal power project involving underwater turbines, cost projections changed after the grant review."
+  ],
+  "D012": [
+    "underwater turbines budget report",
+    "In the tidal power project involving marine cables, accountants released revised spending estimates."
+  ],
+  "D013": [
+    "tidal power maintenance report",
+    "In the tidal power project involving underwater turbines, technicians scheduled preventive inspections."
+  ],
+  "D014": [
+    "underwater turbines maintenance report",
+    "In the tidal power project involving marine cables, engineers replaced worn components during servicing."
+  ],
+  "D015": [
+    "tidal power training report",
+    "In the tidal power project involving underwater turbines, trainees completed practical workshops."
+  ],
+  "D016": [
+    "underwater turbines training report",
+    "In the tidal power project involving marine cables, instructors added safety lessons for apprentices."
+  ],
+  "D017": [
+    "tidal power delays report",
+    "In the tidal power project involving underwater turbines, the launch date slipped due to supply shortages."
+  ],
+  "D018": [
+    "underwater turbines delays report",
+    "In the tidal power project involving marine cables, managers postponed the opening by several weeks."
+  ],
+  "D019": [
+    "tidal power recycling report",
+    "In the tidal power project involving underwater turbines, teams separated discarded materials for recovery."
+  ],
+  "D020": [
+    "underwater turbines recycling report",
+    "In the tidal power project involving marine cables, suppliers collected old parts to reduce landfill."
+  ],
+  "D021": [
+    "offshore wind budget report",
+    "In the offshore wind project involving rotor blades, cost projections changed after the grant review."
+  ],
+  "D022": [
+    "rotor blades budget report",
+    "In the offshore wind project involving floating foundations, accountants released revised spending estimates."
+  ],
+  "D023": [
+    "offshore wind maintenance report",
+    "In the offshore wind project involving rotor blades, technicians scheduled preventive inspections."
+  ],
+  "D024": [
+    "rotor blades maintenance report",
+    "In the offshore wind project involving floating foundations, engineers replaced worn components during servicing."
+  ],
+  "D025": [
+    "offshore wind training report",
+    "In the offshore wind project involving rotor blades, trainees completed practical workshops."
+  ],
+  "D026": [
+    "rotor blades training report",
+    "In the offshore wind project involving floating foundations, instructors added safety lessons for apprentices."
+  ],
+  "D027": [
+    "offshore wind delays report",
+    "In the offshore wind project involving rotor blades, the launch date slipped due to supply shortages."
+  ],
+  "D028": [
+    "rotor blades delays report",
+    "In the offshore wind project involving floating foundations, managers postponed the opening by several weeks."
+  ],
+  "D029": [
+    "offshore wind recycling report",
+    "In the offshore wind project involving rotor blades, teams separated discarded materials for recovery."
+  ],
+  "D030": [
+    "rotor blades recycling report",
+    "In the offshore wind project involving floating foundations, suppliers collected old parts to reduce landfill."
+  ],
+  "D031": [
+    "district heating budget report",
+    "In the district heating project involving heat pumps, cost projections changed after the grant review."
+  ],
+  "D032": [
+    "heat pumps budget report",
+    "In the district heating project involving insulated pipes, accountants released revised spending estimates."
+  ],
+  "D033": [
+    "district heating maintenance report",
+    "In the district heating project involving heat pumps, technicians scheduled preventive inspections."
+  ],
+  "D034": [
+    "heat pumps maintenance report",
+    "In the district heating project involving insulated pipes, engineers replaced worn components during servicing."
+  ],
+  "D035": [
+    "district heating training report",
+    "In the district heating project involving heat pumps, trainees completed practical workshops."
+  ],
+  "D036": [
+    "heat pumps training report",
+    "In the district heating project involving insulated pipes, instructors added safety lessons for apprentices."
+  ],
+  "D037": [
+    "district heating delays report",
+    "In the district heating project involving heat pumps, the launch date slipped due to supply shortages."
+  ],
+  "D038": [
+    "heat pumps delays report",
+    "In the district heating project involving insulated pipes, managers postponed the opening by several weeks."
+  ],
+  "D039": [
+    "district heating recycling report",
+    "In the district heating project involving heat pumps, teams separated discarded materials for recovery."
+  ],
+  "D040": [
+    "heat pumps recycling report",
+    "In the district heating project involving insulated pipes, suppliers collected old parts to reduce landfill."
+  ],
+  "D041": [
+    "urban rail budget report",
+    "In the urban rail project involving electric trains, cost projections changed after the grant review."
+  ],
+  "D042": [
+    "electric trains budget report",
+    "In the urban rail project involving signalling equipment, accountants released revised spending estimates."
+  ],
+  "D043": [
+    "urban rail maintenance report",
+    "In the urban rail project involving electric trains, technicians scheduled preventive inspections."
+  ],
+  "D044": [
+    "electric trains maintenance report",
+    "In the urban rail project involving signalling equipment, engineers replaced worn components during servicing."
+  ],
+  "D045": [
+    "urban rail training report",
+    "In the urban rail project involving electric trains, trainees completed practical workshops."
+  ],
+  "D046": [
+    "electric trains training report",
+    "In the urban rail project involving signalling equipment, instructors added safety lessons for apprentices."
+  ],
+  "D047": [
+    "urban rail delays report",
+    "In the urban rail project involving electric trains, the launch date slipped due to supply shortages."
+  ],
+  "D048": [
+    "electric trains delays report",
+    "In the urban rail project involving signalling equipment, managers postponed the opening by several weeks."
+  ],
+  "D049": [
+    "urban rail recycling report",
+    "In the urban rail project involving electric trains, teams separated discarded materials for recovery."
+  ],
+  "D050": [
+    "electric trains recycling report",
+    "In the urban rail project involving signalling equipment, suppliers collected old parts to reduce landfill."
+  ],
+  "D051": [
+    "cargo shipping budget report",
+    "In the cargo shipping project involving container terminals, cost projections changed after the grant review."
+  ],
+  "D052": [
+    "container terminals budget report",
+    "In the cargo shipping project involving loading cranes, accountants released revised spending estimates."
+  ],
+  "D053": [
+    "cargo shipping maintenance report",
+    "In the cargo shipping project involving container terminals, technicians scheduled preventive inspections."
+  ],
+  "D054": [
+    "container terminals maintenance report",
+    "In the cargo shipping project involving loading cranes, engineers replaced worn components during servicing."
+  ],
+  "D055": [
+    "cargo shipping training report",
+    "In the cargo shipping project involving container terminals, trainees completed practical workshops."
+  ],
+  "D056": [
+    "container terminals training report",
+    "In the cargo shipping project involving loading cranes, instructors added safety lessons for apprentices."
+  ],
+  "D057": [
+    "cargo shipping delays report",
+    "In the cargo shipping project involving container terminals, the launch date slipped due to supply shortages."
+  ],
+  "D058": [
+    "container terminals delays report",
+    "In the cargo shipping project involving loading cranes, managers postponed the opening by several weeks."
+  ],
+  "D059": [
+    "cargo shipping recycling report",
+    "In the cargo shipping project involving container terminals, teams separated discarded materials for recovery."
+  ],
+  "D060": [
+    "container terminals recycling report",
+    "In the cargo shipping project involving loading cranes, suppliers collected old parts to reduce landfill."
+  ],
+  "D061": [
+    "electric buses budget report",
+    "In the electric buses project involving battery coaches, cost projections changed after the grant review."
+  ],
+  "D062": [
+    "battery coaches budget report",
+    "In the electric buses project involving charging stations, accountants released revised spending estimates."
+  ],
+  "D063": [
+    "electric buses maintenance report",
+    "In the electric buses project involving battery coaches, technicians scheduled preventive inspections."
+  ],
+  "D064": [
+    "battery coaches maintenance report",
+    "In the electric buses project involving charging stations, engineers replaced worn components during servicing."
+  ],
+  "D065": [
+    "electric buses training report",
+    "In the electric buses project involving battery coaches, trainees completed practical workshops."
+  ],
+  "D066": [
+    "battery coaches training report",
+    "In the electric buses project involving charging stations, instructors added safety lessons for apprentices."
+  ],
+  "D067": [
+    "electric buses delays report",
+    "In the electric buses project involving battery coaches, the launch date slipped due to supply shortages."
+  ],
+  "D068": [
+    "battery coaches delays report",
+    "In the electric buses project involving charging stations, managers postponed the opening by several weeks."
+  ],
+  "D069": [
+    "electric buses recycling report",
+    "In the electric buses project involving battery coaches, teams separated discarded materials for recovery."
+  ],
+  "D070": [
+    "battery coaches recycling report",
+    "In the electric buses project involving charging stations, suppliers collected old parts to reduce landfill."
+  ],
+  "D071": [
+    "cycle lanes budget report",
+    "In the cycle lanes project involving protected routes, cost projections changed after the grant review."
+  ],
+  "D072": [
+    "protected routes budget report",
+    "In the cycle lanes project involving traffic counters, accountants released revised spending estimates."
+  ],
+  "D073": [
+    "cycle lanes maintenance report",
+    "In the cycle lanes project involving protected routes, technicians scheduled preventive inspections."
+  ],
+  "D074": [
+    "protected routes maintenance report",
+    "In the cycle lanes project involving traffic counters, engineers replaced worn components during servicing."
+  ],
+  "D075": [
+    "cycle lanes training report",
+    "In the cycle lanes project involving protected routes, trainees completed practical workshops."
+  ],
+  "D076": [
+    "protected routes training report",
+    "In the cycle lanes project involving traffic counters, instructors added safety lessons for apprentices."
+  ],
+  "D077": [
+    "cycle lanes delays report",
+    "In the cycle lanes project involving protected routes, the launch date slipped due to supply shortages."
+  ],
+  "D078": [
+    "protected routes delays report",
+    "In the cycle lanes project involving traffic counters, managers postponed the opening by several weeks."
+  ],
+  "D079": [
+    "cycle lanes recycling report",
+    "In the cycle lanes project involving protected routes, teams separated discarded materials for recovery."
+  ],
+  "D080": [
+    "protected routes recycling report",
+    "In the cycle lanes project involving traffic counters, suppliers collected old parts to reduce landfill."
+  ],
+  "D081": [
+    "ocean mapping budget report",
+    "In the ocean mapping project involving sonar surveys, cost projections changed after the grant review."
+  ],
+  "D082": [
+    "sonar surveys budget report",
+    "In the ocean mapping project involving research vessels, accountants released revised spending estimates."
+  ],
+  "D083": [
+    "ocean mapping maintenance report",
+    "In the ocean mapping project involving sonar surveys, technicians scheduled preventive inspections."
+  ],
+  "D084": [
+    "sonar surveys maintenance report",
+    "In the ocean mapping project involving research vessels, engineers replaced worn components during servicing."
+  ],
+  "D085": [
+    "ocean mapping training report",
+    "In the ocean mapping project involving sonar surveys, trainees completed practical workshops."
+  ],
+  "D086": [
+    "sonar surveys training report",
+    "In the ocean mapping project involving research vessels, instructors added safety lessons for apprentices."
+  ],
+  "D087": [
+    "ocean mapping delays report",
+    "In the ocean mapping project involving sonar surveys, the launch date slipped due to supply shortages."
+  ],
+  "D088": [
+    "sonar surveys delays report",
+    "In the ocean mapping project involving research vessels, managers postponed the opening by several weeks."
+  ],
+  "D089": [
+    "ocean mapping recycling report",
+    "In the ocean mapping project involving sonar surveys, teams separated discarded materials for recovery."
+  ],
+  "D090": [
+    "sonar surveys recycling report",
+    "In the ocean mapping project involving research vessels, suppliers collected old parts to reduce landfill."
+  ],
+  "D091": [
+    "wildlife monitoring budget report",
+    "In the wildlife monitoring project involving camera traps, cost projections changed after the grant review."
+  ],
+  "D092": [
+    "camera traps budget report",
+    "In the wildlife monitoring project involving tracking collars, accountants released revised spending estimates."
+  ],
+  "D093": [
+    "wildlife monitoring maintenance report",
+    "In the wildlife monitoring project involving camera traps, technicians scheduled preventive inspections."
+  ],
+  "D094": [
+    "camera traps maintenance report",
+    "In the wildlife monitoring project involving tracking collars, engineers replaced worn components during servicing."
+  ],
+  "D095": [
+    "wildlife monitoring training report",
+    "In the wildlife monitoring project involving camera traps, trainees completed practical workshops."
+  ],
+  "D096": [
+    "camera traps training report",
+    "In the wildlife monitoring project involving tracking collars, instructors added safety lessons for apprentices."
+  ],
+  "D097": [
+    "wildlife monitoring delays report",
+    "In the wildlife monitoring project involving camera traps, the launch date slipped due to supply shortages."
+  ],
+  "D098": [
+    "camera traps delays report",
+    "In the wildlife monitoring project involving tracking collars, managers postponed the opening by several weeks."
+  ],
+  "D099": [
+    "wildlife monitoring recycling report",
+    "In the wildlife monitoring project involving camera traps, teams separated discarded materials for recovery."
+  ],
+  "D100": [
+    "camera traps recycling report",
+    "In the wildlife monitoring project involving tracking collars, suppliers collected old parts to reduce landfill."
+  ],
+  "D101": [
+    "urban forestry budget report",
+    "In the urban forestry project involving street trees, cost projections changed after the grant review."
+  ],
+  "D102": [
+    "street trees budget report",
+    "In the urban forestry project involving irrigation systems, accountants released revised spending estimates."
+  ],
+  "D103": [
+    "urban forestry maintenance report",
+    "In the urban forestry project involving street trees, technicians scheduled preventive inspections."
+  ],
+  "D104": [
+    "street trees maintenance report",
+    "In the urban forestry project involving irrigation systems, engineers replaced worn components during servicing."
+  ],
+  "D105": [
+    "urban forestry training report",
+    "In the urban forestry project involving street trees, trainees completed practical workshops."
+  ],
+  "D106": [
+    "street trees training report",
+    "In the urban forestry project involving irrigation systems, instructors added safety lessons for apprentices."
+  ],
+  "D107": [
+    "urban forestry delays report",
+    "In the urban forestry project involving street trees, the launch date slipped due to supply shortages."
+  ],
+  "D108": [
+    "street trees delays report",
+    "In the urban forestry project involving irrigation systems, managers postponed the opening by several weeks."
+  ],
+  "D109": [
+    "urban forestry recycling report",
+    "In the urban forestry project involving street trees, teams separated discarded materials for recovery."
+  ],
+  "D110": [
+    "street trees recycling report",
+    "In the urban forestry project involving irrigation systems, suppliers collected old parts to reduce landfill."
+  ],
+  "D111": [
+    "coral recovery budget report",
+    "In the coral recovery project involving reef nurseries, cost projections changed after the grant review."
+  ],
+  "D112": [
+    "reef nurseries budget report",
+    "In the coral recovery project involving diving teams, accountants released revised spending estimates."
+  ],
+  "D113": [
+    "coral recovery maintenance report",
+    "In the coral recovery project involving reef nurseries, technicians scheduled preventive inspections."
+  ],
+  "D114": [
+    "reef nurseries maintenance report",
+    "In the coral recovery project involving diving teams, engineers replaced worn components during servicing."
+  ],
+  "D115": [
+    "coral recovery training report",
+    "In the coral recovery project involving reef nurseries, trainees completed practical workshops."
+  ],
+  "D116": [
+    "reef nurseries training report",
+    "In the coral recovery project involving diving teams, instructors added safety lessons for apprentices."
+  ],
+  "D117": [
+    "coral recovery delays report",
+    "In the coral recovery project involving reef nurseries, the launch date slipped due to supply shortages."
+  ],
+  "D118": [
+    "reef nurseries delays report",
+    "In the coral recovery project involving diving teams, managers postponed the opening by several weeks."
+  ],
+  "D119": [
+    "coral recovery recycling report",
+    "In the coral recovery project involving reef nurseries, teams separated discarded materials for recovery."
+  ],
+  "D120": [
+    "reef nurseries recycling report",
+    "In the coral recovery project involving diving teams, suppliers collected old parts to reduce landfill."
+  ],
+  "D121": [
+    "school meals budget report",
+    "In the school meals project involving lunch programs, cost projections changed after the grant review."
+  ],
+  "D122": [
+    "lunch programs budget report",
+    "In the school meals project involving kitchen equipment, accountants released revised spending estimates."
+  ],
+  "D123": [
+    "school meals maintenance report",
+    "In the school meals project involving lunch programs, technicians scheduled preventive inspections."
+  ],
+  "D124": [
+    "lunch programs maintenance report",
+    "In the school meals project involving kitchen equipment, engineers replaced worn components during servicing."
+  ],
+  "D125": [
+    "school meals training report",
+    "In the school meals project involving lunch programs, trainees completed practical workshops."
+  ],
+  "D126": [
+    "lunch programs training report",
+    "In the school meals project involving kitchen equipment, instructors added safety lessons for apprentices."
+  ],
+  "D127": [
+    "school meals delays report",
+    "In the school meals project involving lunch programs, the launch date slipped due to supply shortages."
+  ],
+  "D128": [
+    "lunch programs delays report",
+    "In the school meals project involving kitchen equipment, managers postponed the opening by several weeks."
+  ],
+  "D129": [
+    "school meals recycling report",
+    "In the school meals project involving lunch programs, teams separated discarded materials for recovery."
+  ],
+  "D130": [
+    "lunch programs recycling report",
+    "In the school meals project involving kitchen equipment, suppliers collected old parts to reduce landfill."
+  ],
+  "D131": [
+    "public libraries budget report",
+    "In the public libraries project involving book lending, cost projections changed after the grant review."
+  ],
+  "D132": [
+    "book lending budget report",
+    "In the public libraries project involving catalogue servers, accountants released revised spending estimates."
+  ],
+  "D133": [
+    "public libraries maintenance report",
+    "In the public libraries project involving book lending, technicians scheduled preventive inspections."
+  ],
+  "D134": [
+    "book lending maintenance report",
+    "In the public libraries project involving catalogue servers, engineers replaced worn components during servicing."
+  ],
+  "D135": [
+    "public libraries training report",
+    "In the public libraries project involving book lending, trainees completed practical workshops."
+  ],
+  "D136": [
+    "book lending training report",
+    "In the public libraries project involving catalogue servers, instructors added safety lessons for apprentices."
+  ],
+  "D137": [
+    "public libraries delays report",
+    "In the public libraries project involving book lending, the launch date slipped due to supply shortages."
+  ],
+  "D138": [
+    "book lending delays report",
+    "In the public libraries project involving catalogue servers, managers postponed the opening by several weeks."
+  ],
+  "D139": [
+    "public libraries recycling report",
+    "In the public libraries project involving book lending, teams separated discarded materials for recovery."
+  ],
+  "D140": [
+    "book lending recycling report",
+    "In the public libraries project involving catalogue servers, suppliers collected old parts to reduce landfill."
+  ],
+  "D141": [
+    "museum archives budget report",
+    "In the museum archives project involving artifact storage, cost projections changed after the grant review."
+  ],
+  "D142": [
+    "artifact storage budget report",
+    "In the museum archives project involving humidity sensors, accountants released revised spending estimates."
+  ],
+  "D143": [
+    "museum archives maintenance report",
+    "In the museum archives project involving artifact storage, technicians scheduled preventive inspections."
+  ],
+  "D144": [
+    "artifact storage maintenance report",
+    "In the museum archives project involving humidity sensors, engineers replaced worn components during servicing."
+  ],
+  "D145": [
+    "museum archives training report",
+    "In the museum archives project involving artifact storage, trainees completed practical workshops."
+  ],
+  "D146": [
+    "artifact storage training report",
+    "In the museum archives project involving humidity sensors, instructors added safety lessons for apprentices."
+  ],
+  "D147": [
+    "museum archives delays report",
+    "In the museum archives project involving artifact storage, the launch date slipped due to supply shortages."
+  ],
+  "D148": [
+    "artifact storage delays report",
+    "In the museum archives project involving humidity sensors, managers postponed the opening by several weeks."
+  ],
+  "D149": [
+    "museum archives recycling report",
+    "In the museum archives project involving artifact storage, teams separated discarded materials for recovery."
+  ],
+  "D150": [
+    "artifact storage recycling report",
+    "In the museum archives project involving humidity sensors, suppliers collected old parts to reduce landfill."
+  ],
+  "D151": [
+    "music festivals budget report",
+    "In the music festivals project involving concert stages, cost projections changed after the grant review."
+  ],
+  "D152": [
+    "concert stages budget report",
+    "In the music festivals project involving sound systems, accountants released revised spending estimates."
+  ],
+  "D153": [
+    "music festivals maintenance report",
+    "In the music festivals project involving concert stages, technicians scheduled preventive inspections."
+  ],
+  "D154": [
+    "concert stages maintenance report",
+    "In the music festivals project involving sound systems, engineers replaced worn components during servicing."
+  ],
+  "D155": [
+    "music festivals training report",
+    "In the music festivals project involving concert stages, trainees completed practical workshops."
+  ],
+  "D156": [
+    "concert stages training report",
+    "In the music festivals project involving sound systems, instructors added safety lessons for apprentices."
+  ],
+  "D157": [
+    "music festivals delays report",
+    "In the music festivals project involving concert stages, the launch date slipped due to supply shortages."
+  ],
+  "D158": [
+    "concert stages delays report",
+    "In the music festivals project involving sound systems, managers postponed the opening by several weeks."
+  ],
+  "D159": [
+    "music festivals recycling report",
+    "In the music festivals project involving concert stages, teams separated discarded materials for recovery."
+  ],
+  "D160": [
+    "concert stages recycling report",
+    "In the music festivals project involving sound systems, suppliers collected old parts to reduce landfill."
+  ],
+  "D161": [
+    "cloud computing budget report",
+    "In the cloud computing project involving server clusters, cost projections changed after the grant review."
+  ],
+  "D162": [
+    "server clusters budget report",
+    "In the cloud computing project involving network switches, accountants released revised spending estimates."
+  ],
+  "D163": [
+    "cloud computing maintenance report",
+    "In the cloud computing project involving server clusters, technicians scheduled preventive inspections."
+  ],
+  "D164": [
+    "server clusters maintenance report",
+    "In the cloud computing project involving network switches, engineers replaced worn components during servicing."
+  ],
+  "D165": [
+    "cloud computing training report",
+    "In the cloud computing project involving server clusters, trainees completed practical workshops."
+  ],
+  "D166": [
+    "server clusters training report",
+    "In the cloud computing project involving network switches, instructors added safety lessons for apprentices."
+  ],
+  "D167": [
+    "cloud computing delays report",
+    "In the cloud computing project involving server clusters, the launch date slipped due to supply shortages."
+  ],
+  "D168": [
+    "server clusters delays report",
+    "In the cloud computing project involving network switches, managers postponed the opening by several weeks."
+  ],
+  "D169": [
+    "cloud computing recycling report",
+    "In the cloud computing project involving server clusters, teams separated discarded materials for recovery."
+  ],
+  "D170": [
+    "server clusters recycling report",
+    "In the cloud computing project involving network switches, suppliers collected old parts to reduce landfill."
+  ],
+  "D171": [
+    "chip fabrication budget report",
+    "In the chip fabrication project involving wafer processing, cost projections changed after the grant review."
+  ],
+  "D172": [
+    "wafer processing budget report",
+    "In the chip fabrication project involving lithography machines, accountants released revised spending estimates."
+  ],
+  "D173": [
+    "chip fabrication maintenance report",
+    "In the chip fabrication project involving wafer processing, technicians scheduled preventive inspections."
+  ],
+  "D174": [
+    "wafer processing maintenance report",
+    "In the chip fabrication project involving lithography machines, engineers replaced worn components during servicing."
+  ],
+  "D175": [
+    "chip fabrication training report",
+    "In the chip fabrication project involving wafer processing, trainees completed practical workshops."
+  ],
+  "D176": [
+    "wafer processing training report",
+    "In the chip fabrication project involving lithography machines, instructors added safety lessons for apprentices."
+  ],
+  "D177": [
+    "chip fabrication delays report",
+    "In the chip fabrication project involving wafer processing, the launch date slipped due to supply shortages."
+  ],
+  "D178": [
+    "wafer processing delays report",
+    "In the chip fabrication project involving lithography machines, managers postponed the opening by several weeks."
+  ],
+  "D179": [
+    "chip fabrication recycling report",
+    "In the chip fabrication project involving wafer processing, teams separated discarded materials for recovery."
+  ],
+  "D180": [
+    "wafer processing recycling report",
+    "In the chip fabrication project involving lithography machines, suppliers collected old parts to reduce landfill."
+  ],
+  "D181": [
+    "radio astronomy budget report",
+    "In the radio astronomy project involving telescope arrays, cost projections changed after the grant review."
+  ],
+  "D182": [
+    "telescope arrays budget report",
+    "In the radio astronomy project involving receiver dishes, accountants released revised spending estimates."
+  ],
+  "D183": [
+    "radio astronomy maintenance report",
+    "In the radio astronomy project involving telescope arrays, technicians scheduled preventive inspections."
+  ],
+  "D184": [
+    "telescope arrays maintenance report",
+    "In the radio astronomy project involving receiver dishes, engineers replaced worn components during servicing."
+  ],
+  "D185": [
+    "radio astronomy training report",
+    "In the radio astronomy project involving telescope arrays, trainees completed practical workshops."
+  ],
+  "D186": [
+    "telescope arrays training report",
+    "In the radio astronomy project involving receiver dishes, instructors added safety lessons for apprentices."
+  ],
+  "D187": [
+    "radio astronomy delays report",
+    "In the radio astronomy project involving telescope arrays, the launch date slipped due to supply shortages."
+  ],
+  "D188": [
+    "telescope arrays delays report",
+    "In the radio astronomy project involving receiver dishes, managers postponed the opening by several weeks."
+  ],
+  "D189": [
+    "radio astronomy recycling report",
+    "In the radio astronomy project involving telescope arrays, teams separated discarded materials for recovery."
+  ],
+  "D190": [
+    "telescope arrays recycling report",
+    "In the radio astronomy project involving receiver dishes, suppliers collected old parts to reduce landfill."
+  ],
+  "D191": [
+    "lunar exploration budget report",
+    "In the lunar exploration project involving moon missions, cost projections changed after the grant review."
+  ],
+  "D192": [
+    "moon missions budget report",
+    "In the lunar exploration project involving surface rovers, accountants released revised spending estimates."
+  ],
+  "D193": [
+    "lunar exploration maintenance report",
+    "In the lunar exploration project involving moon missions, technicians scheduled preventive inspections."
+  ],
+  "D194": [
+    "moon missions maintenance report",
+    "In the lunar exploration project involving surface rovers, engineers replaced worn components during servicing."
+  ],
+  "D195": [
+    "lunar exploration training report",
+    "In the lunar exploration project involving moon missions, trainees completed practical workshops."
+  ],
+  "D196": [
+    "moon missions training report",
+    "In the lunar exploration project involving surface rovers, instructors added safety lessons for apprentices."
+  ],
+  "D197": [
+    "lunar exploration delays report",
+    "In the lunar exploration project involving moon missions, the launch date slipped due to supply shortages."
+  ],
+  "D198": [
+    "moon missions delays report",
+    "In the lunar exploration project involving surface rovers, managers postponed the opening by several weeks."
+  ],
+  "D199": [
+    "lunar exploration recycling report",
+    "In the lunar exploration project involving moon missions, teams separated discarded materials for recovery."
+  ],
+  "D200": [
+    "moon missions recycling report",
+    "In the lunar exploration project involving surface rovers, suppliers collected old parts to reduce landfill."
+  ]
+}

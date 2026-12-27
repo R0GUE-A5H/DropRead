@@ -1,0 +1,2442 @@
+{
+  "residual_min": 0.6186610460281372,
+  "exclusive_min": 0.9996848106384277,
+  "rows": [
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": true,
+      "score": 0.9992098808288574,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "The opening of Harbor bridge was postponed because of foundation cracks.",
+      "match": false,
+      "score": 0.0065402742475271225,
+      "residual": 0.5276094675064087
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "The manager of Harbor bridge recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.0020244161132723093,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Engineers repaired the entrance at Harbor bridge and replaced worn hinges.",
+      "match": false,
+      "score": 8.284237992484123e-05,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 4.0009857912082225e-05,
+      "residual": 0.5181363821029663
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.824107650667429e-05,
+      "residual": 0.4887807369232178
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 2.4581941033829935e-05,
+      "residual": 0.5035864114761353
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 2.3383468942483887e-05,
+      "residual": 0.4460635185241699
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 2.2141204681247473e-05,
+      "residual": 0.5473026037216187
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 2.1344952983781695e-05,
+      "residual": 0.4485562741756439
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 2.117057010764256e-05,
+      "residual": 0.5875766277313232
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 1.9897684978786856e-05,
+      "residual": 0.47839096188545227
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 1.9509934645611793e-05,
+      "residual": 0.44986724853515625
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 1.691642864898313e-05,
+      "residual": 0.4413466453552246
+    },
+    {
+      "query": "How much funding did Harbor bridge receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.5399684343719855e-05,
+      "residual": 0.48600995540618896
+    },
+    {
+      "query": "Why was Harbor bridge delayed?",
+      "body": "The opening of Harbor bridge was postponed because of foundation cracks.",
+      "match": true,
+      "score": 0.9996465444564819,
+      "residual": 0
+    },
+    {
+      "query": "Why was Harbor bridge delayed?",
+      "body": "The manager of Harbor bridge recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.02732950448989868,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Harbor bridge delayed?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 0.0051643638871610165,
+      "residual": 0.3886614441871643
+    },
+    {
+      "query": "Why was Harbor bridge delayed?",
+      "body": "Engineers repaired the entrance at Harbor bridge and replaced worn hinges.",
+      "match": false,
+      "score": 0.0005232909461483359,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Harbor bridge repairs",
+      "body": "Engineers repaired the entrance at Harbor bridge and replaced worn hinges.",
+      "match": true,
+      "score": 0.9985148310661316,
+      "residual": 0
+    },
+    {
+      "query": "Harbor bridge repairs",
+      "body": "The opening of Harbor bridge was postponed because of foundation cracks.",
+      "match": false,
+      "score": 0.9956781268119812,
+      "residual": 0.6009683609008789
+    },
+    {
+      "query": "Harbor bridge repairs",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 0.9902521371841431,
+      "residual": 0.48697328567504883
+    },
+    {
+      "query": "Harbor bridge repairs",
+      "body": "The manager of Harbor bridge recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9609732031822205,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Harbor bridge ticket prices",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 0.30332595109939575,
+      "residual": 0.4517594575881958
+    },
+    {
+      "query": "Harbor bridge ticket prices",
+      "body": "The opening of Harbor bridge was postponed because of foundation cracks.",
+      "match": false,
+      "score": 0.1102030873298645,
+      "residual": 0.4201681613922119
+    },
+    {
+      "query": "Harbor bridge ticket prices",
+      "body": "The manager of Harbor bridge recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.08941885828971863,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Harbor bridge ticket prices",
+      "body": "Engineers repaired the entrance at Harbor bridge and replaced worn hinges.",
+      "match": false,
+      "score": 0.002003496279940009,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": true,
+      "score": 0.9988252520561218,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "The opening of Valley clinic was postponed because of shipping disruption.",
+      "match": false,
+      "score": 0.0024212109856307507,
+      "residual": 0.5071755647659302
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "The manager of Valley clinic recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.0008587075280956924,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Engineers repaired the entrance at Valley clinic and replaced worn hinges.",
+      "match": false,
+      "score": 5.1657287258422e-05,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.283248250023462e-05,
+      "residual": 0.48091739416122437
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 2.1185716832405888e-05,
+      "residual": 0.4900394678115845
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 2.0253008187864907e-05,
+      "residual": 0.49809008836746216
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 1.923182571772486e-05,
+      "residual": 0.40070557594299316
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 1.720383806969039e-05,
+      "residual": 0.46379947662353516
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 1.6367321222787723e-05,
+      "residual": 0.45562744140625
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 1.631335908314213e-05,
+      "residual": 0.4228198528289795
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 1.567375693412032e-05,
+      "residual": 0.4704717695713043
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 1.461187730456004e-05,
+      "residual": 0.4226765036582947
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 1.4066391486267094e-05,
+      "residual": 0.404930055141449
+    },
+    {
+      "query": "How much funding did Valley clinic receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.341788811259903e-05,
+      "residual": 0.4311009645462036
+    },
+    {
+      "query": "Why was Valley clinic delayed?",
+      "body": "The opening of Valley clinic was postponed because of shipping disruption.",
+      "match": true,
+      "score": 0.9997933506965637,
+      "residual": 0
+    },
+    {
+      "query": "Why was Valley clinic delayed?",
+      "body": "The manager of Valley clinic recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.04756128787994385,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Valley clinic delayed?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 0.004975582007318735,
+      "residual": 0.46074023842811584
+    },
+    {
+      "query": "Why was Valley clinic delayed?",
+      "body": "Engineers repaired the entrance at Valley clinic and replaced worn hinges.",
+      "match": false,
+      "score": 0.0004815498541574925,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Valley clinic repairs",
+      "body": "Engineers repaired the entrance at Valley clinic and replaced worn hinges.",
+      "match": true,
+      "score": 0.9991809725761414,
+      "residual": 0
+    },
+    {
+      "query": "Valley clinic repairs",
+      "body": "The opening of Valley clinic was postponed because of shipping disruption.",
+      "match": false,
+      "score": 0.9984299540519714,
+      "residual": 0.5467842817306519
+    },
+    {
+      "query": "Valley clinic repairs",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 0.9783774018287659,
+      "residual": 0.5002468824386597
+    },
+    {
+      "query": "Valley clinic repairs",
+      "body": "The manager of Valley clinic recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.8652440905570984,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Valley clinic ticket prices",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 0.1598355621099472,
+      "residual": 0.4882991909980774
+    },
+    {
+      "query": "Valley clinic ticket prices",
+      "body": "The opening of Valley clinic was postponed because of shipping disruption.",
+      "match": false,
+      "score": 0.14828573167324066,
+      "residual": 0.5255807638168335
+    },
+    {
+      "query": "Valley clinic ticket prices",
+      "body": "The manager of Valley clinic recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.03853622451424599,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Valley clinic ticket prices",
+      "body": "Engineers repaired the entrance at Valley clinic and replaced worn hinges.",
+      "match": false,
+      "score": 0.0007067600381560624,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": true,
+      "score": 0.9991670846939087,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "The opening of Atlas bakery was postponed because of permit checks.",
+      "match": false,
+      "score": 0.2632655203342438,
+      "residual": 0.5275677442550659
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "The manager of Atlas bakery recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.08941566944122314,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Engineers repaired the entrance at Atlas bakery and replaced worn hinges.",
+      "match": false,
+      "score": 0.0005475489888340235,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 2.5559735149727203e-05,
+      "residual": 0.45597410202026367
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 2.5415600248379633e-05,
+      "residual": 0.4466792047023773
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 2.4528504582121968e-05,
+      "residual": 0.4976217746734619
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 2.303252404090017e-05,
+      "residual": 0.44868943095207214
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 2.2297328541753814e-05,
+      "residual": 0.4642934799194336
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 2.1286876290105283e-05,
+      "residual": 0.45680496096611023
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.039003993559163e-05,
+      "residual": 0.4913802146911621
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 1.870354390121065e-05,
+      "residual": 0.44173938035964966
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 1.7854194084065966e-05,
+      "residual": 0.38045310974121094
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.7844748072093353e-05,
+      "residual": 0.5006906986236572
+    },
+    {
+      "query": "How much funding did Atlas bakery receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 1.6788932043709792e-05,
+      "residual": 0.41623514890670776
+    },
+    {
+      "query": "Why was Atlas bakery delayed?",
+      "body": "The opening of Atlas bakery was postponed because of permit checks.",
+      "match": true,
+      "score": 0.9998074173927307,
+      "residual": 0
+    },
+    {
+      "query": "Why was Atlas bakery delayed?",
+      "body": "The manager of Atlas bakery recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9790385365486145,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Atlas bakery delayed?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 0.6232622861862183,
+      "residual": 0.442131370306015
+    },
+    {
+      "query": "Why was Atlas bakery delayed?",
+      "body": "Engineers repaired the entrance at Atlas bakery and replaced worn hinges.",
+      "match": false,
+      "score": 0.0643383115530014,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Atlas bakery repairs",
+      "body": "Engineers repaired the entrance at Atlas bakery and replaced worn hinges.",
+      "match": true,
+      "score": 0.9997177720069885,
+      "residual": 0
+    },
+    {
+      "query": "Atlas bakery repairs",
+      "body": "The opening of Atlas bakery was postponed because of permit checks.",
+      "match": false,
+      "score": 0.9996848106384277,
+      "residual": 0.4919283390045166
+    },
+    {
+      "query": "Atlas bakery repairs",
+      "body": "The manager of Atlas bakery recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9989234805107117,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Atlas bakery repairs",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 0.9983986020088196,
+      "residual": 0.44568508863449097
+    },
+    {
+      "query": "Atlas bakery ticket prices",
+      "body": "The opening of Atlas bakery was postponed because of permit checks.",
+      "match": false,
+      "score": 0.9740565419197083,
+      "residual": 0.511267364025116
+    },
+    {
+      "query": "Atlas bakery ticket prices",
+      "body": "The manager of Atlas bakery recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9648144245147705,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Atlas bakery ticket prices",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 0.9261566400527954,
+      "residual": 0.46105217933654785
+    },
+    {
+      "query": "Atlas bakery ticket prices",
+      "body": "Engineers repaired the entrance at Atlas bakery and replaced worn hinges.",
+      "match": false,
+      "score": 0.04746370390057564,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": true,
+      "score": 0.999135434627533,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "The opening of Beacon theatre was postponed because of electrical faults.",
+      "match": false,
+      "score": 0.006911224219948053,
+      "residual": 0.45699959993362427
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "The manager of Beacon theatre recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.00356708699837327,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Engineers repaired the entrance at Beacon theatre and replaced worn hinges.",
+      "match": false,
+      "score": 0.00021461541473399848,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 0.00010045934322988614,
+      "residual": 0.4244774580001831
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 3.9714908780297264e-05,
+      "residual": 0.47597384452819824
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 3.3704392990330234e-05,
+      "residual": 0.5042992830276489
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 2.9842562071280554e-05,
+      "residual": 0.40352925658226013
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 2.5473447749391198e-05,
+      "residual": 0.4688956141471863
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.5206732971128076e-05,
+      "residual": 0.46085304021835327
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 2.300295454915613e-05,
+      "residual": 0.36494162678718567
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 2.2427075236919336e-05,
+      "residual": 0.45454883575439453
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 2.2130121578811668e-05,
+      "residual": 0.42729175090789795
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 2.205974487878848e-05,
+      "residual": 0.4394344687461853
+    },
+    {
+      "query": "How much funding did Beacon theatre receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.9409426386118867e-05,
+      "residual": 0.4448140859603882
+    },
+    {
+      "query": "Why was Beacon theatre delayed?",
+      "body": "The opening of Beacon theatre was postponed because of electrical faults.",
+      "match": true,
+      "score": 0.9997332692146301,
+      "residual": 0
+    },
+    {
+      "query": "Why was Beacon theatre delayed?",
+      "body": "The manager of Beacon theatre recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.5561559200286865,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Beacon theatre delayed?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 0.048211898654699326,
+      "residual": 0.4562259316444397
+    },
+    {
+      "query": "Why was Beacon theatre delayed?",
+      "body": "Engineers repaired the entrance at Beacon theatre and replaced worn hinges.",
+      "match": false,
+      "score": 0.007024745456874371,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Beacon theatre repairs",
+      "body": "Engineers repaired the entrance at Beacon theatre and replaced worn hinges.",
+      "match": true,
+      "score": 0.9995278120040894,
+      "residual": 0
+    },
+    {
+      "query": "Beacon theatre repairs",
+      "body": "The opening of Beacon theatre was postponed because of electrical faults.",
+      "match": false,
+      "score": 0.9984108209609985,
+      "residual": 0.5703297853469849
+    },
+    {
+      "query": "Beacon theatre repairs",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 0.9971328973770142,
+      "residual": 0.4427410066127777
+    },
+    {
+      "query": "Beacon theatre repairs",
+      "body": "The manager of Beacon theatre recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9969353675842285,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Beacon theatre ticket prices",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 0.7389222979545593,
+      "residual": 0.5325334668159485
+    },
+    {
+      "query": "Beacon theatre ticket prices",
+      "body": "The manager of Beacon theatre recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.3955875337123871,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Beacon theatre ticket prices",
+      "body": "The opening of Beacon theatre was postponed because of electrical faults.",
+      "match": false,
+      "score": 0.2611382305622101,
+      "residual": 0.43209707736968994
+    },
+    {
+      "query": "Beacon theatre ticket prices",
+      "body": "Engineers repaired the entrance at Beacon theatre and replaced worn hinges.",
+      "match": false,
+      "score": 0.013822034001350403,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": true,
+      "score": 0.9992208480834961,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "The opening of Maple reservoir was postponed because of heavy rain.",
+      "match": false,
+      "score": 0.16317078471183777,
+      "residual": 0.49865272641181946
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "The manager of Maple reservoir recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.044766902923583984,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Engineers repaired the entrance at Maple reservoir and replaced worn hinges.",
+      "match": false,
+      "score": 0.0007757787243463099,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 0.00012336339568719268,
+      "residual": 0.5600816607475281
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 5.5555803555762395e-05,
+      "residual": 0.4891919493675232
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 4.6851837396388873e-05,
+      "residual": 0.5125467777252197
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 3.046490382985212e-05,
+      "residual": 0.48686277866363525
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 2.7479867640067823e-05,
+      "residual": 0.5079159736633301
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 2.7447575121186674e-05,
+      "residual": 0.5043807029724121
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 2.7221753043704666e-05,
+      "residual": 0.4225524067878723
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 2.594282887002919e-05,
+      "residual": 0.4597645699977875
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.5286162781412713e-05,
+      "residual": 0.4743960499763489
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 2.4967015633592382e-05,
+      "residual": 0.4203754663467407
+    },
+    {
+      "query": "How much funding did Maple reservoir receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 2.4632579879835248e-05,
+      "residual": 0.45172369480133057
+    },
+    {
+      "query": "Why was Maple reservoir delayed?",
+      "body": "The opening of Maple reservoir was postponed because of heavy rain.",
+      "match": true,
+      "score": 0.9998021721839905,
+      "residual": 0
+    },
+    {
+      "query": "Why was Maple reservoir delayed?",
+      "body": "The manager of Maple reservoir recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.7815516591072083,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Maple reservoir delayed?",
+      "body": "Engineers repaired the entrance at Maple reservoir and replaced worn hinges.",
+      "match": false,
+      "score": 0.01556876115500927,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Why was Maple reservoir delayed?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 0.012122436426579952,
+      "residual": 0.44171595573425293
+    },
+    {
+      "query": "Maple reservoir repairs",
+      "body": "Engineers repaired the entrance at Maple reservoir and replaced worn hinges.",
+      "match": true,
+      "score": 0.9996657371520996,
+      "residual": 0
+    },
+    {
+      "query": "Maple reservoir repairs",
+      "body": "The opening of Maple reservoir was postponed because of heavy rain.",
+      "match": false,
+      "score": 0.9992297887802124,
+      "residual": 0.5303628444671631
+    },
+    {
+      "query": "Maple reservoir repairs",
+      "body": "The manager of Maple reservoir recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9969969987869263,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Maple reservoir repairs",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 0.9945747256278992,
+      "residual": 0.446098268032074
+    },
+    {
+      "query": "Maple reservoir ticket prices",
+      "body": "The opening of Maple reservoir was postponed because of heavy rain.",
+      "match": false,
+      "score": 0.7551243305206299,
+      "residual": 0.49117377400398254
+    },
+    {
+      "query": "Maple reservoir ticket prices",
+      "body": "The manager of Maple reservoir recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.6211773157119751,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Maple reservoir ticket prices",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 0.4050668179988861,
+      "residual": 0.4618169963359833
+    },
+    {
+      "query": "Maple reservoir ticket prices",
+      "body": "Engineers repaired the entrance at Maple reservoir and replaced worn hinges.",
+      "match": false,
+      "score": 0.029357343912124634,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": true,
+      "score": 0.9989655017852783,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "The opening of Delta ferry was postponed because of fog.",
+      "match": false,
+      "score": 0.0034768031910061836,
+      "residual": 0.47977733612060547
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "The manager of Delta ferry recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.0018092194804921746,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Engineers repaired the entrance at Delta ferry and replaced worn hinges.",
+      "match": false,
+      "score": 9.643766679801047e-05,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 3.695726627483964e-05,
+      "residual": 0.46622735261917114
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 2.6669042199500836e-05,
+      "residual": 0.4495667517185211
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 2.5965722670662217e-05,
+      "residual": 0.4605836272239685
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.502778261259664e-05,
+      "residual": 0.4872068762779236
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 2.4597115043434314e-05,
+      "residual": 0.4419150948524475
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 2.2119720597402193e-05,
+      "residual": 0.4529208838939667
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 2.139941352652386e-05,
+      "residual": 0.5538705587387085
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 2.069219590339344e-05,
+      "residual": 0.46071159839630127
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 1.8651000573299825e-05,
+      "residual": 0.5591953992843628
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 1.8271608496434055e-05,
+      "residual": 0.4512341320514679
+    },
+    {
+      "query": "How much funding did Delta ferry receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.638882895349525e-05,
+      "residual": 0.4235125780105591
+    },
+    {
+      "query": "Why was Delta ferry delayed?",
+      "body": "The opening of Delta ferry was postponed because of fog.",
+      "match": true,
+      "score": 0.9995424747467041,
+      "residual": 0
+    },
+    {
+      "query": "Why was Delta ferry delayed?",
+      "body": "The manager of Delta ferry recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.03999800607562065,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Delta ferry delayed?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 0.006007816642522812,
+      "residual": 0.4529239535331726
+    },
+    {
+      "query": "Why was Delta ferry delayed?",
+      "body": "Engineers repaired the entrance at Delta ferry and replaced worn hinges.",
+      "match": false,
+      "score": 0.0007362937903963029,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Delta ferry repairs",
+      "body": "Engineers repaired the entrance at Delta ferry and replaced worn hinges.",
+      "match": true,
+      "score": 0.9994156360626221,
+      "residual": 0
+    },
+    {
+      "query": "Delta ferry repairs",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 0.9983114004135132,
+      "residual": 0.5215909481048584
+    },
+    {
+      "query": "Delta ferry repairs",
+      "body": "The opening of Delta ferry was postponed because of fog.",
+      "match": false,
+      "score": 0.998001754283905,
+      "residual": 0.5461897253990173
+    },
+    {
+      "query": "Delta ferry repairs",
+      "body": "The manager of Delta ferry recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9950032830238342,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Delta ferry ticket prices",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 0.2954710125923157,
+      "residual": 0.4764198660850525
+    },
+    {
+      "query": "Delta ferry ticket prices",
+      "body": "The manager of Delta ferry recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.18365029990673065,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Delta ferry ticket prices",
+      "body": "The opening of Delta ferry was postponed because of fog.",
+      "match": false,
+      "score": 0.17601870000362396,
+      "residual": 0.4748910963535309
+    },
+    {
+      "query": "Delta ferry ticket prices",
+      "body": "Engineers repaired the entrance at Delta ferry and replaced worn hinges.",
+      "match": false,
+      "score": 0.006624420173466206,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": true,
+      "score": 0.9992443323135376,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "The opening of Orchid shelter was postponed because of a staffing shortage.",
+      "match": false,
+      "score": 0.19586454331874847,
+      "residual": 0.5692126750946045
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "The manager of Orchid shelter recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.03204840421676636,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Engineers repaired the entrance at Orchid shelter and replaced worn hinges.",
+      "match": false,
+      "score": 0.00018172278942074627,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 2.4518423742847517e-05,
+      "residual": 0.4288521707057953
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 2.3998733013286255e-05,
+      "residual": 0.4570329189300537
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 2.261357440147549e-05,
+      "residual": 0.5161243081092834
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 2.2262820493779145e-05,
+      "residual": 0.4640076458454132
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 2.1442026991280727e-05,
+      "residual": 0.42918860912323
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.1154182832106017e-05,
+      "residual": 0.48750025033950806
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 1.9729330233531073e-05,
+      "residual": 0.4301176965236664
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 1.962211354111787e-05,
+      "residual": 0.47520315647125244
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 1.9129738575429656e-05,
+      "residual": 0.4844694435596466
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 1.897383299365174e-05,
+      "residual": 0.44210511445999146
+    },
+    {
+      "query": "How much funding did Orchid shelter receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.7779639165382832e-05,
+      "residual": 0.5131723284721375
+    },
+    {
+      "query": "Why was Orchid shelter delayed?",
+      "body": "The opening of Orchid shelter was postponed because of a staffing shortage.",
+      "match": true,
+      "score": 0.9998213648796082,
+      "residual": 0
+    },
+    {
+      "query": "Why was Orchid shelter delayed?",
+      "body": "The manager of Orchid shelter recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.4220746159553528,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Orchid shelter delayed?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 0.017212260514497757,
+      "residual": 0.42653992772102356
+    },
+    {
+      "query": "Why was Orchid shelter delayed?",
+      "body": "Engineers repaired the entrance at Orchid shelter and replaced worn hinges.",
+      "match": false,
+      "score": 0.003160701133310795,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Orchid shelter repairs",
+      "body": "Engineers repaired the entrance at Orchid shelter and replaced worn hinges.",
+      "match": true,
+      "score": 0.9996393918991089,
+      "residual": 0
+    },
+    {
+      "query": "Orchid shelter repairs",
+      "body": "The opening of Orchid shelter was postponed because of a staffing shortage.",
+      "match": false,
+      "score": 0.9991151690483093,
+      "residual": 0.512442946434021
+    },
+    {
+      "query": "Orchid shelter repairs",
+      "body": "The manager of Orchid shelter recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.998503565788269,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Orchid shelter repairs",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 0.9950880408287048,
+      "residual": 0.46775197982788086
+    },
+    {
+      "query": "Orchid shelter ticket prices",
+      "body": "The opening of Orchid shelter was postponed because of a staffing shortage.",
+      "match": false,
+      "score": 0.9173363447189331,
+      "residual": 0.5042250752449036
+    },
+    {
+      "query": "Orchid shelter ticket prices",
+      "body": "The manager of Orchid shelter recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.8137286901473999,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Orchid shelter ticket prices",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 0.6434569358825684,
+      "residual": 0.4876200258731842
+    },
+    {
+      "query": "Orchid shelter ticket prices",
+      "body": "Engineers repaired the entrance at Orchid shelter and replaced worn hinges.",
+      "match": false,
+      "score": 0.007507713045924902,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": true,
+      "score": 0.9992782473564148,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "The opening of Pioneer courthouse was postponed because of a contract dispute.",
+      "match": false,
+      "score": 0.04639545828104019,
+      "residual": 0.541488528251648
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "The manager of Pioneer courthouse recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.0293606985360384,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Engineers repaired the entrance at Pioneer courthouse and replaced worn hinges.",
+      "match": false,
+      "score": 0.0003419117128942162,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 2.135645627276972e-05,
+      "residual": 0.5324084162712097
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.0134664737270214e-05,
+      "residual": 0.42697858810424805
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 1.96808668988524e-05,
+      "residual": 0.46512889862060547
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 1.946924749063328e-05,
+      "residual": 0.4055336117744446
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 1.8611201085150242e-05,
+      "residual": 0.46944594383239746
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 1.7932399714482017e-05,
+      "residual": 0.47842371463775635
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 1.775594864739105e-05,
+      "residual": 0.41944482922554016
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 1.7383505110046826e-05,
+      "residual": 0.4556978940963745
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 1.7041740647982806e-05,
+      "residual": 0.5294319987297058
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.683093432802707e-05,
+      "residual": 0.4951627552509308
+    },
+    {
+      "query": "How much funding did Pioneer courthouse receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 1.60935778694693e-05,
+      "residual": 0.438751220703125
+    },
+    {
+      "query": "Why was Pioneer courthouse delayed?",
+      "body": "The opening of Pioneer courthouse was postponed because of a contract dispute.",
+      "match": true,
+      "score": 0.999861478805542,
+      "residual": 0
+    },
+    {
+      "query": "Why was Pioneer courthouse delayed?",
+      "body": "The manager of Pioneer courthouse recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9835044145584106,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Pioneer courthouse delayed?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 0.4005778729915619,
+      "residual": 0.4457239806652069
+    },
+    {
+      "query": "Why was Pioneer courthouse delayed?",
+      "body": "Engineers repaired the entrance at Pioneer courthouse and replaced worn hinges.",
+      "match": false,
+      "score": 0.07556749880313873,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Pioneer courthouse repairs",
+      "body": "Engineers repaired the entrance at Pioneer courthouse and replaced worn hinges.",
+      "match": true,
+      "score": 0.999569833278656,
+      "residual": 0
+    },
+    {
+      "query": "Pioneer courthouse repairs",
+      "body": "The opening of Pioneer courthouse was postponed because of a contract dispute.",
+      "match": false,
+      "score": 0.99924635887146,
+      "residual": 0.5431839823722839
+    },
+    {
+      "query": "Pioneer courthouse repairs",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 0.9982171654701233,
+      "residual": 0.42176854610443115
+    },
+    {
+      "query": "Pioneer courthouse repairs",
+      "body": "The manager of Pioneer courthouse recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9982143640518188,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Pioneer courthouse ticket prices",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 0.978425920009613,
+      "residual": 0.5713033676147461
+    },
+    {
+      "query": "Pioneer courthouse ticket prices",
+      "body": "The opening of Pioneer courthouse was postponed because of a contract dispute.",
+      "match": false,
+      "score": 0.8186221122741699,
+      "residual": 0.5443106293678284
+    },
+    {
+      "query": "Pioneer courthouse ticket prices",
+      "body": "The manager of Pioneer courthouse recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.7763320207595825,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Pioneer courthouse ticket prices",
+      "body": "Engineers repaired the entrance at Pioneer courthouse and replaced worn hinges.",
+      "match": false,
+      "score": 0.015674864873290062,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": true,
+      "score": 0.9991984963417053,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "The opening of Birch pottery was postponed because of power cuts.",
+      "match": false,
+      "score": 0.09192539751529694,
+      "residual": 0.5060714483261108
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "The manager of Birch pottery recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.03266548737883568,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Engineers repaired the entrance at Birch pottery and replaced worn hinges.",
+      "match": false,
+      "score": 0.0004643172724172473,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 3.413219383219257e-05,
+      "residual": 0.5671906471252441
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 2.3872276869951747e-05,
+      "residual": 0.4498027563095093
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 2.3425205654348247e-05,
+      "residual": 0.4313076436519623
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 2.3209931896417402e-05,
+      "residual": 0.45611944794654846
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 2.197688809246756e-05,
+      "residual": 0.5356053113937378
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.1863021174794994e-05,
+      "residual": 0.4509749412536621
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 2.168761238863226e-05,
+      "residual": 0.3907243013381958
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 2.158710231014993e-05,
+      "residual": 0.5171854496002197
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 2.1509385987883434e-05,
+      "residual": 0.4187406897544861
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 1.9827808500849642e-05,
+      "residual": 0.5286983251571655
+    },
+    {
+      "query": "How much funding did Birch pottery receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 1.8430057025398128e-05,
+      "residual": 0.4384081959724426
+    },
+    {
+      "query": "Why was Birch pottery delayed?",
+      "body": "The opening of Birch pottery was postponed because of power cuts.",
+      "match": true,
+      "score": 0.9998708963394165,
+      "residual": 0
+    },
+    {
+      "query": "Why was Birch pottery delayed?",
+      "body": "The manager of Birch pottery recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.92927086353302,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Birch pottery delayed?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 0.076292984187603,
+      "residual": 0.4305761456489563
+    },
+    {
+      "query": "Why was Birch pottery delayed?",
+      "body": "Engineers repaired the entrance at Birch pottery and replaced worn hinges.",
+      "match": false,
+      "score": 0.01739390939474106,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Birch pottery repairs",
+      "body": "Engineers repaired the entrance at Birch pottery and replaced worn hinges.",
+      "match": true,
+      "score": 0.99980229139328,
+      "residual": 0
+    },
+    {
+      "query": "Birch pottery repairs",
+      "body": "The opening of Birch pottery was postponed because of power cuts.",
+      "match": false,
+      "score": 0.9995214939117432,
+      "residual": 0.5562422275543213
+    },
+    {
+      "query": "Birch pottery repairs",
+      "body": "The manager of Birch pottery recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9975946545600891,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Birch pottery repairs",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 0.9969409108161926,
+      "residual": 0.49051982164382935
+    },
+    {
+      "query": "Birch pottery ticket prices",
+      "body": "The opening of Birch pottery was postponed because of power cuts.",
+      "match": false,
+      "score": 0.9652117490768433,
+      "residual": 0.45696887373924255
+    },
+    {
+      "query": "Birch pottery ticket prices",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 0.9214217662811279,
+      "residual": 0.45257654786109924
+    },
+    {
+      "query": "Birch pottery ticket prices",
+      "body": "The manager of Birch pottery recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.8605847358703613,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Birch pottery ticket prices",
+      "body": "Engineers repaired the entrance at Birch pottery and replaced worn hinges.",
+      "match": false,
+      "score": 0.04973461478948593,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": true,
+      "score": 0.9982226490974426,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "The opening of Lake stadium was postponed because of drainage issues.",
+      "match": false,
+      "score": 0.0051409523002803326,
+      "residual": 0.5134713053703308
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "The manager of Lake stadium recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.0020171026699244976,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Engineers repaired the entrance at Lake stadium and replaced worn hinges.",
+      "match": false,
+      "score": 0.00011375342000974342,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 5.899853931623511e-05,
+      "residual": 0.5481992959976196
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 2.926645720435772e-05,
+      "residual": 0.4227641224861145
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 2.9010312573518604e-05,
+      "residual": 0.5053204894065857
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 2.3710688765277155e-05,
+      "residual": 0.4841957092285156
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 2.1683581508114003e-05,
+      "residual": 0.49873095750808716
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.160784242732916e-05,
+      "residual": 0.4709419906139374
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 2.1395637304522097e-05,
+      "residual": 0.4835957884788513
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 1.9696675735758618e-05,
+      "residual": 0.45471125841140747
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 1.874924600997474e-05,
+      "residual": 0.4764355421066284
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 1.772099858499132e-05,
+      "residual": 0.4318715035915375
+    },
+    {
+      "query": "How much funding did Lake stadium receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.6063158909673803e-05,
+      "residual": 0.44746989011764526
+    },
+    {
+      "query": "Why was Lake stadium delayed?",
+      "body": "The opening of Lake stadium was postponed because of drainage issues.",
+      "match": true,
+      "score": 0.9995015859603882,
+      "residual": 0
+    },
+    {
+      "query": "Why was Lake stadium delayed?",
+      "body": "The manager of Lake stadium recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.06224725767970085,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Lake stadium delayed?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 0.010413162410259247,
+      "residual": 0.42151257395744324
+    },
+    {
+      "query": "Why was Lake stadium delayed?",
+      "body": "Engineers repaired the entrance at Lake stadium and replaced worn hinges.",
+      "match": false,
+      "score": 0.0009114823187701404,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Lake stadium repairs",
+      "body": "Engineers repaired the entrance at Lake stadium and replaced worn hinges.",
+      "match": true,
+      "score": 0.9987665414810181,
+      "residual": 0
+    },
+    {
+      "query": "Lake stadium repairs",
+      "body": "The opening of Lake stadium was postponed because of drainage issues.",
+      "match": false,
+      "score": 0.9911256432533264,
+      "residual": 0.5819073915481567
+    },
+    {
+      "query": "Lake stadium repairs",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 0.8794527053833008,
+      "residual": 0.4574142098426819
+    },
+    {
+      "query": "Lake stadium repairs",
+      "body": "The manager of Lake stadium recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.5571886897087097,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Lake stadium ticket prices",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 0.05007659271359444,
+      "residual": 0.4601462483406067
+    },
+    {
+      "query": "Lake stadium ticket prices",
+      "body": "The opening of Lake stadium was postponed because of drainage issues.",
+      "match": false,
+      "score": 0.0257725790143013,
+      "residual": 0.442313015460968
+    },
+    {
+      "query": "Lake stadium ticket prices",
+      "body": "The manager of Lake stadium recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.012591741979122162,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Lake stadium ticket prices",
+      "body": "Engineers repaired the entrance at Lake stadium and replaced worn hinges.",
+      "match": false,
+      "score": 0.0006941923638805747,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": true,
+      "score": 0.998635470867157,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "The opening of Central observatory was postponed because of supplier shortages.",
+      "match": false,
+      "score": 0.003880889620631933,
+      "residual": 0.5645613074302673
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "The manager of Central observatory recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.0011704977368935943,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Engineers repaired the entrance at Central observatory and replaced worn hinges.",
+      "match": false,
+      "score": 4.930331124342047e-05,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 3.037694114027545e-05,
+      "residual": 0.5047438144683838
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 2.5033654310391285e-05,
+      "residual": 0.5417038202285767
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 2.1612069758703e-05,
+      "residual": 0.48924773931503296
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 2.0503055566223338e-05,
+      "residual": 0.4975384771823883
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 1.89444690477103e-05,
+      "residual": 0.4573957324028015
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 1.695561149972491e-05,
+      "residual": 0.4455956816673279
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 1.6385625713155605e-05,
+      "residual": 0.42341578006744385
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 1.623121897864621e-05,
+      "residual": 0.5243352651596069
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 1.5876745237619616e-05,
+      "residual": 0.4320486783981323
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 1.5565836292807944e-05,
+      "residual": 0.5038027763366699
+    },
+    {
+      "query": "How much funding did Central observatory receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.442603661416797e-05,
+      "residual": 0.42673632502555847
+    },
+    {
+      "query": "Why was Central observatory delayed?",
+      "body": "The opening of Central observatory was postponed because of supplier shortages.",
+      "match": true,
+      "score": 0.99965500831604,
+      "residual": 0
+    },
+    {
+      "query": "Why was Central observatory delayed?",
+      "body": "The manager of Central observatory recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.6486629843711853,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Central observatory delayed?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 0.030864007771015167,
+      "residual": 0.43355289101600647
+    },
+    {
+      "query": "Why was Central observatory delayed?",
+      "body": "Engineers repaired the entrance at Central observatory and replaced worn hinges.",
+      "match": false,
+      "score": 0.0009528597583994269,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Central observatory repairs",
+      "body": "Engineers repaired the entrance at Central observatory and replaced worn hinges.",
+      "match": true,
+      "score": 0.9994035959243774,
+      "residual": 0
+    },
+    {
+      "query": "Central observatory repairs",
+      "body": "The opening of Central observatory was postponed because of supplier shortages.",
+      "match": false,
+      "score": 0.9977631568908691,
+      "residual": 0.5506669282913208
+    },
+    {
+      "query": "Central observatory repairs",
+      "body": "The manager of Central observatory recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.9889057874679565,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Central observatory repairs",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 0.9880678653717041,
+      "residual": 0.44149091839790344
+    },
+    {
+      "query": "Central observatory ticket prices",
+      "body": "The opening of Central observatory was postponed because of supplier shortages.",
+      "match": false,
+      "score": 0.5210397243499756,
+      "residual": 0.5344395041465759
+    },
+    {
+      "query": "Central observatory ticket prices",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 0.09011957794427872,
+      "residual": 0.5043594241142273
+    },
+    {
+      "query": "Central observatory ticket prices",
+      "body": "The manager of Central observatory recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.06653174757957458,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Central observatory ticket prices",
+      "body": "Engineers repaired the entrance at Central observatory and replaced worn hinges.",
+      "match": false,
+      "score": 0.0009010994690470397,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": true,
+      "score": 0.9988594055175781,
+      "residual": 0
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "The opening of Ridge trail was postponed because of erosion.",
+      "match": false,
+      "score": 0.0019678568933159113,
+      "residual": 0.5228010416030884
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "The manager of Ridge trail recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.0011541580315679312,
+      "residual": 0.5304890871047974
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Engineers repaired the entrance at Ridge trail and replaced worn hinges.",
+      "match": false,
+      "score": 6.900019070599228e-05,
+      "residual": 0.5281158685684204
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Valley clinic received a grant of 13 million pounds for scanning equipment.",
+      "match": false,
+      "score": 3.42135681421496e-05,
+      "residual": 0.45083311200141907
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Harbor bridge received a grant of 12 million pounds for steel decking.",
+      "match": false,
+      "score": 2.4171758923330344e-05,
+      "residual": 0.42604556679725647
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Beacon theatre received a grant of 15 million pounds for stage lighting.",
+      "match": false,
+      "score": 2.1682710212189704e-05,
+      "residual": 0.40774160623550415
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Delta ferry received a grant of 17 million pounds for safety equipment.",
+      "match": false,
+      "score": 2.092285103572067e-05,
+      "residual": 0.45853322744369507
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Central observatory received a grant of 22 million pounds for optical lenses.",
+      "match": false,
+      "score": 1.9447705199127086e-05,
+      "residual": 0.4791822135448456
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Pioneer courthouse received a grant of 19 million pounds for courtroom seating.",
+      "match": false,
+      "score": 1.8863505829358473e-05,
+      "residual": 0.4012216329574585
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Maple reservoir received a grant of 16 million pounds for intake pipes.",
+      "match": false,
+      "score": 1.8354528947384097e-05,
+      "residual": 0.5142399072647095
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Orchid shelter received a grant of 18 million pounds for heated kennels.",
+      "match": false,
+      "score": 1.813388371374458e-05,
+      "residual": 0.4301968812942505
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Lake stadium received a grant of 21 million pounds for floodlights.",
+      "match": false,
+      "score": 1.696973413345404e-05,
+      "residual": 0.489319771528244
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Atlas bakery received a grant of 14 million pounds for new ovens.",
+      "match": false,
+      "score": 1.653046092542354e-05,
+      "residual": 0.4138702154159546
+    },
+    {
+      "query": "How much funding did Ridge trail receive?",
+      "body": "Birch pottery received a grant of 20 million pounds for clay kilns.",
+      "match": false,
+      "score": 1.6062851500464603e-05,
+      "residual": 0.4191097915172577
+    },
+    {
+      "query": "Why was Ridge trail delayed?",
+      "body": "The opening of Ridge trail was postponed because of erosion.",
+      "match": true,
+      "score": 0.9997652173042297,
+      "residual": 0
+    },
+    {
+      "query": "Why was Ridge trail delayed?",
+      "body": "The manager of Ridge trail recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.02631475403904915,
+      "residual": 0.5274233222007751
+    },
+    {
+      "query": "Why was Ridge trail delayed?",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 0.005858175456523895,
+      "residual": 0.4236498475074768
+    },
+    {
+      "query": "Why was Ridge trail delayed?",
+      "body": "Engineers repaired the entrance at Ridge trail and replaced worn hinges.",
+      "match": false,
+      "score": 0.0006405382300727069,
+      "residual": 0.43765172362327576
+    },
+    {
+      "query": "Ridge trail repairs",
+      "body": "Engineers repaired the entrance at Ridge trail and replaced worn hinges.",
+      "match": true,
+      "score": 0.9989882111549377,
+      "residual": 0
+    },
+    {
+      "query": "Ridge trail repairs",
+      "body": "The opening of Ridge trail was postponed because of erosion.",
+      "match": false,
+      "score": 0.996366024017334,
+      "residual": 0.5720338821411133
+    },
+    {
+      "query": "Ridge trail repairs",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 0.9503888487815857,
+      "residual": 0.40383201837539673
+    },
+    {
+      "query": "Ridge trail repairs",
+      "body": "The manager of Ridge trail recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.8942514657974243,
+      "residual": 0.4755672216415405
+    },
+    {
+      "query": "Ridge trail ticket prices",
+      "body": "Ridge trail received a grant of 23 million pounds for footpaths.",
+      "match": false,
+      "score": 0.14682245254516602,
+      "residual": 0.49361130595207214
+    },
+    {
+      "query": "Ridge trail ticket prices",
+      "body": "The opening of Ridge trail was postponed because of erosion.",
+      "match": false,
+      "score": 0.11694640666246414,
+      "residual": 0.4462309777736664
+    },
+    {
+      "query": "Ridge trail ticket prices",
+      "body": "The manager of Ridge trail recorded a steady rise in visitors.",
+      "match": false,
+      "score": 0.09804079681634903,
+      "residual": 0.5499267578125
+    },
+    {
+      "query": "Ridge trail ticket prices",
+      "body": "Engineers repaired the entrance at Ridge trail and replaced worn hinges.",
+      "match": false,
+      "score": 0.0012880554422736168,
+      "residual": 0.4706079363822937
+    },
+    {
+      "query": "Who acquired Meadow Press?",
+      "body": "Aster Media bought Meadow Press from its founders.",
+      "match": true,
+      "score": 0.9994284510612488,
+      "residual": 0.6225394010543823
+    },
+    {
+      "query": "Who acquired Meadow Press?",
+      "body": "Meadow Press released a collection of travel journals.",
+      "match": false,
+      "score": 0.9107540845870972,
+      "residual": 0.5594578981399536
+    },
+    {
+      "query": "Cedar park accessibility",
+      "body": "Cedar park added wheelchair ramps at both entrances.",
+      "match": true,
+      "score": 0.9992280006408691,
+      "residual": 0.6634625792503357
+    },
+    {
+      "query": "Cedar park accessibility",
+      "body": "Cedar park added an outdoor stage for summer concerts.",
+      "match": false,
+      "score": 0.99564528465271,
+      "residual": 0.5361851453781128
+    },
+    {
+      "query": "Granite tunnel closure",
+      "body": "Granite tunnel will shut to traffic during overnight inspections.",
+      "match": true,
+      "score": 0.990587592124939,
+      "residual": 0.6079016923904419
+    },
+    {
+      "query": "Granite tunnel closure",
+      "body": "Granite tunnel traffic increased during the holidays.",
+      "match": false,
+      "score": 0.9760667085647583,
+      "residual": 0.545037031173706
+    },
+    {
+      "query": "North marina expansion",
+      "body": "North marina is preparing for a winter storm.",
+      "match": false,
+      "score": 0.9831886887550354,
+      "residual": 0.5482801198959351
+    },
+    {
+      "query": "North marina expansion",
+      "body": "North marina will double its capacity by adding two docks.",
+      "match": true,
+      "score": 0.9103035926818848,
+      "residual": 0.6842560768127441
+    },
+    {
+      "query": "Aurora ferry cancellations",
+      "body": "Aurora ferry sailings were suspended due to high winds.",
+      "match": true,
+      "score": 0.9971440434455872,
+      "residual": 0.5357547402381897
+    },
+    {
+      "query": "Aurora ferry cancellations",
+      "body": "Aurora ferry crews practiced a rescue drill.",
+      "match": false,
+      "score": 0.9887433052062988,
+      "residual": 0.4186421036720276
+    },
+    {
+      "query": "Boulder lodge hiring",
+      "body": "Boulder lodge seeks fifteen new employees for the winter season.",
+      "match": true,
+      "score": 0.9995983242988586,
+      "residual": 0.606268048286438
+    },
+    {
+      "query": "Boulder lodge hiring",
+      "body": "Boulder lodge served breakfast to fifteen visitors.",
+      "match": false,
+      "score": 0.9981499910354614,
+      "residual": 0.5114220380783081
+    },
+    {
+      "query": "Pine hospital security",
+      "body": "Pine hospital added beds to the emergency department.",
+      "match": false,
+      "score": 0.9967285394668579,
+      "residual": 0.6186610460281372
+    },
+    {
+      "query": "Pine hospital security",
+      "body": "Pine hospital introduced entry badges to prevent unauthorized access.",
+      "match": true,
+      "score": 0.9935168027877808,
+      "residual": 0.6554681062698364
+    },
+    {
+      "query": "Opal winery exports",
+      "body": "Opal winery introduced a new tasting menu.",
+      "match": false,
+      "score": 0.9943260550498962,
+      "residual": 0.5250387191772461
+    },
+    {
+      "query": "Opal winery exports",
+      "body": "Opal winery shipped its first bottles to customers overseas.",
+      "match": true,
+      "score": 0.9887692928314209,
+      "residual": 0.6740833520889282
+    },
+    {
+      "query": "River district conservation",
+      "body": "River district protected local wetlands from construction.",
+      "match": true,
+      "score": 0.9995298385620117,
+      "residual": 0.7578339576721191
+    },
+    {
+      "query": "River district conservation",
+      "body": "River district voted to replace traffic lights.",
+      "match": false,
+      "score": 0.5685380101203918,
+      "residual": 0.5424091815948486
+    },
+    {
+      "query": "Atlas bakery ownership",
+      "body": "Atlas bakery was purchased by the staff cooperative.",
+      "match": true,
+      "score": 0.9997835755348206,
+      "residual": 0.6114130616188049
+    },
+    {
+      "query": "Atlas bakery ownership",
+      "body": "Atlas bakery tested new recipes for bread.",
+      "match": false,
+      "score": 0.9983377456665039,
+      "residual": 0.473113477230072
+    },
+    {
+      "query": "Eagle college scholarships",
+      "body": "Eagle college offered tuition grants to first generation students.",
+      "match": true,
+      "score": 0.9980777502059937,
+      "residual": 0.6882796883583069
+    },
+    {
+      "query": "Eagle college scholarships",
+      "body": "Eagle college announced its spring graduation schedule.",
+      "match": false,
+      "score": 0.9897187948226929,
+      "residual": 0.5919147729873657
+    },
+    {
+      "query": "Crystal hall capacity",
+      "body": "Crystal hall can accommodate up to eight hundred guests.",
+      "match": true,
+      "score": 0.8606883883476257,
+      "residual": 0.6652964949607849
+    },
+    {
+      "query": "Crystal hall capacity",
+      "body": "Crystal hall has a new director of operations.",
+      "match": false,
+      "score": 0.8449569940567017,
+      "residual": 0.527076244354248
+    }
+  ]
+}
