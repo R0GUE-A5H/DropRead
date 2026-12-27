@@ -45,9 +45,11 @@ uv python install 3.11
 
 Check that doctor reports the API ready, the worker lock held and the development database with pgvector. A fresh install needs free loopback ports 8000, 55433 and 56379. Use one local checkout at a time because the launcher shares a per-user environment and development volume.
 
-Open [the reader](http://127.0.0.1:8000/). Use `.\dev.cmd down` and `.\dev.cmd redis-stop` to stop the local stack. The development volume persists. Use the launcher with its explicit development Compose project. Use only compose.dev.yaml for the demo.
+These links open services on your own computer. Start the corresponding profile first.
 
-The [desktop app](http://localhost:8080/) starts separately with `.\dev.cmd original`. It uses its own database, OAuth and provider configuration. Manual live generation can consume quota. Desktop scheduling and sending are disabled. Use the [local runbook](docs/LOCAL.md) for configuration, ports, recovery and shutdown. The offline application tests inject synthetic sessions and providers in an isolated process.
+Open [the local demo reader](http://127.0.0.1:8000/). Use `.\dev.cmd down` and `.\dev.cmd redis-stop` to stop the local stack. The development volume persists. Use the launcher with its explicit development Compose project. Use only compose.dev.yaml for the demo.
+
+The [local desktop app](http://localhost:8080/) starts separately with `.\dev.cmd original`. It uses its own database, OAuth and provider configuration. Manual live generation can consume quota. Desktop scheduling and sending are disabled. Use the [local runbook](docs/LOCAL.md) for configuration, ports, recovery and shutdown. The offline application tests inject synthetic sessions and providers in an isolated process.
 
 ## Architecture
 
@@ -81,7 +83,7 @@ PostgreSQL decides who can publish. Redis reduces repeated work and shares rate 
 
 1. **0–1 minute** · Select the simulated failure option, enter **Python** and submit. Watch the retry and second attempt. The worker reuses the same job.
 2. **1–2 minutes** · Compare the citations with [the sample sources](briefing/sources.py). Subscribe and simulate a due run. The mailbox reports local capture. No email is sent.
-3. **2–3 minutes** · Clear the failure option and try **Python snakes**. Show the abstention. Compare the [fixture metrics](http://127.0.0.1:8000/metrics) with the application measurements below. The [failure drill](docs/RELIABILITY.md) also covers process death and database disconnects.
+3. **2–3 minutes** · Clear the failure option and try **Python snakes**. Show the abstention. Compare the [local demo metrics](http://127.0.0.1:8000/metrics) with the application measurements below. The [failure drill](docs/RELIABILITY.md) also covers process death and database disconnects.
 
 ## Measured behavior
 
