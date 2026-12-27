@@ -66,7 +66,7 @@ Forced termination can prevent coverage flush. Two killed processes contributed 
 
 ### Demonstrable accomplishments
 
-- Built and tested owner-scoped digest submission and recovery against disposable PostgreSQL and Redis. Demonstrated stale-write rejection and 60 ready fixture jobs from 240 duplicate submissions across two local workers.
+- Built and tested owner-scoped digest submission and recovery against disposable PostgreSQL and Redis. Demonstrated stale-write rejection and 60 ready fixture jobs across two local workers from 60 paced batches of four concurrent submissions sharing one key per batch.
 - Instrumented a 125-question synthetic replay, exposed a zero-proposal failure and separated quotation checks from claim support in an offline review workflow.
 
 ## Reproduction scope

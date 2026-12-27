@@ -20,7 +20,7 @@ DropRead helps readers follow a topic without scanning the same articles every w
 
 The original FastAPI entry point remains `src.ai_newsletter.app:app`. The [original pipeline diagram](docs/Arch.png) shows the earlier provider flow. See the [current architecture](docs/ARCHITECTURE.md) for the separate reader and worker. The desktop profile disables scheduled sends. The provider application outside desktop mode can schedule mail, use paid services and write to the configured database. Use the offline reader for a first run.
 
-The [pull request checks](.github/workflows/offline.yml) use a disposable database. The existing [deployment workflow](.github/workflows/deploy.yml) runs on qualifying pushes to main, including a merge that changes application code. It can publish an image, migrate a database and restart services. Read the [release checklist](docs/PUBLIC-RELEASE.md) before merging.
+The [pull request checks](.github/workflows/offline.yml) use a disposable database. The [deployment workflow](.github/workflows/deploy.yml) in this revision requires a confirmed manual dispatch on main. Pushes and merges do not dispatch it. AWS deployment is deferred. See the [redeployment prerequisites](docs/AWS-REDEPLOYMENT.md) before considering a release.
 
 ## Choose a profile
 
@@ -98,7 +98,7 @@ Submission p95 ends at the final response body. Full batch time includes backgro
 
 ## Reproduce the checks
 
-The offline suite has **142 tests**. Integration, application benchmarks and answer replay use port 55432 and automatically start a disposable pgvector/pgvector:pg18 container when native PostgreSQL tools are missing. If all native tools are on PATH, install matching pgvector for PostgreSQL 18. Browser checks use Microsoft Edge. Retrieval requires [cached models](docs/EVALUATION.md). The release drill also needs the two cached images listed in the [runbook](docs/LOCAL.md). Keep monitoring off while benchmarking. Run database commands sequentially. Use a disposable copy for measurement commands that write reports. To check the archived numbers without rewriting files, run `python verify_results.py` with Python 3.11.
+The offline suite has **144 tests**. Integration, application benchmarks and answer replay use port 55432 and automatically start a disposable pgvector/pgvector:pg18 container when native PostgreSQL tools are missing. If all native tools are on PATH, install matching pgvector for PostgreSQL 18. Browser checks use Microsoft Edge. Retrieval requires [cached models](docs/EVALUATION.md). The release drill also needs the two cached images listed in the [runbook](docs/LOCAL.md). Keep monitoring off while benchmarking. Run database commands sequentially. Use a disposable copy for measurement commands that write reports. To check the archived numbers without rewriting files, run `python verify_results.py` with Python 3.11.
 
 ```powershell
 .\dev.cmd check
