@@ -1,4 +1,6 @@
+import asyncio
 import logging
+import os
 import uuid
 from pathlib import Path
 from typing import Annotated
@@ -30,6 +32,18 @@ templates = Jinja2Templates(directory=str(TEMPLATE_DIR))
 logger = logging.getLogger(__name__)
 
 
+def enqueue(tasks, digest, topic, user):
+    if os.getenv("APP_ENV") == "desktop":
+        from src.ai_newsletter.services.manual import resume_manual
+        from src.ai_newsletter.utils import telemetry
+
+        tasks.add_task(
+            resume_manual, [digest.id], skip_cache=False, parent=telemetry.carrier()
+        )
+    else:
+        tasks.add_task(create_digest, topic, str(digest.id), user_id=user["id"])
+
+
 @router.post("/init")
 @limiter.limit("5/minute")
 async def init_pipeline(
@@ -44,8 +58,14 @@ async def init_pipeline(
         response.headers["HX-Trigger"] = "open-auth-modal"
         return response
 
+    if os.getenv("APP_ENV") == "desktop":
+        from src.ai_newsletter.services.desktop_cache import throttled
+
+        if await throttled(str(user["id"])):
+            return Response(status_code=429, headers={"Retry-After": "60"})
     topic = topic.strip()
-    logger.info(f">>> INIT called for topic: {topic}")
+    if not 3 <= len(topic) <= 200:
+        return Response(status_code=422)
 
     def existing_response(item):
         r = templates.TemplateResponse(
@@ -67,18 +87,62 @@ async def init_pipeline(
         r.headers["HX-Retarget"] = "#digest-tbody"
         return r
 
-    result = await db.execute(
+    latest = (
         select(models.Digest)
         .where(
             models.Digest.user_id == uuid.UUID(user["id"]),
             models.Digest.title == topic,
         )
-        .order_by(models.Digest.created_at.desc())
+        .order_by(models.Digest.created_at.desc().nulls_last(), models.Digest.id.desc())
+        .limit(1)
     )
+
+    if os.getenv("APP_ENV") == "desktop":
+        from src.ai_newsletter.services.cache import topic_prefix
+        from src.ai_newsletter.services.desktop_cache import leader
+        from src.ai_newsletter.utils import telemetry
+
+        # Finish the authentication read before waiting on another request.
+        await db.commit()
+        async with leader("submit:" + topic_prefix(user["id"], topic)) as first:
+            if not first:
+                # A follower can reuse committed work without joining the user lock queue.
+                for wait in (0.02, 0.06):
+                    await asyncio.sleep(wait)
+                    item = await db.scalar(latest)
+                    if item and item.status in ("running", "ready"):
+                        telemetry.count("coalesced")
+                        return existing_response(item)
+                    await db.rollback()
+            return await submit(
+                db,
+                latest,
+                topic,
+                user,
+                background_tasks,
+                existing_response,
+                new_response,
+            )
+    return await submit(
+        db, latest, topic, user, background_tasks, existing_response, new_response
+    )
+
+
+async def submit(
+    db, latest, topic, user, background_tasks, existing_response, new_response
+):
+    # Serialize the lookup and insert, including when the topic has no rows yet.
+    await db.execute(
+        select(models.User.id)
+        .where(models.User.id == uuid.UUID(user["id"]))
+        .with_for_update()
+    )
+
+    result = await db.execute(latest)
     digest = result.scalar_one_or_none()
 
     if digest:
-        if digest.status == "ready":
+        if digest.status == "ready" and digest.current_step != "Insufficient evidence":
             logger.info(f">>> Already ready: {digest.id}")
             return existing_response(digest)
 
@@ -95,11 +159,10 @@ async def init_pipeline(
                 content="",
             )
         )
-        await db.commit()
+        await db.flush()
         await db.refresh(digest)
-        background_tasks.add_task(
-            create_digest, topic, str(digest.id), user_id=user["id"]
-        )
+        await db.commit()
+        enqueue(background_tasks, digest, topic, user)
         return existing_response(digest)
     count_stmt = select(func.count(models.Digest.title.distinct())).where(
         models.Digest.user_id == uuid.UUID(user["id"])
@@ -107,25 +170,10 @@ async def init_pipeline(
     total_topics = (await db.execute(count_stmt)).scalar()
 
     if total_topics >= 3:
-        logger.warning(f"User hit topic limit: {user['id']}")
+        logger.warning("User hit topic limit")
         response = HTMLResponse("")
         response.headers["HX-Trigger"] = "topic-limit-reached"
         return response
-    # cached = await get_cached_digest(topic)
-    # if cached:
-    #     logger.info(f">>> Cache hit ({cached['similarity']}) for: {topic}")
-    #     new_digest = models.Digest(
-    #         content=cached["content"],
-    #         extra_data=cached["extra_data"],
-    #         user_id=uuid.UUID(user["id"]),
-    #         title=topic,
-    #         status="ready",
-    #     )
-    #     db.add(new_digest)
-    #     await db.commit()
-    #     await db.refresh(new_digest)
-    #     logger.info(f">>> Created from cache: {new_digest.id}")
-    #     return new_response(new_digest)
     logger.info(">>> Creating NEW background tracking task now")
     digest = models.Digest(
         content="",
@@ -134,7 +182,8 @@ async def init_pipeline(
         status="running",
     )
     db.add(digest)
-    await db.commit()
+    await db.flush()
     await db.refresh(digest)
-    background_tasks.add_task(create_digest, topic, str(digest.id), user_id=user["id"])
+    await db.commit()
+    enqueue(background_tasks, digest, topic, user)
     return new_response(digest)

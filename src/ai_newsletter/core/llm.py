@@ -1,4 +1,5 @@
 import logging
+import os
 
 from langchain_groq import ChatGroq
 from langfuse import Langfuse
@@ -21,19 +22,21 @@ classifier_llm = ChatGroq(
     },
 )
 
-langfuse_enabled = True
-try:
-    langfuse = Langfuse(
-        public_key=settings.LANGFUSE_PUBLIC_KEY,
-        secret_key=settings.LANGFUSE_SECRET_KEY,
-        host=settings.LANGFUSE_BASE_URL,
-    )
-    if not langfuse.auth_check():
-        raise ValueError("Langfuse auth check failed")
-    logger.info("Langfuse client authenticated.")
-except Exception as e:
-    logger.warning(f"Langfuse unavailable, tracing disabled: {e}")
-    langfuse_enabled = False
+langfuse_enabled = False
+if os.getenv("LANGFUSE_TRACING_ENABLED", "true").lower() == "true":
+    langfuse_enabled = True
+    try:
+        langfuse = Langfuse(
+            public_key=settings.LANGFUSE_PUBLIC_KEY,
+            secret_key=settings.LANGFUSE_SECRET_KEY,
+            host=settings.LANGFUSE_BASE_URL,
+        )
+        if not langfuse.auth_check():
+            raise ValueError("Langfuse auth check failed")
+        logger.info("Langfuse client authenticated.")
+    except Exception as e:
+        logger.warning(f"Langfuse unavailable, tracing disabled: {e}")
+        langfuse_enabled = False
 
 
 def langfuse_trace(

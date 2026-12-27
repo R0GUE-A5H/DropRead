@@ -1,7 +1,6 @@
 import json
 import logging
 
-# import os
 from src.ai_newsletter.core.llm import classifier_llm
 from src.ai_newsletter.orchestration.prompts import synth_prompt
 from src.ai_newsletter.orchestration.states import GraphState, ValidatorAgent
@@ -11,18 +10,28 @@ logger = logging.getLogger(__name__)
 
 
 async def validation_node(state: GraphState):
-    # print("-------Starting validation of crawled content------")
-    # if os.getenv("FORCE_FAIL_RESUME_TEST") == "1":
-    #     raise RuntimeError("Simulated failure AFTER crawl checkpoint committed")
     crawled_pages_data = state.get("state_result_page", {})
     if not crawled_pages_data:
-        # print("Nothing to validate")
         await update_status(state, "running", "Nothing to validate.")
         return state
     await update_status(state, "running", "Validating content...")
+    ids = {f"P{i}": url for i, url in enumerate(crawled_pages_data, 1)}
+
+    def excerpt(page):
+        text = page["content"]
+        paragraphs = text.splitlines()
+        terms = set(state["topic"].casefold().split())
+        best = max(
+            paragraphs,
+            key=lambda p: len(terms.intersection(p.casefold().split())),
+            default="",
+        )
+        return text[:440] + " " + (best[:320] if best not in text[:440] else "")
+
     truncated_result = {
-        url: page["content"][:300].replace("\n", " ").strip() + "..."
-        for url, page in crawled_pages_data.items()
+        key: {"title": (page.get("title") or "")[:180], "text": excerpt(page)}
+        for key, url in ids.items()
+        for page in [crawled_pages_data[url]]
     }
 
     structured_validator = classifier_llm.with_structured_output(
@@ -38,8 +47,9 @@ async def validation_node(state: GraphState):
     )
     # print(f"Validation Result: {validation_result.final_url}")
     kept_urls = validation_result.final_url if validation_result else []
+    selected = {ids[k] for k in kept_urls if k in ids}
     filtered_pages_data = {
-        url: data for url, data in crawled_pages_data.items() if url in kept_urls
+        url: data for url, data in crawled_pages_data.items() if url in selected
     }
     if not filtered_pages_data:
         logger.warning(
@@ -51,5 +61,5 @@ async def validation_node(state: GraphState):
         }
 
     return {
-        "final_search_links": validation_result.final_url,
+        "final_search_links": list(filtered_pages_data),
     }

@@ -5,7 +5,7 @@ from sqlalchemy import select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from src.ai_newsletter.database.schemas import EmailInfoSave
-from src.ai_newsletter.models.models import Digest
+from src.ai_newsletter.models.models import Digest, ScheduledMail
 from src.ai_newsletter.services.scheduler import next_delivery_dt
 
 
@@ -44,6 +44,27 @@ async def unsubscribe_digest_mail(
         update(Digest)
         .where(Digest.id == digest_id, Digest.user_id == uuid.UUID(user["id"]))
         .values(auto_digest=False)
+    )
+    cancelled = await db.scalars(
+        update(ScheduledMail)
+        .where(
+            ScheduledMail.subscription == digest_id,
+            ScheduledMail.subscription.in_(
+                select(Digest.id).where(Digest.user_id == uuid.UUID(user["id"]))
+            ),
+            ScheduledMail.state.in_(["pending", "queued", "generating"]),
+        )
+        .values(state="cancelled", generation_token=None, lease_until=None)
+        .returning(ScheduledMail.digest_id)
+    )
+    await db.execute(
+        update(Digest)
+        .where(
+            Digest.id.in_(cancelled.all()),
+            Digest.user_id == uuid.UUID(user["id"]),
+            Digest.status == "running",
+        )
+        .values(status="failed", current_step="Subscription cancelled")
     )
     await db.commit()
     return {"detail": "Unsubscribed"}

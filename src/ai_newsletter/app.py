@@ -5,11 +5,12 @@ import os
 import sys
 
 if sys.platform == "win32":
-    asyncio.set_event_loop_policy(asyncio.WindowsProactorEventLoopPolicy())
+    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 from src.ai_newsletter.router import digest_router
 from src.ai_newsletter.utils.csrf import generate_csrf_token, set_csrf_cookie
 from src.ai_newsletter.utils.logging_config import setup_logging
 
+_desktop = os.getenv("APP_ENV") == "desktop"
 _is_production = os.getenv("APP_ENV") == "production"
 if _is_production:
     os.environ["TRANSFORMERS_OFFLINE"] = "1"
@@ -26,14 +27,15 @@ from fastapi import Depends, FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from slowapi import _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
-from sqlalchemy import update
+from sqlalchemy import select, update
 from starlette.middleware.sessions import SessionMiddleware
 from uvicorn.middleware.proxy_headers import ProxyHeadersMiddleware
 
 from src.ai_newsletter.database.engine import async_session, engine
-from src.ai_newsletter.models.models import Digest
+from src.ai_newsletter.models.models import Digest, ScheduledMail
 from src.ai_newsletter.orchestration.graph import init_pipeline, pool
 from src.ai_newsletter.router import auth, digests, pages, user
+from src.ai_newsletter.services import manual
 from src.ai_newsletter.services.auth import get_current_user
 from src.ai_newsletter.services.scheduler import run_scheduled_digests
 from src.ai_newsletter.utils.dependencies import settings, verify_csrf
@@ -43,14 +45,26 @@ from src.ai_newsletter.utils.metrics import MetricsMiddleware
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    async with async_session() as db:
-        result = await db.execute(
-            update(Digest)
-            .where(Digest.status == "running")
-            .values(status="failed", current_step="Server restarted, please retry")
-        )
-        await db.commit()
-        logger.info(f"Marked {result.rowcount} orphaned digests as failed")
+    jobs = []
+    if _desktop:
+        if getattr(app.state, "desktop_recovery", False):
+            jobs = await manual.snapshot()
+    else:
+        async with async_session() as db:
+            result = await db.execute(
+                update(Digest)
+                .where(
+                    Digest.status == "running",
+                    ~Digest.id.in_(
+                        select(ScheduledMail.digest_id).where(
+                            ScheduledMail.state.in_(["queued", "generating"])
+                        )
+                    ),
+                )
+                .values(status="failed", current_step="Server restarted, please retry")
+            )
+            await db.commit()
+            logger.info(f"Marked {result.rowcount} orphaned digests as failed")
 
     await pool.open()
     await init_pipeline()
@@ -61,13 +75,24 @@ async def lifespan(app: FastAPI):
         "interval",
         minutes=15,
     )
-    scheduler.start()
-    logger.info("Scheduler started for auto-delivery of digests")
-    yield
-
-    scheduler.shutdown()
-    await pool.close()
-    await engine.dispose()
+    if not _desktop:
+        scheduler.start()
+        logger.info("Scheduler started for auto-delivery of digests")
+    recovery = (
+        asyncio.create_task(manual.sweep(jobs))
+        if _desktop and getattr(app.state, "desktop_recovery", False)
+        else None
+    )
+    try:
+        yield
+    finally:
+        if recovery:
+            recovery.cancel()
+            await asyncio.gather(recovery, return_exceptions=True)
+        if scheduler.running:
+            scheduler.shutdown()
+        await pool.close()
+        await engine.dispose()
 
 
 def create_app() -> FastAPI:
@@ -89,72 +114,14 @@ def create_app() -> FastAPI:
     )
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=["*"] if not _is_production else allowed_origins,
+        allow_origins=allowed_origins if _desktop or _is_production else ["*"],
         allow_methods=["*"],
         allow_headers=["*"],
         allow_credentials=False if not _is_production else True,
     )
-    app.add_middleware(ProxyHeadersMiddleware, trusted_hosts="*")
+    if not _desktop:
+        app.add_middleware(ProxyHeadersMiddleware, trusted_hosts="*")
 
-    # @app.post("/api/scheduler/run")
-    # async def trigger_scheduler_run(
-    #     request: Request,
-    #     x_scheduler_secret: Annotated[str | None, Header()] = None,
-    # ):
-    #     if x_scheduler_secret != settings.SECRET_KEY:
-    #         raise HTTPException(status_code=403, detail="Forbidden")
-
-    #     # grab any ready digest + user
-    #     async with async_session() as db:
-    #         result = await db.execute(
-    #             select(Digest, User)
-    #             .join(User, Digest.user_id == User.id)
-    #             .where(Digest.status == "ready")
-    #             .limit(1)
-    #         )
-    #         row = result.first()
-
-    #     if not row:
-    #         return {"status": "no ready digest found"}
-
-    #     d, u = row
-    #     new_digest_id = str(uuid.uuid4())
-
-    #     async with async_session() as db:
-    #         new_digest = Digest(
-    #             id=uuid.UUID(new_digest_id),
-    #             user_id=d.user_id,
-    #             title=d.title,
-    #             content="",
-    #             status="running",
-    #             auto_digest=False,
-    #         )
-    #         db.add(new_digest)
-    #         await db.commit()
-
-    #     await create_digest(d.title, new_digest_id, skip_cache=True)
-
-    #     async with async_session() as db:
-    #         result = await db.execute(
-    #             select(Digest).where(Digest.id == uuid.UUID(new_digest_id))
-    #         )
-    #         fresh = result.scalar_one_or_none()
-
-    #     if not fresh or fresh.status != "ready":
-    #         return {"status": "pipeline failed", "digest_id": new_digest_id}
-
-    #     await send_digest_email(
-    #         to_email=u.email,
-    #         topic=fresh.title,
-    #         content=fresh.content,
-    #         digest_id=str(fresh.id),
-    #     )
-    #     return {
-    #         "status": "sent",
-    #         "to": u.email,
-    #         "topic": fresh.title,
-    #         "digest_id": new_digest_id,
-    #     }
     @app.middleware("http")
     async def ensure_csrf_cookie(request: Request, call_next):
         response = await call_next(request)

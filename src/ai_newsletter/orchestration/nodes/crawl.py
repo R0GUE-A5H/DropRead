@@ -1,35 +1,23 @@
 import asyncio
 import logging
-import random
 import re
-import sys
 import uuid
 from collections import defaultdict
 from urllib.parse import urlparse
 
-import curl_cffi
 import trafilatura
-from crawl4ai import AsyncWebCrawler, BrowserConfig, CacheMode, CrawlerRunConfig
-from crawl4ai.markdown_generation_strategy import DefaultMarkdownGenerator
 from sqlalchemy import select
 
 from src.ai_newsletter.database.engine import async_session
 from src.ai_newsletter.models.models import Digest
 from src.ai_newsletter.orchestration.states import GraphState
 from src.ai_newsletter.utils.shared import update_status
-from src.ai_newsletter.utils.ssrf import is_safe_url
+from src.ai_newsletter.utils.ssrf import fetch_html, is_safe_url
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 MAX_CONCURRENCY = 3
-PAGE_TIMEOUT_MS = 20000
-
-USER_AGENTS = [
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
-    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
-]
 SNIPPET_ONLY_DOMAINS = {
     "youtube.com",
     "youtu.be",
@@ -128,29 +116,15 @@ def is_valid_extraction(result: dict) -> tuple[bool, str]:
 
 
 async def fast_fetch(url: str, timeout: float = 25.0) -> dict:
-    headers = {
-        "User-Agent": random.choice(USER_AGENTS),
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
-        "Accept-Language": "en-US,en;q=0.9",
-        "Accept-Encoding": "gzip, deflate, br",
-        "Referer": "https://www.google.com/",
-        "sec-ch-ua": '"Chromium";v="124", "Google Chrome";v="124", "Not-A.Brand";v="99"',
-        "sec-ch-ua-mobile": "?0",
-        "sec-ch-ua-platform": '"Windows"',
-    }
     try:
-        async with curl_cffi.AsyncSession(impersonate="chrome124") as session:
-            resp = await session.get(
-                url, headers=headers, timeout=timeout, max_redirects=3
-            )
-        if resp.status_code != 200:
-            return {"url": url, "error": f"HTTP_{resp.status_code}", "raw_html": ""}
-        html = resp.text
-    except Exception as e:
-        return {"url": url, "error": str(e).split("\n")[0], "raw_html": ""}
-
+        html = (await asyncio.to_thread(fetch_html, url, timeout)).decode(
+            "utf-8", "replace"
+        )
+    except Exception:
+        return {"url": url, "error": "fetch_failed", "raw_html": ""}
     try:
-        extracted = trafilatura.bare_extraction(
+        extracted = await asyncio.to_thread(
+            trafilatura.bare_extraction,
             html,
             include_comments=False,
             include_tables=True,
@@ -170,62 +144,6 @@ async def fast_fetch(url: str, timeout: float = 25.0) -> dict:
         "content": content,
         "raw_html": html,
     }
-
-
-async def browser_fallback(url: str) -> dict:
-    extra_args = [
-        "--no-sandbox",
-        "--disable-setuid-sandbox",
-        "--disable-dev-shm-usage",
-        "--disable-gpu",
-    ]
-    if sys.platform != "win32":
-        extra_args.extend(
-            ["--single-process", "--disable-blink-features=AutomationControlled"]
-        )
-
-    browser_config = BrowserConfig(
-        enable_stealth=True,
-        headless=True,
-        extra_args=extra_args,
-        user_agent=random.choice(USER_AGENTS),
-    )
-    run_config = CrawlerRunConfig(
-        word_count_threshold=10,
-        max_retries=1,
-        magic=True,
-        wait_until="load",
-        exclude_external_links=True,
-        remove_overlay_elements=True,
-        process_iframes=False,
-        cache_mode=CacheMode.BYPASS,
-        markdown_generator=DefaultMarkdownGenerator(
-            content_filter=None,
-            options={
-                "ignore_images": True,
-                "ignore_links": False,
-                "body_width": 0,
-                "skip_internal_links": True,
-            },
-        ),
-        page_timeout=PAGE_TIMEOUT_MS,
-    )
-
-    try:
-        async with AsyncWebCrawler(config=browser_config) as crawler:
-            res = await asyncio.wait_for(
-                crawler.arun(url=url, config=run_config), timeout=25.0
-            )
-            if not res or not res.success:
-                return {"url": url, "error": f"browser_failed: {res.error_message}"}
-            clean = res.markdown or ""
-            return {
-                "url": url,
-                "title": res.metadata.get("title") if res.metadata else None,
-                "content": clean,
-            }
-    except Exception as e:
-        return {"url": url, "error": f"browser_exception: {str(e)[:100]}"}
 
 
 async def crawl_one(url: str, snippet: str = "") -> dict:
@@ -250,26 +168,22 @@ async def crawl_one(url: str, snippet: str = "") -> dict:
             result.pop("raw_html", None)
             return result
 
-        logger.info(f"Fast path failed for {url} | reason: {reason}")
+        logger.info("Fast path failed")
     else:
-        logger.info(f"Skipping fast fetch for {domain} — learned high failure rate")
-
-    fb = await browser_fallback(url)
-    if "error" not in fb and len(fb.get("content", "").strip()) > 100:
-        return fb
+        logger.info("Skipping fast fetch after repeated failures")
 
     if snippet and len(snippet.strip()) > 40:
-        logger.info(f"Using snippet fallback for {url}")
+        logger.info("Using snippet fallback")
         return {"url": url, "title": None, "content": snippet, "source_type": "snippet"}
 
     return {"url": url, "error": "all_paths_failed"}
 
 
 async def web_crawl(
-    urls: list[str], snippets: dict[str, str] | None = None
+    urls: list[str], snippets: dict[str, str] | None = None, *, deadline: float = 100
 ) -> list[dict]:
     snippets = snippets or {}
-    safe_urls = [u for u in urls if is_safe_url(u)]
+    safe_urls = await asyncio.to_thread(lambda: [u for u in urls if is_safe_url(u)])
     if len(safe_urls) < len(urls):
         logger.warning(f"Blocked {len(urls) - len(safe_urls)} unsafe URLs")
     semaphore = asyncio.Semaphore(MAX_CONCURRENCY)
@@ -278,12 +192,10 @@ async def web_crawl(
         async with semaphore:
             try:
                 return await asyncio.wait_for(
-                    crawl_one(u, snippets.get(u, "")), timeout=25.0
+                    crawl_one(u, snippets.get(u, "")), timeout=10.0
                 )
             except TimeoutError:
-                logger.warning(
-                    f"Task dropped: Crawler slot execution timed out for {u}"
-                )
+                logger.warning("Crawler slot timed out")
                 if snippets.get(u):
                     return {
                         "url": u,
@@ -293,17 +205,22 @@ async def web_crawl(
                     }
                 return {"url": u, "error": "task_execution_timeout"}
 
-    results = await asyncio.gather(
-        *(bounded_crawl(u) for u in safe_urls), return_exceptions=True
-    )
-    return [r for r in results if not isinstance(r, Exception) and r is not None]
+    tasks = [asyncio.create_task(bounded_crawl(url)) for url in safe_urls]
+    if not tasks:
+        return []
+    try:
+        await asyncio.wait(tasks, timeout=deadline)
+    finally:
+        for task in tasks:
+            if not task.done():
+                task.cancel()
+        results = await asyncio.gather(*tasks, return_exceptions=True)
+    return [r for r in results if isinstance(r, dict)]
 
 
 def run_crawler_in_thread(
     urls: list[str], snippets: dict[str, str] | None = None
 ) -> list[dict]:
-    if sys.platform == "win32":
-        asyncio.set_event_loop_policy(asyncio.WindowsProactorEventLoopPolicy())
     return asyncio.run(web_crawl(urls, snippets))
 
 
@@ -321,7 +238,6 @@ async def node_web_crawl(state: GraphState) -> dict:
     urls = list(dict.fromkeys(state.get("search_links", [])))
     snippets = state.get("search_snippets", {})
     logger.info(f"Starting crawl for {len(urls)} URLs")
-    logger.info(f"URLs: {urls}")
 
     if not urls:
         await update_status(state, "running", "No URLs to crawl")
@@ -340,9 +256,9 @@ async def node_web_crawl(state: GraphState) -> dict:
     for page in result_pages:
         if isinstance(page, Exception) or "error" in page:
             if isinstance(page, Exception):
-                logger.warning(f"Crawl exception: {page}")
+                logger.warning("Crawl exception")
             else:
-                logger.debug(f"Skipped {page.get('url')}: {page.get('error')}")
+                logger.debug("Skipped invalid result")
             continue
         content = page.get("content", "").strip()
         if len(content) > 50:

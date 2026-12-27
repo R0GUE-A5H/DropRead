@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DropRead | Your weekly briefing</title>
     <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
         function getCookie(name) {
@@ -76,19 +75,21 @@
         class="hidden xl:flex flex-col fixed top-0 left-0 h-screen w-64 py-16 px-8 overflow-y-auto overscroll-contain custom-scrollbar border-r border-slate-200/60 bg-white/50 backdrop-blur-sm z-10">
         <h3 class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] mb-8">Previous Digests</h3>
 
-        {% if previous_digests %}
-        {% for prev in previous_digests %}
         <div class="flex-1 space-y-6">
+            {% for prev in previous_digests %}
             <a href="{{ request.url_for('view_digest', digest_id=prev.id) }}" class="block group">
                 <p class="text-sm font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">{{
                     prev.created_at.strftime("%b %d, %Y") }}
                 </p>
                 <p class="text-xs text-slate-500 mt-1">{{ prev.read_time }} min read</p>
             </a>
-            {% endfor %}
             {% else %}
             <p class="text-sm text-slate-500 italic">No previous digests yet.</p>
-            {% endif %}
+            {% endfor %}
+            <nav aria-label="Digest history" class="flex gap-4 text-sm">
+                {% if history_page|default(1) > 1 %}<a href="?page={{history_page-1}}">Newer</a>{% endif %}
+                {% if more_history %}<a href="?page={{history_page+1}}">Older</a>{% endif %}
+            </nav>
 
         </div>
 
@@ -121,7 +122,9 @@
             <div class="flex flex-wrap items-center gap-3">
                 <p class="text-xs text-slate-500 font-bold uppercase tracking-widest">
                     {{digest.created_at.strftime("%b %d, %Y")}} · {{read_time}} min read · <span
-                        class="text-slate-900">{{source}} sources</span>
+                        class="text-slate-900">{{source}} source{{ '' if source == 1 else 's' }}</span>
+                    {% set dates = web_info | selectattr('published') | map(attribute='published') | unique | list %}
+                    {% if dates %} · {{ dates | length }} publication date{{ '' if dates | length == 1 else 's' }}{% endif %}
                 </p>
                 {% if digest.current_step == "Emailed" %}
                 <span
@@ -134,12 +137,15 @@
                 </span>
                 {% endif %}
             </div>
+            {% if dates and source < 6 and digest.current_step not in ('Source excerpts only','Insufficient evidence') %}
+            <p class="text-sm text-slate-600 mt-3">Limited coverage. Fewer than six sources supported this briefing.</p>
+            {% endif %}
         </header>
 
         <hr class="border-slate-200 mb-10">
 
         <article class="digest-content prose prose-slate max-w-none mb-16" id="content">
-            <div id="raw-content" style="display:none">{{ digest.content }}</div>
+            {{ rendered_content | safe }}
         </article>
 
         <hr class="border-slate-200 mb-12">
@@ -158,10 +164,10 @@
                             <p class="text-sm font-bold text-slate-900 truncate max-w-[200px] sm:max-w-xs md:max-w-sm">
                                 {{source.url}}</p>
                             <p class="text-xs text-slate-500 truncate max-w-[200px] sm:max-w-xs md:max-w-sm">
-                                {{source.title}}</p>
+                                {{source.title}}{% if source.published %} · Published {{ source.published }}{% endif %}</p>
                         </div>
                     </div>
-                    <a href="{{ source.url }}" target="_blank"
+                    <a href="{{ source.url }}" target="_blank" rel="noopener noreferrer" aria-label="Open {{ source.domain }}"
                         class="text-slate-400 hover:text-slate-900 transition-colors">
                         <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                             <path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
@@ -347,11 +353,8 @@
         </div>
 
     </main>
-    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.6/dist/purify.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
     <script>
-        const raw = document.getElementById('raw-content').innerText
-        document.getElementById('content').innerHTML = DOMPurify.sanitize(marked.parse(raw))
 
         function emailWidget() {
             return {

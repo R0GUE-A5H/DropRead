@@ -238,5 +238,25 @@ async def delete_digest(
             Digest.user_id == current_user.id, Digest.title == digest.title
         )
     )
+    from src.ai_newsletter.services.cache import topic_prefix
+
+    keys = list(
+        await db.scalars(
+            delete(models.DigestCache)
+            .where(
+                models.DigestCache.cache_slug.startswith(
+                    topic_prefix(current_user.id, digest.title)
+                )
+            )
+            .returning(models.DigestCache.cache_slug)
+        )
+    )
     await db.commit()
+    if keys:
+        import os
+
+        if os.getenv("APP_ENV") == "desktop":
+            from src.ai_newsletter.services.desktop_cache import invalidate
+
+            await invalidate(keys)
     return Response(status_code=200)

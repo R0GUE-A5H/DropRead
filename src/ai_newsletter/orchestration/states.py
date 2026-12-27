@@ -11,7 +11,7 @@ class SearchQuery(BaseModel):
 
 class ValidatorAgent(BaseModel):
     final_url: list[str] = Field(
-        description="List of relevant URLs to KEEP, per the quality/relevance rules. Return an empty list if none qualify.",
+        description="List of relevant article IDs to KEEP, per the quality/relevance rules. Return an empty list if none qualify.",
         default=[],
     )
 
@@ -56,6 +56,8 @@ class TopicAssessment(BaseModel):
 
 
 class GraphState(TypedDict):
+    plain_topic: str
+    publication_dates: dict[str, str]
     topic: str
     generated_query: str
     fallback_query: str
@@ -63,6 +65,7 @@ class GraphState(TypedDict):
     state_result_page: dict
     final_search_links: list[str]
     synthesis_summary: str
+    evidence_lines: list[str]
     digest_id: str
     search_snippets: dict[str, str]
     assessment: TopicAssessment
